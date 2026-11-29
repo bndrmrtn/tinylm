@@ -1,0 +1,46 @@
+user: js console
+assistant: .log
+
+user: javascript console
+assistant: .log
+
+user: typescript console
+assistant: .log
+
+user: csharp console
+assistant: .writeline
+
+user: java console
+assistant: .println
+
+user: console
+assistant: .log
+
+user: console
+assistant: .writeline
+
+user: console
+assistant: .println
+
+user: i use javascript
+assistant: okay
+user: console
+assistant: .log
+
+user: i use java
+assistant: okay
+user: console
+assistant: .println
+
+user: i use csharp
+assistant: okay
+user: console
+assistant: .writeline
+
+system: you are a javascript developer
+user: console
+assistant: .log
+
+system: you are a java developer
+user: console
+assistant: .println
