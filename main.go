@@ -14,7 +14,7 @@ func main() {
 	tokenizer := NewTokenizer()
 	dataset.Learn(tokenizer)
 
-	model := NewLanguageModel(tokenizer.Size(), 32)
+	model := NewLanguageModel(tokenizer.Size(), 32, 3)
 
 	for epoch := range 1000 {
 		var loss float64
@@ -29,7 +29,17 @@ func main() {
 		}
 	}
 
-	result := model.GenerateSequence(TokenAssistant, 20)
+	for _, text := range []string{
+		"js console",
+		"java console",
+		"csharp console",
+		"typescript console",
+	} {
+		prompt := tokenizer.Encode(text)
+		prompt = append(prompt, TokenAssistant)
 
-	fmt.Println(tokenizer.Decode(result))
+		result := model.GenerateSequence(prompt, 20)
+
+		fmt.Println(text, "->", tokenizer.Decode(result))
+	}
 }
