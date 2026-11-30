@@ -1,36 +1,38 @@
-package main
+package ngram
+
+import "github.com/bndrmrtn/tinylm/internal/tokenizer"
 
 type Bigram struct {
-	Counts map[TokenID]map[TokenID]int
+	Counts map[tokenizer.TokenID]map[tokenizer.TokenID]int
 }
 
 func NewBigram() *Bigram {
 	return &Bigram{
-		Counts: make(map[TokenID]map[TokenID]int),
+		Counts: make(map[tokenizer.TokenID]map[tokenizer.TokenID]int),
 	}
 }
 
-func (m *Bigram) Train(ids []TokenID) {
+func (m *Bigram) Train(ids []tokenizer.TokenID) {
 	for i := 0; i+1 < len(ids); i++ {
 		curr := ids[i]
 		next := ids[i+1]
 
 		if m.Counts[curr] == nil {
-			m.Counts[curr] = make(map[TokenID]int)
+			m.Counts[curr] = make(map[tokenizer.TokenID]int)
 		}
 
 		m.Counts[curr][next]++
 	}
 }
 
-func (m *Bigram) Predict(token TokenID) map[TokenID]float64 {
+func (m *Bigram) Predict(token tokenizer.TokenID) map[tokenizer.TokenID]float64 {
 	data, ok := m.Counts[token]
 	if !ok {
 		return nil
 	}
 
 	var (
-		result = make(map[TokenID]float64)
+		result = make(map[tokenizer.TokenID]float64)
 		count  int
 	)
 
@@ -45,9 +47,9 @@ func (m *Bigram) Predict(token TokenID) map[TokenID]float64 {
 	return result
 }
 
-func (m *Bigram) Generate(token TokenID) TokenID {
+func (m *Bigram) Generate(token tokenizer.TokenID) tokenizer.TokenID {
 	data := m.Predict(token)
-	var bestToken TokenID = -1
+	var bestToken tokenizer.TokenID = -1
 
 	for key, value := range data {
 		if bestToken == -1 || value > data[bestToken] {
@@ -56,18 +58,18 @@ func (m *Bigram) Generate(token TokenID) TokenID {
 	}
 
 	if bestToken == -1 {
-		return TokenEOS
+		return tokenizer.TokenEOS
 	}
 
 	return bestToken
 }
 
-func (m *Bigram) GenerateSequence(start TokenID, limit int) []TokenID {
-	tokens := []TokenID{}
+func (m *Bigram) GenerateSequence(start tokenizer.TokenID, limit int) []tokenizer.TokenID {
+	tokens := []tokenizer.TokenID{}
 	curr := start
 
 	for range limit {
-		if curr == TokenEOS {
+		if curr == tokenizer.TokenEOS {
 			break
 		}
 

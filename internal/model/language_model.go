@@ -1,16 +1,20 @@
-package main
+package model
 
-import "slices"
+import (
+	"slices"
+	"github.com/bndrmrtn/tinylm/internal/nn"
+	"github.com/bndrmrtn/tinylm/internal/tokenizer"
+)
 
 type LanguageModel struct {
-	Network     *Network
+	Network     *nn.Network
 	VocabSize   int
 	ContextSize int
 }
 
 func NewLanguageModel(vocabSize, hiddenSize, contextSize int) *LanguageModel {
 	return &LanguageModel{
-		Network: NewNetwork(
+		Network: nn.NewNetwork(
 			vocabSize*contextSize,
 			hiddenSize,
 			vocabSize,
@@ -21,7 +25,7 @@ func NewLanguageModel(vocabSize, hiddenSize, contextSize int) *LanguageModel {
 }
 
 func (m *LanguageModel) Train(
-	ids []TokenID,
+	ids []tokenizer.TokenID,
 	learningRate float64,
 ) float64 {
 	count := len(ids) - m.ContextSize
@@ -45,7 +49,7 @@ func (m *LanguageModel) Train(
 	return loss / float64(count)
 }
 
-func (m *LanguageModel) Predict(context []TokenID) []float64 {
+func (m *LanguageModel) Predict(context []tokenizer.TokenID) []float64 {
 	if len(context) != m.ContextSize {
 		panic("Invalid context size")
 	}
@@ -53,10 +57,10 @@ func (m *LanguageModel) Predict(context []TokenID) []float64 {
 	input := OneHotSequence(context, m.VocabSize)
 	logits := m.Network.Forward(input)
 
-	return Softmax(logits)
+	return nn.Softmax(logits)
 }
 
-func (m *LanguageModel) Generate(context []TokenID) TokenID {
+func (m *LanguageModel) Generate(context []tokenizer.TokenID) tokenizer.TokenID {
 	result := m.Predict(context)
 	maxIndex := 0
 
@@ -66,22 +70,22 @@ func (m *LanguageModel) Generate(context []TokenID) TokenID {
 		}
 	}
 
-	return TokenID(maxIndex)
+	return tokenizer.TokenID(maxIndex)
 }
 
-func (m *LanguageModel) GenerateSequence(prompt []TokenID, limit int) []TokenID {
+func (m *LanguageModel) GenerateSequence(prompt []tokenizer.TokenID, limit int) []tokenizer.TokenID {
 	if len(prompt) < m.ContextSize {
 		panic("Prompt is too short")
 	}
 
 	context := slices.Clone(prompt[len(prompt)-m.ContextSize:])
-	var result []TokenID
+	var result []tokenizer.TokenID
 
 	for range limit {
 		next := m.Generate(context)
 		result = append(result, next)
 
-		if next == TokenEOS {
+		if next == tokenizer.TokenEOS {
 			break
 		}
 

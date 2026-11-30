@@ -1,39 +1,41 @@
-package main
+package ngram
 
-type Context [3]TokenID
+import "github.com/bndrmrtn/tinylm/internal/tokenizer"
+
+type Context [3]tokenizer.TokenID
 
 type NGram struct {
-	Counts map[Context]map[TokenID]int
+	Counts map[Context]map[tokenizer.TokenID]int
 }
 
 func NewNGram() *NGram {
 	return &NGram{
-		Counts: make(map[Context]map[TokenID]int),
+		Counts: make(map[Context]map[tokenizer.TokenID]int),
 	}
 }
 
-func (m *NGram) Train(ids []TokenID) {
+func (m *NGram) Train(ids []tokenizer.TokenID) {
 
 	for i := 0; i+3 < len(ids); i++ {
 		curr := Context{ids[i], ids[i+1], ids[i+2]}
 		next := ids[i+3]
 
 		if m.Counts[curr] == nil {
-			m.Counts[curr] = make(map[TokenID]int)
+			m.Counts[curr] = make(map[tokenizer.TokenID]int)
 		}
 
 		m.Counts[curr][next]++
 	}
 }
 
-func (m *NGram) Predict(context Context) map[TokenID]float64 {
+func (m *NGram) Predict(context Context) map[tokenizer.TokenID]float64 {
 	data, ok := m.Counts[context]
 	if !ok {
 		return nil
 	}
 
 	var (
-		result = make(map[TokenID]float64)
+		result = make(map[tokenizer.TokenID]float64)
 		count  int
 	)
 
@@ -48,9 +50,9 @@ func (m *NGram) Predict(context Context) map[TokenID]float64 {
 	return result
 }
 
-func (m *NGram) Generate(context Context) TokenID {
+func (m *NGram) Generate(context Context) tokenizer.TokenID {
 	data := m.Predict(context)
-	var bestToken TokenID = -1
+	var bestToken tokenizer.TokenID = -1
 
 	for key, value := range data {
 		if bestToken == -1 || value > data[bestToken] {
@@ -59,19 +61,19 @@ func (m *NGram) Generate(context Context) TokenID {
 	}
 
 	if bestToken == -1 {
-		return TokenEOS
+		return tokenizer.TokenEOS
 	}
 
 	return bestToken
 }
 
-func (m *NGram) GenerateSequence(context Context, limit int) []TokenID {
-	tokens := []TokenID{}
+func (m *NGram) GenerateSequence(context Context, limit int) []tokenizer.TokenID {
+	tokens := []tokenizer.TokenID{}
 
 	for range limit {
 		next := m.Generate(context)
 		tokens = append(tokens, next)
-		if next == TokenEOS {
+		if next == tokenizer.TokenEOS {
 			break
 		}
 
@@ -81,19 +83,19 @@ func (m *NGram) GenerateSequence(context Context, limit int) []TokenID {
 	return tokens
 }
 
-func (m *NGram) Complete(prompt []TokenID, limit int) []TokenID {
+func (m *NGram) Complete(prompt []tokenizer.TokenID, limit int) []tokenizer.TokenID {
 	if len(prompt) < 3 {
 		return nil
 	}
 
-	tokens := []TokenID{}
+	tokens := []tokenizer.TokenID{}
 	context := Context{prompt[0], prompt[1], prompt[2]}
 	inx := 1
 
 	for range limit {
 		next := m.Generate(context)
 		tokens = append(tokens, next)
-		if next == TokenEOS {
+		if next == tokenizer.TokenEOS {
 			break
 		}
 

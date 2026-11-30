@@ -1,6 +1,8 @@
-package main
+package model
 
-func OneHot(token TokenID, vocabSize int) []float64 {
+import "github.com/bndrmrtn/tinylm/internal/tokenizer"
+
+func OneHot(token tokenizer.TokenID, vocabSize int) []float64 {
 	if token < 0 || int(token) >= vocabSize {
 		panic("Invalid token ID")
 	}
@@ -11,7 +13,7 @@ func OneHot(token TokenID, vocabSize int) []float64 {
 	return result
 }
 
-func OneHotSequence(tokens []TokenID, vocabSize int) []float64 {
+func OneHotSequence(tokens []tokenizer.TokenID, vocabSize int) []float64 {
 	result := make([]float64, len(tokens)*vocabSize)
 
 	for i, token := range tokens {

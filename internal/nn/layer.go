@@ -1,4 +1,4 @@
-package main
+package nn
 
 type Layer struct {
 	Neurons []*Neuron

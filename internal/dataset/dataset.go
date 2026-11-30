@@ -1,14 +1,15 @@
-package main
+package dataset
 
 import (
 	"bufio"
 	"fmt"
 	"os"
+	"github.com/bndrmrtn/tinylm/internal/tokenizer"
 	"strings"
 )
 
 type Message struct {
-	Role    TokenID
+	Role    tokenizer.TokenID
 	Content string
 }
 
@@ -43,10 +44,10 @@ func LoadDataset(path string) (*Dataset, error) {
 		conversation = Conversation{}
 	}
 
-	roles := map[string]TokenID{
-		"user":      TokenUser,
-		"assistant": TokenAssistant,
-		"system":    TokenSystem,
+	roles := map[string]tokenizer.TokenID{
+		"user":      tokenizer.TokenUser,
+		"assistant": tokenizer.TokenAssistant,
+		"system":    tokenizer.TokenSystem,
 	}
 
 	scanner := bufio.NewScanner(file)
@@ -91,7 +92,7 @@ func LoadDataset(path string) (*Dataset, error) {
 	return dataset, nil
 }
 
-func (d *Dataset) Learn(t *Tokenizer) {
+func (d *Dataset) Learn(t *tokenizer.Tokenizer) {
 	for _, conversation := range d.Conversations {
 		for _, message := range conversation.Messages {
 			t.Learn(message.Content)
@@ -99,13 +100,13 @@ func (d *Dataset) Learn(t *Tokenizer) {
 	}
 }
 
-func (c Conversation) Encode(t *Tokenizer) []TokenID {
-	ids := []TokenID{TokenBOS}
+func (c Conversation) Encode(t *tokenizer.Tokenizer) []tokenizer.TokenID {
+	ids := []tokenizer.TokenID{tokenizer.TokenBOS}
 
 	for _, message := range c.Messages {
 		ids = append(ids, message.Role)
 		ids = append(ids, t.Encode(message.Content)...)
 	}
 
-	return append(ids, TokenEOS)
+	return append(ids, tokenizer.TokenEOS)
 }

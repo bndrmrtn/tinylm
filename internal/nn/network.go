@@ -1,6 +1,9 @@
-package main
+package nn
 
-import "slices"
+import (
+	"slices"
+	"github.com/bndrmrtn/tinylm/internal/tokenizer"
+)
 
 type LayerCache struct {
 	Inputs      []float64
@@ -103,7 +106,7 @@ func (n *Network) Backward(
 
 func (n *Network) TrainToken(
 	inputs []float64,
-	expected TokenID,
+	expected tokenizer.TokenID,
 	learningRate float64,
 ) float64 {
 	outputs, caches := n.ForwardCached(inputs)

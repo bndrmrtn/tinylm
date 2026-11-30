@@ -1,14 +1,11 @@
-SIZE ?= 10000
-PROMPT ?= hello
-
 build:
-	@go build -o bin/tinylm .
+	@go build -o bin/tinylm ./cmd/tinylm
 
 train: build
-	@./bin/tinylm train $(SIZE)
+	@./bin/tinylm train
 
 prompt: build
-	@./bin/tinylm $(PROMPT)
+	@./bin/tinylm prompt
 
 run: build
 	@./bin/tinylm
