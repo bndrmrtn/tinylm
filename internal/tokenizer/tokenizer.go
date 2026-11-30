@@ -6,11 +6,13 @@ type TokenID int
 
 const (
 	TokenUNK TokenID = iota
-	TokenBOS
-	TokenEOS
+	TokenBOS         // beginning of sequence
+	TokenEOS         // end of sequence
 	TokenUser
 	TokenAssistant
 	TokenSystem
+	TokenPAD // padding
+	TokenEOT // end of turn
 
 	specialTokenCount
 )
@@ -31,6 +33,8 @@ func NewTokenizer() *Tokenizer {
 	t.register(TokenUser, "<user>")
 	t.register(TokenAssistant, "<assistant>")
 	t.register(TokenSystem, "<system>")
+	t.register(TokenPAD, "<pad>")
+	t.register(TokenEOT, "<eot>")
 
 	return t
 }

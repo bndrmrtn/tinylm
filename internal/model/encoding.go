@@ -26,3 +26,26 @@ func OneHotSequence(tokens []tokenizer.TokenID, vocabSize int) []float64 {
 
 	return result
 }
+
+func PadContext(
+	tokens []tokenizer.TokenID,
+	contextSize int,
+) []tokenizer.TokenID {
+	size := len(tokens)
+
+	if size == contextSize {
+		return tokens
+	}
+
+	if size > contextSize {
+		return tokens[size-contextSize:]
+	}
+
+	result := make([]tokenizer.TokenID, 0, contextSize)
+	for range contextSize - size {
+		result = append(result, tokenizer.TokenPAD)
+	}
+
+	return append(result, tokens...)
+
+}

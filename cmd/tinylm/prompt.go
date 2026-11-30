@@ -13,9 +13,11 @@ import (
 
 func prompt(t *tokenizer.Tokenizer, model *model.LanguageModel) {
 	scanner := bufio.NewScanner(os.Stdin)
+	history := []tokenizer.TokenID{tokenizer.TokenBOS}
+	fmt.Println("Context size:", model.ContextSize)
 
 	for {
-		fmt.Print("Prompt: ")
+		fmt.Print("User: ")
 
 		if !scanner.Scan() {
 			break
@@ -27,22 +29,35 @@ func prompt(t *tokenizer.Tokenizer, model *model.LanguageModel) {
 			break
 		}
 
+		if text == "/reset" {
+			history = []tokenizer.TokenID{tokenizer.TokenBOS}
+			fmt.Println("Conversation reset")
+			continue
+		}
+
 		if text == "" {
 			continue
 		}
 
-		ids := []tokenizer.TokenID{tokenizer.TokenBOS, tokenizer.TokenUser}
-		ids = append(ids, t.Encode(text)...)
-		ids = append(ids, tokenizer.TokenAssistant)
+		history = append(history, tokenizer.TokenUser)
+		history = append(history, t.Encode(text)...)
+		history = append(history, tokenizer.TokenEOT)
+		history = append(history, tokenizer.TokenAssistant)
 
-		if len(ids) < model.ContextSize {
-			fmt.Println("Prompt is too short")
-			continue
+		result := model.GenerateSequence(history, 20)
+
+		if len(result) > 0 {
+			last := result[len(result)-1]
+
+			if last == tokenizer.TokenEOT || last == tokenizer.TokenEOS {
+				result = result[:len(result)-1]
+			}
 		}
 
-		result := model.GenerateSequence(ids, 20)
+		history = append(history, result...)
+		history = append(history, tokenizer.TokenEOT)
 
-		fmt.Println(t.Decode(result))
+		fmt.Println("Assistant:", t.Decode(result))
 	}
 
 	if err := scanner.Err(); err != nil {

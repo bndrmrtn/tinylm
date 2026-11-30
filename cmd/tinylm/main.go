@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"log"
 	"os"
 
@@ -11,10 +12,11 @@ import (
 )
 
 const (
-	contextSize = 3
-	hiddenSize  = 32
-	epochs      = 100
-	modelPath   = "bin/model.gob"
+	contextSize   = 32
+	hiddenSize    = 64
+	embeddingSize = 16
+	epochs        = 100
+	modelPath     = "bin/model.gob"
 )
 
 func main() {
@@ -36,6 +38,7 @@ func main() {
 			tokenizer.Size(),
 			hiddenSize,
 			contextSize,
+			embeddingSize,
 		)
 
 		train(dataset, tokenizer, model)
@@ -53,6 +56,7 @@ func main() {
 		if err != nil {
 			log.Fatal(err)
 		}
+		fmt.Println("Model loaded from storage")
 
 		prompt(cache.Tokenizer, cache.Model)
 

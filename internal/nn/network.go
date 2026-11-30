@@ -2,6 +2,7 @@ package nn
 
 import (
 	"slices"
+
 	"github.com/bndrmrtn/tinylm/internal/tokenizer"
 )
 
@@ -86,7 +87,7 @@ func (n *Network) Backward(
 	caches []LayerCache,
 	gradients []float64,
 	learningRate float64,
-) {
+) []float64 {
 	for i, layer := range slices.Backward(n.Layers) {
 		cache := caches[i]
 
@@ -102,13 +103,15 @@ func (n *Network) Backward(
 			learningRate,
 		)
 	}
+
+	return gradients
 }
 
 func (n *Network) TrainToken(
 	inputs []float64,
 	expected tokenizer.TokenID,
 	learningRate float64,
-) float64 {
+) (float64, []float64) {
 	outputs, caches := n.ForwardCached(inputs)
 
 	probabilities := Softmax(outputs)
@@ -116,7 +119,7 @@ func (n *Network) TrainToken(
 	loss := CrossEntropyLoss(probabilities, expected)
 	gradients := CrossEntropyGradients(probabilities, expected)
 
-	n.Backward(caches, gradients, learningRate)
+	inputGradients := n.Backward(caches, gradients, learningRate)
 
-	return loss
+	return loss, inputGradients
 }

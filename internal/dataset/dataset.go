@@ -4,8 +4,9 @@ import (
 	"bufio"
 	"fmt"
 	"os"
-	"github.com/bndrmrtn/tinylm/internal/tokenizer"
 	"strings"
+
+	"github.com/bndrmrtn/tinylm/internal/tokenizer"
 )
 
 type Message struct {
@@ -106,6 +107,7 @@ func (c Conversation) Encode(t *tokenizer.Tokenizer) []tokenizer.TokenID {
 	for _, message := range c.Messages {
 		ids = append(ids, message.Role)
 		ids = append(ids, t.Encode(message.Content)...)
+		ids = append(ids, tokenizer.TokenEOT)
 	}
 
 	return append(ids, tokenizer.TokenEOS)
