@@ -71,15 +71,26 @@ func (m *LanguageModel) Predict(context []tokenizer.TokenID) []float64 {
 	return nn.Softmax(m.logits(context))
 }
 
-func (m *LanguageModel) Generate(
+func (m *LanguageModel) GenerateWithProbabilities(
 	context []tokenizer.TokenID,
 	temperature float64,
-) tokenizer.TokenID {
+) (tokenizer.TokenID, []float64) {
 	if temperature < 0 || math.IsNaN(temperature) || math.IsInf(temperature, 0) {
 		panic("Invalid temperature")
 	}
 
 	logits := m.logits(context)
+
+	for _, token := range []tokenizer.TokenID{
+		tokenizer.TokenUNK,
+		tokenizer.TokenBOS,
+		tokenizer.TokenPAD,
+		tokenizer.TokenUser,
+		tokenizer.TokenAssistant,
+		tokenizer.TokenSystem,
+	} {
+		logits[token] = math.Inf(-1)
+	}
 
 	best := 0
 	for i, value := range logits {
@@ -90,7 +101,7 @@ func (m *LanguageModel) Generate(
 
 	// Greedy decoding
 	if temperature == 0 {
-		return tokenizer.TokenID(best)
+		return tokenizer.TokenID(best), nn.Softmax(logits)
 	}
 
 	// Scale logits before softmax
@@ -110,11 +121,19 @@ func (m *LanguageModel) Generate(
 		cumulative += probability
 
 		if random < cumulative {
-			return tokenizer.TokenID(i)
+			return tokenizer.TokenID(i), probabilities
 		}
 	}
 
-	return tokenizer.TokenID(best)
+	return tokenizer.TokenID(best), probabilities
+}
+
+func (m *LanguageModel) Generate(
+	context []tokenizer.TokenID,
+	temperature float64,
+) tokenizer.TokenID {
+	token, _ := m.GenerateWithProbabilities(context, temperature)
+	return token
 }
 
 func (m *LanguageModel) GenerateSequence(
@@ -131,12 +150,19 @@ func (m *LanguageModel) GenerateSequenceIter(
 	prompt []tokenizer.TokenID,
 	limit int,
 	temperature float64,
+	observers ...func(tokenizer.TokenID, []float64),
 ) iter.Seq[tokenizer.TokenID] {
 	return func(yield func(tokenizer.TokenID) bool) {
 		context := slices.Clone(prompt)
 
 		for range limit {
-			next := m.Generate(context, temperature)
+			next, probabilities := m.GenerateWithProbabilities(
+				context, temperature,
+			)
+
+			for _, observer := range observers {
+				observer(next, probabilities)
+			}
 
 			if !yield(next) {
 				return

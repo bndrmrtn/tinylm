@@ -20,6 +20,23 @@ func ReLUDerivative(x float64) float64 {
 	return 1
 }
 
+const leakyAlpha = 0.01
+
+func LeakyReLU(x float64) float64 {
+	if x < 0 {
+		return leakyAlpha * x
+	}
+	return x
+}
+
+func LeakyReLUDerivative(x float64) float64 {
+	if x < 0 {
+		return leakyAlpha
+	}
+
+	return 1
+}
+
 func Softmax(logits []float64) []float64 {
 	if len(logits) == 0 {
 		return nil

@@ -4,15 +4,15 @@ hidden_size: 64
 embedding_size: 16
 
 epochs: 100
-learning_rate: 0.01
+learning_rate: 0.001
 
 # Optional parent model for continued training.
 from: ""
 
 data:
   - data/conversations.txt
-  - data/memory.txt
-  - data/knowledge.txt
-  - data/reasoning.txt
-  - data/instructions.txt
-  - data/coding.txt
+#  - data/memory.txt
+#  - data/knowledge.txt
+#  - data/reasoning.txt
+#  - data/instructions.txt
+#  - data/coding.txt

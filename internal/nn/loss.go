@@ -3,6 +3,7 @@ package nn
 import (
 	"math"
 	"slices"
+
 	"github.com/bndrmrtn/tinylm/internal/tokenizer"
 )
 
@@ -34,11 +35,19 @@ func SquaredLossGradients(outputs, expected []float64) []float64 {
 	return results
 }
 
-func CrossEntropyLoss(probabilities []float64, expected tokenizer.TokenID) float64 {
-	if expected < 0 || int(expected) >= len(probabilities) {
+func CrossEntropyLoss(logits []float64, expected tokenizer.TokenID) float64 {
+	if expected < 0 || int(expected) >= len(logits) {
 		panic("Invalid expected token")
 	}
-	return -math.Log(probabilities[expected])
+
+	peak := slices.Max(logits)
+
+	var sum float64
+	for _, logit := range logits {
+		sum += math.Exp(logit - peak)
+	}
+
+	return (peak - logits[expected]) + math.Log(sum)
 }
 
 func CrossEntropyGradients(probabilities []float64, expected tokenizer.TokenID) []float64 {

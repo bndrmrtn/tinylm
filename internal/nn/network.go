@@ -40,7 +40,7 @@ func (n *Network) Forward(inputs []float64) []float64 {
 		}
 
 		for j := range inputs {
-			inputs[j] = ReLU(inputs[j])
+			inputs[j] = LeakyReLU(inputs[j])
 		}
 	}
 
@@ -58,7 +58,7 @@ func (n *Network) ForwardCached(inputs []float64) ([]float64, []LayerCache) {
 
 		if i != len(n.Layers)-1 {
 			for j := range cache.Activations {
-				cache.Activations[j] = ReLU(cache.Activations[j])
+				cache.Activations[j] = LeakyReLU(cache.Activations[j])
 			}
 		}
 
@@ -93,7 +93,7 @@ func (n *Network) Backward(
 
 		if i != len(n.Layers)-1 {
 			for j := range gradients {
-				gradients[j] *= ReLUDerivative(cache.RawOutputs[j])
+				gradients[j] *= LeakyReLUDerivative(cache.RawOutputs[j])
 			}
 		}
 
@@ -116,7 +116,7 @@ func (n *Network) TrainToken(
 
 	probabilities := Softmax(outputs)
 
-	loss := CrossEntropyLoss(probabilities, expected)
+	loss := CrossEntropyLoss(outputs, expected)
 	gradients := CrossEntropyGradients(probabilities, expected)
 
 	inputGradients := n.Backward(caches, gradients, learningRate)

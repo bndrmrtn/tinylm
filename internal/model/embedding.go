@@ -18,6 +18,10 @@ func NewEmbedding(vocabSize, embeddingSize int) *Embedding {
 	for i := range vocabSize {
 		weights[i] = make([]float64, embeddingSize)
 
+		if tokenizer.TokenID(i) == tokenizer.TokenPAD {
+			continue
+		}
+
 		for j := range embeddingSize {
 			weights[i][j] = rand.Float64()*0.2 - 0.1
 		}
@@ -53,6 +57,10 @@ func (e *Embedding) Backward(
 	gradients []float64,
 	learningRate float64,
 ) {
+	if token == tokenizer.TokenPAD {
+		return
+	}
+
 	if token < 0 || int(token) >= len(e.Weights) {
 		panic("Invalid token ID")
 	}
