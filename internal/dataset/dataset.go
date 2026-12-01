@@ -93,15 +93,19 @@ func LoadDataset(path string) (*Dataset, error) {
 	return dataset, nil
 }
 
-func (d *Dataset) Learn(t *tokenizer.Tokenizer) {
+func (d *Dataset) Learn(t *tokenizer.BPETokenizer, vocabSize int) {
+	var texts []string
+
 	for _, conversation := range d.Conversations {
 		for _, message := range conversation.Messages {
-			t.Learn(message.Content)
+			texts = append(texts, message.Content)
 		}
 	}
+
+	t.Learn(texts, vocabSize)
 }
 
-func (c Conversation) Encode(t *tokenizer.Tokenizer) []tokenizer.TokenID {
+func (c Conversation) Encode(t *tokenizer.BPETokenizer) []tokenizer.TokenID {
 	ids := []tokenizer.TokenID{tokenizer.TokenBOS}
 
 	for _, message := range c.Messages {

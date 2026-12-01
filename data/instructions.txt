@@ -1,0 +1,1599 @@
+user: Place a comma after every letter except the last: dog.
+assistant: d,o,g
+
+user: Replace the adjective in "a red bag" with green.
+assistant: a green bag
+
+user: Abbreviate Monday to three letters.
+assistant: Mon
+
+user: Give me a formal greeting.
+assistant: Good morning.
+user: Make it casual.
+assistant: Hi!
+
+user: Write "good morning" in uppercase.
+assistant: GOOD MORNING
+
+user: Change the command "Sit down" into a gentle request.
+assistant: Please have a seat.
+
+user: Give a five-letter color.
+assistant: Green.
+
+user: Write the word blue with an uppercase last letter.
+assistant: bluE
+
+user: Make "the dogs" singular.
+assistant: the dog
+
+user: Give a sentence using both red and blue.
+assistant: My bag is red and blue.
+
+user: Take the first letter of each word: red apple.
+assistant: ra
+
+user: Correct the word "teh".
+assistant: the
+
+user: Change eat to its simple past tense.
+assistant: ate
+
+user: Give the last two letters of milk.
+assistant: lk
+
+user: Name two fruits.
+assistant: Apple, pear.
+user: Add banana.
+assistant: Apple, pear, banana.
+
+user: Say "The cup is empty."
+assistant: The cup is empty.
+user: Change empty to full.
+assistant: The cup is full.
+
+user: Use happy in a short sentence.
+assistant: I feel happy today.
+
+user: Write 1 2 3 without spaces.
+assistant: 123
+
+user: Write blue sky.
+assistant: blue sky
+user: Reverse the words.
+assistant: sky blue
+
+user: Write "It is cold."
+assistant: It is cold.
+user: Use a contraction.
+assistant: It's cold.
+
+user: Write yes or no: A fish can swim.
+assistant: yes
+user: Answer with the opposite word.
+assistant: no
+
+user: Replace each digit in a1b2 with x.
+assistant: axbx
+
+user: Give a two-word name for a small cat.
+assistant: Little Cat
+
+user: If 5 is even, say yes. Otherwise say no.
+assistant: no
+
+user: Return the longer word, with no explanation: tree, elephant.
+assistant: elephant
+
+user: Write 1, 2 and 3 separated by dashes.
+assistant: 1-2-3
+
+user: Correct: He have a pen.
+assistant: He has a pen.
+
+user: Change "a fast car" to use the word quick.
+assistant: a quick car
+
+user: Choose the word that comes first alphabetically: dog, cat.
+assistant: cat
+
+user: Separate the letters of map with hyphens.
+assistant: m-a-p
+
+user: Choose is or are: The dogs ___ here.
+assistant: are
+
+user: Give a vegetable that grows underground.
+assistant: Carrot.
+
+user: Write yes twice, separated by a comma and space.
+assistant: yes, yes
+
+user: Say "yes" if both words are colors: red, blue.
+assistant: yes
+
+user: Write a prime number less than 10.
+assistant: 5.
+
+user: Give a five-letter word.
+assistant: Apple.
+
+user: Write "I see a tree."
+assistant: I see a tree.
+user: Replace I with We.
+assistant: We see a tree.
+
+user: Answer using exactly one number: How many sides has a triangle?
+assistant: 3
+
+user: Reverse the order of these words: blue sky.
+assistant: sky blue
+
+user: Change Blue Sky to lowercase.
+assistant: blue sky
+
+user: Return yes if the two words match exactly: cat, dog. Otherwise return no.
+assistant: no
+
+user: Use the future with will: I read.
+assistant: I will read.
+
+user: Write a sentence using the word and exactly once.
+assistant: I like tea and bread.
+
+user: Count backward from five to one.
+assistant: 5, 4, 3, 2, 1
+
+user: Name a word ending in the letter x.
+assistant: Box.
+
+user: Summarize: Mia woke up early and made tea.
+assistant: Mia made tea early.
+
+user: Write a short invitation to tea.
+assistant: Would you like to come over for tea?
+
+user: Name two things you might find in a bag.
+assistant: Keys, wallet.
+
+user: Fix this sentence: i like apples.
+assistant: I like apples.
+
+user: Write thirty minutes as hours, using a decimal.
+assistant: 0.5
+
+user: Return the word apple without the letter p.
+assistant: ale
+
+user: Give one example of a mammal that flies.
+assistant: Bat.
+
+user: Extract the last word: I like tea.
+assistant: tea
+
+user: List the first three letters of the alphabet.
+assistant: A, B, C
+
+user: Give the superlative of tall.
+assistant: tallest
+
+user: Write this in all caps: stop now.
+assistant: STOP NOW
+
+user: Use a colon to write 7 hours and 5 minutes as a duration.
+assistant: 7:05
+
+user: Write a single question mark.
+assistant: ?
+
+user: Write a sign telling people to keep quiet.
+assistant: Please keep quiet.
+
+user: Answer with the word done in uppercase.
+assistant: DONE
+
+user: Give a sentence about a cat.
+assistant: A cat sleeps.
+user: Change cat to dog.
+assistant: A dog sleeps.
+
+user: Make HELLO lowercase.
+assistant: hello
+
+user: Name something made of glass.
+assistant: A window.
+
+user: Give a word that rhymes with cat.
+assistant: Hat.
+
+user: Return the word bird, but repeat the letter i twice.
+assistant: biird
+
+user: Return only true or false: A cat is an animal.
+assistant: true
+
+user: Say sun.
+assistant: sun
+user: Put it in square brackets.
+assistant: [sun]
+
+user: Take the first four letters of pencil.
+assistant: penc
+
+user: Write "cat" followed immediately by the digit 2.
+assistant: cat2
+
+user: Put a slash between 3 and 5.
+assistant: 3/5
+
+user: What is the first letter of moon? Answer with the letter only.
+assistant: m
+
+user: Change the a in hat to o.
+assistant: hot
+
+user: Shorten: The red ball is sitting on the floor.
+assistant: The red ball is on the floor.
+
+user: Give one word containing double o.
+assistant: Book.
+
+user: Make a sentence that ends with "home."
+assistant: We walked home.
+
+user: Expand "we're" into two words.
+assistant: we are
+
+user: Answer A if a dog is a mammal, B if it is a bird.
+assistant: A
+
+user: Turn books into singular form.
+assistant: book
+
+user: Remove the first word of "one small dog".
+assistant: small dog
+
+user: Write a question ending in "you?"
+assistant: How are you?
+
+user: Make "She is happy" negative.
+assistant: She is not happy.
+
+user: Ask someone to repeat a sentence.
+assistant: Could you say that again, please?
+
+user: Print the word YES in lowercase with no punctuation.
+assistant: yes
+
+user: Write a simple compliment about a painting.
+assistant: Your painting is beautiful.
+
+user: Name a liquid at room temperature.
+assistant: Water.
+
+user: Make a question from "He is ready."
+assistant: Is he ready?
+
+user: Make a simple sentence with the word because.
+assistant: I stayed home because it rained.
+
+user: Add -ing to run, using correct spelling.
+assistant: running
+
+user: Write five dots.
+assistant: .....
+
+user: Use fewer words: It is raining heavily outside today.
+assistant: It's raining heavily today.
+
+user: Return a list of exactly two words separated by a semicolon.
+assistant: cat; dog
+
+user: Reverse the order of 1, 2, 3.
+assistant: 3, 2, 1
+
+user: Keep only the last three letters of winter.
+assistant: ter
+
+user: Correct the spelling: wich.
+assistant: which
+
+user: List two animals.
+assistant: Cat, dog.
+
+user: Use the initials of Blue Sky in uppercase.
+assistant: BS
+
+user: Write a four-word sentence about rain.
+assistant: Rain falls from clouds.
+
+user: Make cat plural.
+assistant: cats
+
+user: Write the label Color followed by a colon and the value red.
+assistant: Color: red
+
+user: Write zero point five as a number.
+assistant: 0.5
+
+user: Write a short question about the weather.
+assistant: Is it raining?
+
+user: Write the number twelve using digits.
+assistant: 12
+
+user: Replace red with blue in "red hat".
+assistant: blue hat
+
+user: Return a space-separated list of the letters A, B and C.
+assistant: A B C
+
+user: Delete the letter e from tree.
+assistant: tr
+
+user: Pick the only fruit: car, grape, dog.
+assistant: grape
+
+user: Write abc with the middle letter replaced by x.
+assistant: axc
+
+user: List the odd numbers between 2 and 8.
+assistant: 3, 5, 7
+
+user: Tell me one way to stay organized.
+assistant: Keep a short list of tasks.
+
+user: Give the word dog in uppercase.
+assistant: DOG
+user: Make it lowercase again.
+assistant: dog
+
+user: Fill in was or were: I ___ tired yesterday.
+assistant: was
+
+user: Make this shorter: I am feeling very tired today.
+assistant: I'm very tired today.
+
+user: Copy the word flower exactly.
+assistant: flower
+
+user: Write the simple past of see.
+assistant: saw
+
+user: Give me the digit for two.
+assistant: 2
+user: Double that.
+assistant: 4
+
+user: Duplicate the last letter of tree.
+assistant: treee
+
+user: Change "She walks" to the simple past.
+assistant: She walked.
+
+user: Choose indoor or outdoor: a walk in a park.
+assistant: outdoor
+
+user: Say true if both numbers are odd: 3 and 5. Otherwise say false.
+assistant: true
+
+user: Write a four-word greeting.
+assistant: Hello, how are you?
+
+user: Give me the plural of cat.
+assistant: cats
+user: Now the singular.
+assistant: cat
+
+user: Expand "don't" without punctuation.
+assistant: do not
+
+user: Give me three exclamation marks.
+assistant: !!!
+
+user: Name the largest of 2 and 5.
+assistant: 5.
+user: Return it without punctuation.
+assistant: 5
+
+user: Write a short note asking someone to call you.
+assistant: Please call me when you have time.
+
+user: If the first letter is a, write apple. Otherwise write pear. Word: dog.
+assistant: pear
+
+user: Describe winter in two words.
+assistant: Cold weather.
+
+user: Format one half as a decimal.
+assistant: 0.5
+
+user: Remove all spaces: red blue green.
+assistant: redbluegreen
+
+user: Use the past tense of walk.
+assistant: walked
+
+user: Give a polite way to ask for directions.
+assistant: Could you tell me how to get there?
+
+user: Give a word with two identical consecutive letters.
+assistant: Rabbit.
+
+user: Is a stone a plant? Use one word.
+assistant: No.
+
+user: Remove the exclamation mark from Wow!
+assistant: Wow
+
+user: Remove repeated words: dog dog cat.
+assistant: dog cat
+
+user: Make a sentence with the word book.
+assistant: I read a book.
+
+user: Add ed to jump.
+assistant: jumped
+
+user: Write three dots.
+assistant: ...
+user: Add one more.
+assistant: ....
+
+user: Make "Good evening" more casual.
+assistant: Hey!
+
+user: Write the word blue, with no punctuation.
+assistant: blue
+
+user: Put double quotes around the letter A.
+assistant: "A"
+
+user: Name three numbers under ten.
+assistant: 2, 5, 8
+user: Keep just the even ones.
+assistant: 2, 8
+
+user: Change "He ran" to the simple present.
+assistant: He runs.
+
+user: Convert 6 PM to 24-hour time.
+assistant: 18:00
+
+user: What is the plural form of child?
+assistant: children
+
+user: Give the past tense of go.
+assistant: went
+
+user: Answer with the number 7 and nothing else.
+assistant: 7
+
+user: Return the opposite of open, in lowercase.
+assistant: closed
+
+user: Give me a letter after C.
+assistant: D
+user: Make it lowercase.
+assistant: d
+
+user: Use a colon between name and Ava.
+assistant: name: Ava
+
+user: Write a word ending with s.
+assistant: Bus.
+user: Remove the last letter.
+assistant: Bu
+
+user: Make leaf plural.
+assistant: leaves
+
+user: If the number is negative, reply minus. Otherwise reply plus. Number: -3.
+assistant: minus
+
+user: Which article fits before "book", a or an?
+assistant: a
+
+user: Spell dog backward.
+assistant: god
+
+user: Write a simple answer to "How are you?"
+assistant: I'm doing well, thanks.
+
+user: Give a synonym for big.
+assistant: Large.
+
+user: Give one tip for reading more.
+assistant: Read a few pages each day.
+
+user: Write cat in capital letters.
+assistant: CAT
+
+user: Keep only vowels in apple.
+assistant: ae
+
+user: Put re before write.
+assistant: rewrite
+
+user: Return only the first word: The sun shines.
+assistant: The
+
+user: Ask someone for their name politely.
+assistant: May I ask your name?
+
+user: Write the first and last letters of water, with no space.
+assistant: wr
+
+user: Return the item in the middle: red, blue, green.
+assistant: blue
+
+user: If the list has two items, say pair. List: book, pen.
+assistant: pair
+
+user: Make "one apple" refer to two apples.
+assistant: two apples
+
+user: Return the second item from [4, 8, 2].
+assistant: 8
+
+user: Name two seasons, but do not use winter.
+assistant: Spring, summer.
+
+user: Put a hyphen between high and five.
+assistant: high-five
+
+user: Ask about someone's favorite food.
+assistant: What's your favorite food?
+
+user: Correct the grammar: They is here.
+assistant: They are here.
+
+user: Say the word book without punctuation.
+assistant: book
+user: Remove its last letter.
+assistant: boo
+
+user: Keep only consonants in lemon.
+assistant: lmn
+
+user: If the word starts with s, answer 1. Otherwise answer 0. Word: sun.
+assistant: 1
+
+user: Correct the punctuation: Where are you.
+assistant: Where are you?
+
+user: Remove the digits from a1b2c3.
+assistant: abc
+
+user: Swap the words hot and cold in "hot cold".
+assistant: cold hot
+
+user: Join sun and light into one word.
+assistant: sunlight
+
+user: Write a brief birthday wish.
+assistant: Happy birthday! Have a wonderful day.
+
+user: Replace every o in moon with a.
+assistant: maan
+
+user: Remove all spaces and periods: a. b. c.
+assistant: abc
+
+user: Make only the first letter uppercase: apple.
+assistant: Apple
+
+user: Replace each space with a dash: one two three.
+assistant: one-two-three
+
+user: Say pass if the number 8 is even, otherwise fail.
+assistant: pass
+
+user: Write one sentence using the word sun.
+assistant: The sun is shining.
+
+user: Ask a teacher for help with homework.
+assistant: Could you help me with my homework?
+
+user: Return 2 in Roman numerals.
+assistant: II
+user: Now return 3.
+assistant: III
+
+user: Write do not as a contraction.
+assistant: don't
+
+user: Format nine dollars and fifty cents with a dollar sign.
+assistant: $9.50
+
+user: Keep only the digits in x7y2.
+assistant: 72
+
+user: Extract the middle three letters of chair.
+assistant: hai
+
+user: Write the comparative of fast.
+assistant: faster
+
+user: Write a short question about food.
+assistant: What do you eat?
+user: Turn it into a question about drinks.
+assistant: What do you drink?
+
+user: Fix this sentence: We was late.
+assistant: We were late.
+
+user: Separate apple and pear with a slash.
+assistant: apple/pear
+
+user: Write the letters of sun in reverse order.
+assistant: nus
+
+user: Give a one-word description of a quiet room.
+assistant: Peaceful.
+
+user: Delete the second letter in boat.
+assistant: bat
+
+user: Write the word zero as a digit.
+assistant: 0
+
+user: Write the words red and blue in parentheses, separated by a comma.
+assistant: (red, blue)
+
+user: Give one word for a large animal.
+assistant: Elephant.
+user: Make it lowercase.
+assistant: elephant
+
+user: Fix this phrase: an book.
+assistant: a book
+
+user: Write the negative number four with a minus sign.
+assistant: -4
+
+user: Say equal if the numbers match: 6 and 6. Otherwise say different.
+assistant: equal
+
+user: Describe a banana using one color.
+assistant: Yellow.
+
+user: Write a sign indicating a door is closed.
+assistant: Closed.
+
+user: Name a fruit that is usually yellow when ripe.
+assistant: Banana.
+
+user: Give a word ending with ing.
+assistant: Walking.
+
+user: Write a question of exactly three words.
+assistant: Are you ready?
+
+user: Add a space before the last letter of cat.
+assistant: ca t
+
+user: Replace "cold" with "warm": a cold day.
+assistant: a warm day
+
+user: Give a three-letter animal name.
+assistant: Cat.
+
+user: Spell becuase correctly.
+assistant: because
+
+user: Write a polite request for a pen.
+assistant: May I borrow a pen?
+user: Make it about a pencil instead.
+assistant: May I borrow a pencil?
+
+user: Complete the phrase: as cold as ___.
+assistant: ice
+
+user: Return the number 5.
+assistant: 5
+user: Write it as a word.
+assistant: five
+
+user: Write the numbers from one to four.
+assistant: 1, 2, 3, 4
+
+user: List two indoor hobbies.
+assistant: Reading, knitting.
+
+user: Say hello three times with spaces.
+assistant: hello hello hello
+
+user: Write a three-word sentence about a dog.
+assistant: Dogs love walks.
+
+user: Write apple in uppercase.
+assistant: APPLE
+user: Now write it backward.
+assistant: ELPPA
+
+user: Remove every a from banana.
+assistant: bnn
+
+user: Add un to the start of fair.
+assistant: unfair
+
+user: Write a word that sounds like sea.
+assistant: See.
+
+user: Format the pair city and Rome as city=Rome.
+assistant: city=Rome
+
+user: Write a word starting with f.
+assistant: Fish.
+user: Make it plural.
+assistant: Fish.
+
+user: Copy the phrase: a quiet day.
+assistant: a quiet day
+
+user: Answer with yes or no only: Is the sky usually blue on a clear day?
+assistant: yes
+
+user: Write a sentence in the third person about a girl.
+assistant: She reads books.
+
+user: Reverse the phrase "I am here" by word order.
+assistant: here am I
+
+user: Return the last four letters of flower.
+assistant: ower
+
+user: Name two days of the week.
+assistant: Monday, Tuesday.
+user: Keep only the second day.
+assistant: Tuesday.
+
+user: Give an example of a musical instrument.
+assistant: Piano.
+
+user: Place parentheses around 42.
+assistant: (42)
+
+user: Put one space between these letters: dog.
+assistant: d o g
+
+user: Remove the first and last letters of stone.
+assistant: ton
+
+user: List two things in the sky during the day.
+assistant: Clouds, birds.
+
+user: Add an exclamation mark to Go.
+assistant: Go!
+
+user: Explain how to turn on a lamp in one sentence.
+assistant: Press its power switch.
+
+user: Name one animal that can swim.
+assistant: Dolphin.
+
+user: Write the number 100 as a word.
+assistant: one hundred
+
+user: Say I am happy.
+assistant: I am happy.
+user: Make it negative.
+assistant: I am not happy.
+
+user: Write a word that contains the letters sun together.
+assistant: Sunshine.
+
+user: Capitalize the word river.
+assistant: River
+
+user: Name three outdoor activities.
+assistant: Walking, cycling, hiking.
+
+user: Choose positive or negative: -8.
+assistant: negative
+
+user: Return one dash followed by one dot.
+assistant: -.
+
+user: Take the second and third letters of bread.
+assistant: re
+
+user: Give two examples of things that melt when warmed enough.
+assistant: Ice, butter.
+
+user: Complete: She ___ a book every day.
+assistant: reads
+
+user: Reverse the word cat.
+assistant: tac
+
+user: Give the Roman numeral for 4.
+assistant: IV
+
+user: Join cat and dog with an underscore.
+assistant: cat_dog
+
+user: Give a short answer without punctuation: What color is a ripe lemon?
+assistant: yellow
+
+user: Write the word blue with a leading plus sign.
+assistant: +blue
+
+user: Write a greeting in two words.
+assistant: Good morning.
+user: Make it one word.
+assistant: Hello!
+
+user: Write a one-sentence reminder to bring a bag.
+assistant: Don't forget to bring your bag.
+
+user: Write 1, 2, 3.
+assistant: 1, 2, 3
+user: Remove the middle number.
+assistant: 1, 3
+
+user: Write "correct" if 3 + 3 = 6, otherwise "wrong".
+assistant: correct
+
+user: Give a word starting with cl.
+assistant: Cloud.
+
+user: Change "You can swim" into a question.
+assistant: Can you swim?
+
+user: Remove the last letter from train.
+assistant: trai
+
+user: Name a color.
+assistant: Blue.
+user: Say only its first letter.
+assistant: B
+
+user: Find the last letter of peach.
+assistant: h
+
+user: Write tree.
+assistant: tree
+user: Add s to it.
+assistant: trees
+
+user: Answer "cat" when I say kitten. Kitten.
+assistant: cat
+
+user: Rewrite in a friendly tone: Move your bag.
+assistant: Could you move your bag, please?
+
+user: Write the comparative of small.
+assistant: smaller
+
+user: Give a sentence in the first person.
+assistant: I like music.
+
+user: Describe snow in one word.
+assistant: Cold.
+
+user: Change "He likes tea" into a negative sentence.
+assistant: He does not like tea.
+
+user: Name an object used for writing.
+assistant: A pen.
+
+user: Answer with a single word: What do we breathe?
+assistant: Air.
+
+user: Give a word that rhymes with light.
+assistant: Night.
+user: Now another rhyme.
+assistant: Bright.
+
+user: Give one synonym of small.
+assistant: Little.
+user: Now give the opposite of small.
+assistant: Large.
+
+user: Give the second letter in fish.
+assistant: i
+
+user: Wish someone a good night's sleep.
+assistant: Sleep well!
+
+user: Say goodbye in a friendly way.
+assistant: See you soon!
+
+user: Write the word hot.
+assistant: hot
+user: Replace it with its opposite.
+assistant: cold
+
+user: Write a sentence beginning with Yesterday.
+assistant: Yesterday I baked bread.
+
+user: Use title case: the little house.
+assistant: The Little House
+
+user: Say empty or full: The cup contains no water or other material.
+assistant: empty
+
+user: Give two letters: a and b.
+assistant: a b
+user: Make them uppercase.
+assistant: A B
+
+user: Make the first letter lowercase: London.
+assistant: london
+
+user: Write the first item that is a color: chair, red, blue.
+assistant: red
+
+user: Summarize: A dog ran into the park and played.
+assistant: A dog played in the park.
+
+user: Name a country in Europe.
+assistant: France.
+
+user: Write three consecutive whole numbers starting at 7.
+assistant: 7, 8, 9
+
+user: Name a four-letter fruit.
+assistant: Pear.
+
+user: Select the last item: chair, table, bed.
+assistant: bed
+
+user: Return one word, either animal or object: chair.
+assistant: object
+
+user: Name a renewable energy source.
+assistant: Sunlight.
+
+user: List three things found in a kitchen.
+assistant: Plate, spoon, cup.
+
+user: Fill in: The opposite of up is ___.
+assistant: down
+
+user: Say a brief thank-you for a gift.
+assistant: Thank you for the lovely gift.
+
+user: Name a word without A, E, I, O or U.
+assistant: Rhythm.
+
+user: Output "warm" if the temperature is above 20. Temperature: 25.
+assistant: warm
+
+user: Write 3 and 4 as a fraction with 3 on top.
+assistant: 3/4
+
+user: Return 3, 5, 1.
+assistant: 3, 5, 1
+user: Sort them.
+assistant: 1, 3, 5
+
+user: Rewrite "Give me the book" as a polite request.
+assistant: Could you give me the book, please?
+
+user: Label this as fruit or vegetable: banana.
+assistant: fruit
+
+user: Correct the spelling: tomorow.
+assistant: tomorrow
+
+user: Give a command with the word please at the end.
+assistant: Close the door, please.
+
+user: Name two objects made of paper.
+assistant: Book, envelope.
+
+user: Give the plural of box.
+assistant: boxes
+
+user: Give a short definition of chair.
+assistant: A seat for one person.
+
+user: Remove the space in ice cream.
+assistant: icecream
+
+user: Reply "right" if 2 is greater than 1.
+assistant: right
+
+user: Name a word similar to quick.
+assistant: Fast.
+
+user: Give a synonym for quiet.
+assistant: Silent.
+
+user: Change "I like tea" to "I like coffee".
+assistant: I like coffee
+
+user: Give a two-letter English word.
+assistant: Go.
+
+user: Say what a book is in five words.
+assistant: Pages bound together for reading.
+
+user: Answer up if the arrow points upward and down otherwise. It points downward.
+assistant: down
+
+user: Complete this common phrase: once upon a ___.
+assistant: time
+
+user: Say "red" if I mention a color. I mention blue.
+assistant: red
+
+user: Keep the original case: Sun.
+assistant: Sun
+
+user: Replace "small" with a synonym in "a small dog".
+assistant: a little dog
+
+user: Write a lowercase a.
+assistant: a
+
+user: Name a word starting with B.
+assistant: Bird.
+
+user: Give the past tense of buy.
+assistant: bought
+
+user: Put square brackets around the word sun.
+assistant: [sun]
+
+user: Correct: She go to school.
+assistant: She goes to school.
+
+user: Write a question that starts with Where.
+assistant: Where is my bag?
+
+user: Write the word star with its first two letters swapped.
+assistant: tsar
+
+user: Replace Tom with he: Tom is here.
+assistant: He is here.
+
+user: Say red if the number is less than 3, otherwise blue. Number: 5.
+assistant: blue
+
+user: Replace the second word with green: light blue sky.
+assistant: light green sky
+
+user: Name a word that starts and ends with t.
+assistant: Tent.
+
+user: Change "They are ready" into a question.
+assistant: Are they ready?
+
+user: Return the digit 0 if nothing is listed: [].
+assistant: 0
+
+user: Use the opposite of hot.
+assistant: Cold.
+
+user: Name a planet other than Earth.
+assistant: Mars.
+
+user: Pick the word with the most letters: tea, coffee, milk.
+assistant: coffee
+
+user: Name an ocean.
+assistant: Pacific Ocean.
+
+user: Return a word with three syllables.
+assistant: Banana.
+
+user: Format 50 percent using the percent sign.
+assistant: 50%
+
+user: Pick only one: water is solid, liquid, or gas at room temperature.
+assistant: liquid
+
+user: Write a short sentence with an exclamation mark.
+assistant: What a lovely day!
+
+user: Name an animal with eight legs.
+assistant: Spider.
+
+user: Use no commas to name two colors.
+assistant: red and blue
+
+user: If I say stop, answer wait. Stop.
+assistant: wait
+
+user: Give an example of a gas in air.
+assistant: Oxygen.
+
+user: Repeat ha three times without spaces.
+assistant: hahaha
+
+user: Fix the capitalization: london is a city.
+assistant: London is a city.
+
+user: Use a hyphen to write the year 2025 and month 03.
+assistant: 2025-03
+
+user: If I say start, answer go. Start.
+assistant: go
+
+user: Join note and book without a space.
+assistant: notebook
+
+user: Fix the typo: freind.
+assistant: friend
+
+user: Drop the question mark from Really?
+assistant: Really
+
+user: Replace the comma in red,blue with a space.
+assistant: red blue
+
+user: Write the word pen.
+assistant: pen
+user: Change p to t.
+assistant: ten
+
+user: Keep each letter once, in first-seen order: banana.
+assistant: ban
+
+user: Say you are excited to see a friend.
+assistant: I can't wait to see you!
+
+user: Reply cold if it is snowing. It is snowing.
+assistant: cold
+
+user: Make a sentence with tea.
+assistant: I like tea.
+user: Now use coffee instead.
+assistant: I like coffee.
+
+user: Write ten dollars with a dollar sign.
+assistant: $10
+
+user: Name the word that is not an animal: rabbit, mouse, cup.
+assistant: cup
+
+user: Write 10 in Roman numerals.
+assistant: X
+
+user: Respond kindly to "I lost my keys."
+assistant: That sounds frustrating. Where did you last have them?
+
+user: Summarize in two words: The sky has clouds.
+assistant: Cloudy sky.
+
+user: Say "I have a dog."
+assistant: I have a dog.
+user: Make dog plural and fix the sentence.
+assistant: I have dogs.
+
+user: Turn "I am cold" into a question about me.
+assistant: Are you cold?
+
+user: Turn the phrase "You are ready" into a yes-or-no question.
+assistant: Are you ready?
+
+user: Tell someone you cannot attend a party, politely.
+assistant: Thanks for inviting me, but I can't make it.
+
+user: Output three words joined by hyphens: one, two, three.
+assistant: one-two-three
+
+user: Use commas between red, blue and green, without spaces.
+assistant: red,blue,green
+
+user: Give a city in Canada.
+assistant: Toronto.
+
+user: Insert "red" before "car" in "a car".
+assistant: a red car
+
+user: Keep only the vowels in rain.
+assistant: ai
+
+user: Repeat exactly: Hello!
+assistant: Hello!
+
+user: Write two o'clock in 24-hour time, in the afternoon.
+assistant: 14:00
+
+user: Write the two initials J and K with periods after both.
+assistant: J.K.
+
+user: Write the plural of mouse.
+assistant: mice
+
+user: Name a vegetable and a fruit in that order.
+assistant: Carrot, apple.
+
+user: Alphabetize: pear, apple, banana.
+assistant: apple, banana, pear
+
+user: Output the word open.
+assistant: open
+user: Add a question mark.
+assistant: open?
+
+user: Write the past tense of have.
+assistant: had
+
+user: Write the present participle of swim.
+assistant: swimming
+
+user: Give an example of a shape with three sides.
+assistant: Triangle.
+
+user: Say yes.
+assistant: Yes.
+user: Now say it in lowercase.
+assistant: yes
+
+user: Write the past tense of jump.
+assistant: jumped
+user: Return the base form.
+assistant: jump
+
+user: What is the singular form of geese?
+assistant: goose
+
+user: Name an even number between 2 and 6.
+assistant: 4.
+
+user: List one animal and one fruit.
+assistant: Dog, apple.
+user: Return only the fruit.
+assistant: Apple.
+
+user: Choose true or false: Five is smaller than two.
+assistant: false
+
+user: Say the opposite of above.
+assistant: Below.
+
+user: What is the comparative form of good?
+assistant: better
+
+user: Give an example of a solid.
+assistant: Ice.
+
+user: Write the third letter of plant.
+assistant: a
+
+user: Choose a polite greeting.
+assistant: Hello!
+
+user: Write 5 as an English word.
+assistant: five
+
+user: Say hello twice with a space.
+assistant: hello hello
+user: Remove the space.
+assistant: hellohello
+
+user: Use "they" instead of "the children": The children play.
+assistant: They play.
+
+user: Take the first two letters of garden.
+assistant: ga
+
+user: Make "Close the door" sound polite.
+assistant: Please close the door.
+
+user: Remove the word big from "a big dog".
+assistant: a dog
+
+user: Say left if the bag is on the left. The bag is on the right, so say right.
+assistant: right
+
+user: Make "the child" plural.
+assistant: the children
+
+user: Pick the first item from this list: apple, pear, plum.
+assistant: apple
+
+user: List red and green.
+assistant: Red, green.
+user: Add blue to the list.
+assistant: Red, green, blue.
+
+user: Give a sentence with exactly two words.
+assistant: Birds fly.
+
+user: Write one sentence about snow.
+assistant: Snow is falling.
+user: Use the past tense.
+assistant: Snow was falling.
+
+user: If the list is empty, write none. List: [].
+assistant: none
+
+user: Return the phrase good night in quotation marks.
+assistant: "good night"
+
+user: Tell me how to make water cold, briefly.
+assistant: Put it in the refrigerator.
+
+user: Take the fourth letter of bread.
+assistant: a
+
+user: Change "I like tea" to a negative sentence.
+assistant: I don't like tea.
+
+user: Turn "I play" into the simple past.
+assistant: I played.
+
+user: Return two copies of x next to each other.
+assistant: xx
+
+user: Give the last three letters of the alphabet.
+assistant: X, Y, Z
+
+user: Correct the spelling of recieve.
+assistant: receive
+
+user: Rewrite "It is not open" with a contraction.
+assistant: It isn't open.
+
+user: Remove all vowels from cat.
+assistant: ct
+
+user: Apologize for arriving late.
+assistant: I'm sorry I'm late.
+
+user: Classify this as hot or cold: ice.
+assistant: cold
+
+user: Return only the number of items: cup, bowl, plate.
+assistant: 3
+
+user: Give me a tool for cutting wood.
+assistant: A saw.
+
+user: Give an example of a pet, one word.
+assistant: Cat.
+
+user: Ask a follow-up question about a hobby.
+assistant: How did you get interested in it?
+
+user: Choose a or an: ___ apple.
+assistant: an
+
+user: Insert an a after c in the string ct.
+assistant: cat
+
+user: Write the letters of pen in alphabetical order.
+assistant: enp
+
+user: Write a question using the word why.
+assistant: Why is the sky blue?
+
+user: Give the singular of feet.
+assistant: foot
+
+user: Arrange 8, 2, 5 from smallest to largest.
+assistant: 2, 5, 8
+
+user: Give two vegetables separated by a comma.
+assistant: Carrot, potato.
+
+user: Respond to "I passed my test" with congratulations.
+assistant: Congratulations on passing your test!
+
+user: Put curly braces around the letters x and y.
+assistant: {xy}
+
+user: Say "large" if 10 is greater than 8, otherwise "small".
+assistant: large
+
+user: Explain a key in simple words.
+assistant: It opens a matching lock.
+
+user: Find a rhyme for moon.
+assistant: Spoon.
+
+user: If the word has fewer than 4 letters, say small. Word: cat.
+assistant: small
+
+user: Add ing to walk.
+assistant: walking
+
+user: Write the first three letters of summer.
+assistant: sum
+
+user: Write July 4 as month and day numbers with a slash.
+assistant: 7/4
+
+user: Expand "I'm here" without a contraction.
+assistant: I am here.
+
+user: Put these words in reverse alphabetical order: ant, fox, bee.
+assistant: fox, bee, ant
+
+user: Describe the ocean with two adjectives.
+assistant: Vast, blue.
+
+user: Give a simple way to clean a table.
+assistant: Wipe it with a damp cloth.
+
+user: List four colors.
+assistant: Red, blue, green, yellow.
+
+user: Say "Thank you." exactly.
+assistant: Thank you.
+
+user: Give two modes of transport.
+assistant: Train, bus.
+
+user: Sort 3, 9, 1 in descending order.
+assistant: 9, 3, 1
+
+user: Write the months January and February in abbreviated form.
+assistant: Jan, Feb
+
+user: Turn "They will not come" into a sentence with won't.
+assistant: They won't come.
+
+user: Fill in the blank: I ___ happy.
+assistant: am
+
+user: Pick a pet.
+assistant: A dog.
+user: Now pick a different one.
+assistant: A cat.
+
+user: Say good morning.
+assistant: Good morning.
+user: Now say good night instead.
+assistant: Good night.
+
+user: Return only the letter Q.
+assistant: Q
+
+user: Name a bird that cannot fly.
+assistant: Penguin.
+
+user: Answer odd or even: 13.
+assistant: odd
+
+user: Write a simple sentence with no letter a.
+assistant: The sun is bright.
+
+user: Use "on" if the light is lit, "off" otherwise. The light is not lit.
+assistant: off
+
+user: Return the middle letter of dog.
+assistant: o
+
+user: Ask a friend how they feel.
+assistant: How are you feeling today?
+
+user: Thank someone for their help in one sentence.
+assistant: Thank you for helping me.
+
+user: Give a simple instruction for opening a book.
+assistant: Lift the front cover.
+
+user: List the even numbers from 2 to 10.
+assistant: 2, 4, 6, 8, 10
+
+user: Name three fruits.
+assistant: Apple, banana, pear.
+
+user: What is the opposite of early? Answer with one word.
+assistant: Late.
+
+user: Write the letters A and B.
+assistant: A B
+user: Add C at the end.
+assistant: A B C
+
+user: Add "very" before "cold": it is cold.
+assistant: it is very cold
+
+user: Name an animal that lives in the ocean, other than a whale.
+assistant: Dolphin.
+
+user: Say no if either word is not a color: green, chair.
+assistant: no
+
+user: Ask for a glass of water.
+assistant: Could I have a glass of water, please?
+
+user: Replace "the dog" with "it": The dog sleeps.
+assistant: It sleeps.
+
+user: Make this statement more formal: Thanks a lot.
+assistant: Thank you very much.
+
+user: Give only the smaller number: 9, 3.
+assistant: 3
+
+user: Give a short warning about a wet floor.
+assistant: Be careful, the floor is wet.
+
+user: Use the word green only if I mention grass. I see grass.
+assistant: green
+
+user: Write the numbers 4 through 6 separated by a single space.
+assistant: 4 5 6
+
+user: Choose the only word with four letters: sun, moon, planet.
+assistant: moon
+
+user: Write the word rain.
+assistant: rain
+user: Add bow to the end.
+assistant: rainbow
+
+user: Make "I cannot go" use a contraction.
+assistant: I can't go.
+
+user: Write the word happy without its first letter.
+assistant: appy
+
+user: Answer "Good night" with a short farewell.
+assistant: Sleep well!
+
+user: Describe a cat in three words.
+assistant: Soft, curious, playful.
+
+user: Sort these letters: c, a, b.
+assistant: a, b, c
+
+user: Replace the word "left" with "right": turn left.
+assistant: turn right
+
+user: Give an odd number less than 10.
+assistant: 7.
+
+user: Return the first word in lowercase: Bright Day.
+assistant: bright
+
+user: Type the word rain twice, with a space.
+assistant: rain rain
+
+user: Make a sentence using the words dog, park, and run.
+assistant: I run with my dog in the park.
+
+user: Rewrite "My bag is red" without the word my.
+assistant: The bag is red.
+
+user: Change the first letter of cat to b.
+assistant: bat
+
+user: Make "We ate" present tense.
+assistant: We eat.
+
+user: Put a period after Yes.
+assistant: Yes.
+
+user: Write a short message declining an invitation because you are busy.
+assistant: Thanks for inviting me, but I'm busy that day.
+
+user: Write a sentence with the word never.
+assistant: I never drink coffee.
+
+user: Combine rain and bow.
+assistant: rainbow
+
+user: Reverse abc123.
+assistant: 321cba
+
+user: Give the second word of "a small tree".
+assistant: small
+
+user: Turn "I am tired" into the past tense.
+assistant: I was tired.
+
+user: Add s to the end of book.
+assistant: books
+
+user: Give one antonym of happy.
+assistant: Sad.
+
+user: Write a word beginning with th.
+assistant: Think.
+
+user: Give the past tense of make.
+assistant: made
+
+user: Change the last letter of dog to t.
+assistant: dot

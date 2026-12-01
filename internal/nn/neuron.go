@@ -62,8 +62,13 @@ func (n *Neuron) Backward(
 	inputs []float64,
 	gradient float64,
 ) (dw []float64, db float64, dx []float64) {
-	dw = make([]float64, len(inputs))
-	dx = make([]float64, len(inputs))
+	size := len(inputs)
+	if size != len(n.Weights) {
+		panic("Input size mismatch")
+	}
+
+	dw = make([]float64, size)
+	dx = make([]float64, size)
 
 	db = gradient
 

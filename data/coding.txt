@@ -1,0 +1,1521 @@
+user: Convert string "42" to int in Java.
+assistant: Integer.parseInt("42")
+
+user: Loop through the values of C# array a.
+assistant: foreach (int x in a) { Console.WriteLine(x); }
+
+user: What is a constructor in C#?
+assistant: A special member that initializes an object or type.
+
+user: Does a Java constructor declare a return type?
+assistant: No.
+
+user: What is a string?
+assistant: A sequence of text characters or bytes.
+
+user: What does Math.floor(2.9) return in JavaScript?
+assistant: 2.
+
+user: Split "a b c" into words in Python.
+assistant: "a b c".split()
+
+user: What does javac do?
+assistant: Compiles Java source code.
+
+user: Append 7 to an existing Go slice s.
+assistant: s = append(s, 7)
+
+user: How do you spell false in Python?
+assistant: False
+
+user: Get the number of UTF-16 code units in Java string s.
+assistant: s.length()
+
+user: What is defer in Go used for?
+assistant: Scheduling a function call to run when the surrounding function returns.
+
+user: What is the first index of a Go array?
+assistant: 0.
+
+user: What is a null value?
+assistant: A special value representing the absence of an object or value in many languages.
+
+user: Show a traditional Java main method.
+assistant: public static void main(String[] args) {}
+
+user: How do you check if int x is positive in Java?
+assistant: if (x > 0) {}
+
+user: What is the Python file extension?
+assistant: .py
+
+user: What is a syntax error?
+assistant: A violation of a language's grammar.
+
+user: Declare a double variable price in Java.
+assistant: double price = 2.5;
+
+user: Negate a Java Boolean variable ok.
+assistant: !ok
+
+user: Write a Java array of integers containing 1 and 2.
+assistant: int[] a = {1, 2};
+
+user: Join Java strings a and b.
+assistant: a + b
+
+user: What does !false evaluate to in Go?
+assistant: true.
+
+user: Which Python function computes square roots in math?
+assistant: math.sqrt.
+
+user: What does undefined mean in JavaScript?
+assistant: A value indicating that something has not been assigned a defined value.
+
+user: What is an API?
+assistant: An interface that allows software components to communicate.
+
+user: Get the number of elements in C# list a.
+assistant: a.Count
+
+user: Write a Go function that returns whether n is even.
+assistant: func even(n int) bool { return n%2 == 0 }
+
+user: How do you check a JavaScript value's type?
+assistant: typeof value
+
+user: Write a Java method that returns true if x is even.
+assistant: static boolean even(int x) { return x % 2 == 0; }
+
+user: What is a pointer in Go?
+assistant: A value that holds the address of another value.
+
+user: Access the first element of a Python list a.
+assistant: a[0]
+
+user: What is a queue?
+assistant: A collection that typically removes the oldest added item first.
+
+user: Declare a Boolean named done in JavaScript.
+assistant: let done = false;
+
+user: Loop over a Python list items.
+assistant: for item in items: print(item)
+
+user: Does Python require a variable type declaration?
+assistant: No. Names are bound to objects dynamically.
+
+user: Check if Java ArrayList a is empty.
+assistant: a.isEmpty()
+
+user: Select an HTML element by ID title in JavaScript.
+assistant: document.getElementById("title")
+
+user: Decrement count in Go.
+assistant: count--
+
+user: What is an integer?
+assistant: A whole number, such as -3 or 42.
+
+user: Check if a C# string s is null or empty.
+assistant: string.IsNullOrEmpty(s)
+
+user: Assign 4 to key x in an existing Go map m.
+assistant: m["x"] = 4
+
+user: Check that integer x is not zero in C#.
+assistant: x != 0
+
+user: How do you write an infinite loop in Python?
+assistant: while True: pass
+
+user: Write a static C# method that returns 5.
+assistant: static int Five() { return 5; }
+
+user: What is for...of used for in JavaScript?
+assistant: Iterating over values of an iterable.
+
+user: Access the first JavaScript array element.
+assistant: a[0]
+
+user: Create a C# dictionary from string to int.
+assistant: Dictionary<string, int> d = new Dictionary<string, int>();
+
+user: How do you start a goroutine in Go?
+assistant: go f()
+
+user: Define a public integer property named Age in C#.
+assistant: public int Age { get; set; }
+
+user: What does 7 % 2 return in Java?
+assistant: 1.
+
+user: Read key x from Python dictionary d.
+assistant: d["x"]
+
+user: Write an infinite loop in Go.
+assistant: for {}
+
+user: What is pass used for in Python?
+assistant: As a statement that does nothing.
+
+user: What is the zero value of a Go map?
+assistant: nil.
+
+user: What is a function?
+assistant: A reusable block of code that can accept inputs and return a result.
+
+user: Define a private integer field named count in C#.
+assistant: private int count;
+
+user: What is pseudocode?
+assistant: An informal description of an algorithm using code-like language.
+
+user: Create a JavaScript object with name Ada.
+assistant: const obj = {name: "Ada"};
+
+user: What does Boolean(0) return in JavaScript?
+assistant: false.
+
+user: Increment an integer n in Java.
+assistant: n++;
+
+user: What is a variable?
+assistant: A named place or binding for a value.
+
+user: Remove and return the last element of Python list a.
+assistant: a.pop()
+
+user: Convert an integer n to text in Python.
+assistant: str(n)
+
+user: Write a static Java method returning 5.
+assistant: static int five() { return 5; }
+
+user: Write a Python lambda that doubles x.
+assistant: lambda x: x * 2
+
+user: Declare an int x equal to 5 in Java.
+assistant: int x = 5;
+
+user: What is the default value of a Java int instance field?
+assistant: 0.
+
+user: Turn Java string s into uppercase.
+assistant: s.toUpperCase()
+
+user: Declare a constant int in C#.
+assistant: const int Size = 10;
+
+user: What is a byte?
+assistant: A unit of eight bits.
+
+user: Print x without a newline in C#.
+assistant: Console.Write(x);
+
+user: Loop over values of JavaScript array a.
+assistant: for (const x of a) { console.log(x); }
+
+user: Join two Python strings a and b.
+assistant: a + b
+
+user: Set a Python variable ready to true.
+assistant: ready = True
+
+user: Does len on a Go string count bytes or runes?
+assistant: Bytes.
+
+user: What is [1, 2, 3][1] in Python?
+assistant: 2.
+
+user: Make a Go slice of length 5.
+assistant: s := make([]int, 5)
+
+user: What does JVM stand for?
+assistant: Java Virtual Machine.
+
+user: Assign the integer 5 to x in Python.
+assistant: x = 5
+
+user: Convert string s to a byte slice in Go.
+assistant: []byte(s)
+
+user: Filter positive numbers from JavaScript array a.
+assistant: a.filter(x => x > 0)
+
+user: What is a conditional?
+assistant: Code that runs depending on whether a condition is true.
+
+user: Add 1 to the start of JavaScript array a.
+assistant: a.unshift(1);
+
+user: Check if key x exists in Python dict d.
+assistant: "x" in d
+
+user: Which package parses a decimal integer string in Go?
+assistant: strconv
+
+user: How do you write an equality comparison in C#?
+assistant: x == y
+
+user: Delete key a from a Go map m.
+assistant: delete(m, "a")
+
+user: What is a method?
+assistant: A function associated with a type or object.
+
+user: What does break do in a JavaScript loop?
+assistant: Exits the loop.
+
+user: What does addEventListener do in JavaScript?
+assistant: Registers a function to run when an event occurs.
+
+user: Swap existing x and y in Go.
+assistant: x, y = y, x
+
+user: What function starts a Go executable?
+assistant: func main() {}
+
+user: Add a string to C# list a.
+assistant: a.Add("hello");
+
+user: Read a line of user input in Python.
+assistant: input()
+
+user: Get the first char of a nonempty Java string s.
+assistant: s.charAt(0)
+
+user: How do I declare x in Go?
+assistant: x := 5
+user: Can I change it later?
+assistant: Yes, with x = 6 for example.
+
+user: What keyword exits a Go loop?
+assistant: break
+
+user: Declare a double value of 2.5 in C#.
+assistant: double price = 2.5;
+
+user: What does static mean for a C# method?
+assistant: It belongs to the type, not a particular instance.
+
+user: How do I print a number in C#?
+assistant: Console.WriteLine(3);
+user: How about text?
+assistant: Console.WriteLine("hi");
+
+user: What is Python's logical AND operator?
+assistant: and
+
+user: Set a new local string name to Ada in Go.
+assistant: name := "Ada"
+
+user: What is a compiler?
+assistant: A program that translates code into another form.
+
+user: How do you print Hello in Go?
+assistant: fmt.Println("Hello")
+
+user: Convert string "42" to a number in JavaScript.
+assistant: Number("42")
+
+user: What Java keyword catches an exception?
+assistant: catch
+
+user: Create a C# object of class Dog.
+assistant: Dog dog = new Dog();
+
+user: Get the keys of a JavaScript object obj.
+assistant: Object.keys(obj)
+
+user: Print a value x in Java without a newline.
+assistant: System.out.print(x);
+
+user: Get the address of Go variable x.
+assistant: &x
+
+user: What is the value of len([]int{2, 4, 6}) in Go?
+assistant: 3.
+
+user: What is an argument?
+assistant: A value supplied when calling a function.
+
+user: Can a Go array change its length?
+assistant: No. Its length is part of its type.
+
+user: Create an instance of Java class Dog.
+assistant: Dog dog = new Dog();
+
+user: Import Java's ArrayList type.
+assistant: import java.util.ArrayList;
+
+user: Loop over the values of a Go slice s.
+assistant: for _, v := range s { fmt.Println(v) }
+
+user: Declare a constant binding named pi in JavaScript.
+assistant: const pi = 3.14;
+
+user: Get the length of C# string s.
+assistant: s.Length
+
+user: What is the result of !true in JavaScript?
+assistant: false.
+
+user: Create a Java string named name.
+assistant: String name = "Ada";
+
+user: Remove value 3 from C# list of ints a.
+assistant: a.Remove(3);
+
+user: What is an algorithm?
+assistant: A sequence of steps for solving a problem.
+
+user: Write a Java for loop printing 0, 1, 2.
+assistant: for (int i = 0; i < 3; i++) { System.out.println(i); }
+
+user: Remove and return the last JavaScript array element.
+assistant: a.pop()
+
+user: What does 7 % 3 return in Python?
+assistant: 1.
+
+user: Call a JavaScript function f without arguments.
+assistant: f()
+
+user: Write a Python function that adds two numbers.
+assistant: def add(a, b): return a + b
+
+user: What is a logic error?
+assistant: Code that runs but produces an unintended result.
+
+user: Why assign append's result in Go?
+assistant: Append returns the updated slice, possibly backed by a new array.
+
+user: Check if C# list a contains 5.
+assistant: a.Contains(5)
+
+user: Write a C# method that doubles a number.
+assistant: static int Double(int n) { return n * 2; }
+
+user: What is self usually used for in Python methods?
+assistant: Referring to the current instance.
+
+user: What is a base case in recursion?
+assistant: A condition that stops further recursive calls.
+
+user: Check whether n is even in Go.
+assistant: n%2 == 0
+
+user: What creates a Go slice?
+assistant: make([]int, 3)
+user: How long is it?
+assistant: 3.
+
+user: Declare a constant size equal to 10 in Go.
+assistant: const size = 10
+
+user: Get the value of key x from Java map m.
+assistant: m.get("x")
+
+user: Get a random number from 0 inclusive to 1 exclusive in JavaScript.
+assistant: Math.random()
+
+user: What is a loop?
+assistant: A way to repeat a block of code.
+
+user: What keyword creates an object in C#?
+assistant: new
+
+user: Get the first element of Java ArrayList a.
+assistant: a.get(0)
+
+user: Create an empty map from strings to ints in Go.
+assistant: m := make(map[string]int)
+
+user: Which symbol introduces a base class in C#?
+assistant: A colon.
+
+user: Create an array of three integers in Go.
+assistant: a := [3]int{1, 2, 3}
+
+user: What does cap(s) return in Go?
+assistant: The capacity of slice s.
+
+user: What is an index?
+assistant: A position or key used to access an element.
+
+user: Write a Go function that adds two integers.
+assistant: func add(a, b int) int { return a + b }
+
+user: What does break do in a Java loop?
+assistant: Exits the loop.
+
+user: Declare a bool named ready in C#.
+assistant: bool ready = true;
+
+user: Can the length of a Java array change after creation?
+assistant: No.
+
+user: Create a Go slice with 2 and 4.
+assistant: s := []int{2, 4}
+
+user: What does len([1, 2, 3]) return?
+assistant: 3.
+
+user: How do you export a Go identifier?
+assistant: Start its name with an uppercase letter.
+
+user: Can Go infer a variable type with :=?
+assistant: Yes.
+
+user: How do you write a JavaScript line comment?
+assistant: Start the line with //.
+
+user: What keyword declares a function in Go?
+assistant: func
+
+user: How do you define a JavaScript function named greet?
+assistant: function greet() {}
+
+user: What is programming?
+assistant: Writing instructions that a computer can execute.
+
+user: Which Go package provides Println?
+assistant: fmt
+
+user: What is the zero value of bool in Go?
+assistant: false.
+
+user: Write an if-else example in Go.
+assistant: if ok { fmt.Println("yes") } else { fmt.Println("no") }
+
+user: Create a JavaScript array with 1, 2, 3.
+assistant: const a = [1, 2, 3];
+
+user: Convert int n to text in Java.
+assistant: String.valueOf(n)
+
+user: What does === do in JavaScript?
+assistant: Compares values without type coercion.
+
+user: Join two strings a and b in C#.
+assistant: a + b
+
+user: Can a C# array grow in place?
+assistant: No. Its length is fixed.
+
+user: Which operator negates a Boolean in JavaScript?
+assistant: !
+
+user: What is 7 % 2 in C#?
+assistant: 1.
+
+user: Why split code into functions?
+assistant: To make it easier to reuse, test, and understand.
+
+user: Show a JavaScript template literal using name.
+assistant: `Hello, ${name}`
+
+user: Create an unbuffered channel of integers in Go.
+assistant: ch := make(chan int)
+
+user: Create a Java int array of length 5.
+assistant: int[] a = new int[5];
+
+user: What does true && false return in Java?
+assistant: false.
+
+user: Which keywords handle exceptions in Python?
+assistant: try and except.
+
+user: Receive from channel ch in Go.
+assistant: x := <-ch
+
+user: Print a string without adding a newline in Go.
+assistant: fmt.Print("hello")
+
+user: Add 2 to an existing variable n in Go.
+assistant: n += 2
+
+user: What is debugging?
+assistant: Finding and fixing problems in a program.
+
+user: How do you concatenate strings a and b in JavaScript?
+assistant: a + b
+
+user: Declare an integer x with value 5 in Go.
+assistant: var x int = 5
+
+user: What does fmt.Println add after its output?
+assistant: A newline.
+
+user: What is a floating-point number?
+assistant: A numeric value that can represent fractions approximately.
+
+user: Does Java allow a String's contents to change in place?
+assistant: No. Strings are immutable.
+
+user: How do you import the math module in Python?
+assistant: import math
+
+user: How can I print text in Go?
+assistant: fmt.Println("hello")
+user: Which package?
+assistant: fmt.
+
+user: What does JavaScript's filter method do?
+assistant: Returns elements that pass a test in a new array.
+
+user: Add key x with value 1 to Java HashMap m.
+assistant: m.put("x", 1);
+
+user: What does len("cat") return in Go?
+assistant: 3.
+
+user: What does private usually mean in C#?
+assistant: The member is accessible only within its containing type.
+
+user: Format an integer using fmt.Printf in Go.
+assistant: fmt.Printf("%d", n)
+
+user: What is the usual Go file extension?
+assistant: .go
+
+user: Get the first value of C# array a.
+assistant: a[0]
+
+user: Which Java keyword declares implementation of an interface?
+assistant: implements
+
+user: Access the first element of C# list a.
+assistant: a[0]
+
+user: What is a software library?
+assistant: Reusable code that programs can use.
+
+user: Assign 8 to an existing Go variable x.
+assistant: x = 8
+
+user: Convert a C# list a into an array.
+assistant: a.ToArray()
+
+user: What is the file extension for C# source code?
+assistant: .cs
+
+user: What is Python's logical OR operator?
+assistant: or
+
+user: What does 3 + 4 evaluate to in JavaScript?
+assistant: 7.
+
+user: Which Java keyword specifies a superclass?
+assistant: extends
+
+user: Send 3 to a Go channel ch.
+assistant: ch <- 3
+
+user: What keyword declares a C# interface?
+assistant: interface
+
+user: What is 7 / 2 using C# ints?
+assistant: 3.
+
+user: Write a JavaScript if statement checking n > 0.
+assistant: if (n > 0) { console.log(n); }
+
+user: Access the name property of JavaScript object obj.
+assistant: obj.name
+
+user: Create a Python list of three numbers.
+assistant: items = [1, 2, 3]
+
+user: What type is 3.5 in Python?
+assistant: float.
+
+user: What does 5 === "5" return in JavaScript?
+assistant: false.
+
+user: Write a static Java method that adds two ints.
+assistant: static int add(int a, int b) { return a + b; }
+
+user: Declare a Boolean named ready as true in Go.
+assistant: ready := true
+
+user: Convert text to lowercase in Python.
+assistant: s.lower()
+
+user: Create an error with message bad input in Go.
+assistant: errors.New("bad input")
+
+user: Create a Java ArrayList of strings.
+assistant: ArrayList<String> a = new ArrayList<>();
+
+user: Dereference a Go pointer p.
+assistant: *p
+
+user: Declare an empty class Dog in Java.
+assistant: class Dog {}
+
+user: Show a simple Python while loop.
+assistant: while n > 0: n -= 1
+
+user: Find the sum of numbers in a Python list a.
+assistant: sum(a)
+
+user: What is an object in programming?
+assistant: A value that can contain data and behavior.
+
+user: What keyword defines a Go function?
+assistant: func.
+user: What keyword returns a value?
+assistant: return.
+
+user: What is the file extension for Java source code?
+assistant: .java
+
+user: Import the fmt package in Go.
+assistant: import "fmt"
+
+user: What is the zero value of int in Go?
+assistant: 0.
+
+user: How do you get the length of a string s in Python?
+assistant: len(s)
+
+user: Declare a decimal value of 2.5 in C#.
+assistant: decimal price = 2.5m;
+
+user: Which keyword creates an object in Java?
+assistant: new
+
+user: What is a map in programming?
+assistant: A collection that associates keys with values.
+
+user: What keyword defines a class in Python?
+assistant: class
+
+user: Show a C# while loop decreasing n.
+assistant: while (n > 0) { n--; }
+
+user: What does 7 / 2 return with Java int operands?
+assistant: 3.
+
+user: Do local Java variables have automatic default values?
+assistant: No. They must be definitely assigned before use.
+
+user: Compare the contents of non-null Java strings a and b.
+assistant: a.equals(b)
+
+user: Create a sorted copy of Python list a.
+assistant: sorted(a)
+
+user: What is SQL used for?
+assistant: Querying and managing relational databases.
+
+user: What is an interpreter?
+assistant: A program that executes code by interpreting its instructions.
+
+user: What is string concatenation?
+assistant: Joining strings together.
+
+user: Make a Python dictionary with key x and value 3.
+assistant: d = {"x": 3}
+
+user: What is a repository in Git?
+assistant: A collection of files and their version history.
+
+user: Delete the name property of JavaScript object obj.
+assistant: delete obj.name;
+
+user: Show a Python f-string using name.
+assistant: f"Hello, {name}"
+
+user: What does void mean for a C# method?
+assistant: It returns no value.
+
+user: What does private mean in a Java class?
+assistant: Access is limited to the enclosing top-level class or interface and its nested types.
+
+user: How do you make a comment in Python?
+assistant: Start it with #.
+
+user: What is a constant?
+assistant: A named value or binding that cannot be reassigned.
+
+user: Find the largest element in Python list a.
+assistant: max(a)
+
+user: What is the difference between let and const in JavaScript?
+assistant: A let binding can be reassigned, but a const binding cannot.
+
+user: What is the traditional C# entry point method name?
+assistant: Main.
+
+user: How do I print in Java?
+assistant: System.out.println("hi");
+user: Can I print a number?
+assistant: Yes: System.out.println(7);
+
+user: Read key x from C# dictionary d.
+assistant: d["x"]
+
+user: Create a Go Point with X equal to 2 and Y equal to 3.
+assistant: p := Point{X: 2, Y: 3}
+
+user: Can you use := outside a Go function?
+assistant: No. It is for short declarations inside functions.
+
+user: How do you negate a condition in Python?
+assistant: not condition
+
+user: What is a unit test?
+assistant: A test of a small part of a program.
+
+user: What is the DOM?
+assistant: A structured representation of a document that scripts can interact with.
+
+user: What value represents an absent reference in C#?
+assistant: null.
+
+user: Get the size of Java ArrayList a.
+assistant: a.size()
+
+user: What does JavaScript's array map method do?
+assistant: Creates an array of results from applying a function to each element.
+
+user: Can you reassign a final local variable in Java?
+assistant: No, after it has been assigned.
+
+user: What is the result of True and False in Python?
+assistant: False.
+
+user: Remove key x from C# dictionary d.
+assistant: d.Remove("x");
+
+user: How do you parse "42" as an int in Go?
+assistant: n, err := strconv.Atoi("42")
+
+user: What is the modulo operator commonly used for?
+assistant: Finding the remainder or modulo of division.
+
+user: What does static mean for a Java method?
+assistant: It belongs to the class rather than a particular instance.
+
+user: What is UTF-8?
+assistant: A way to encode Unicode text as bytes.
+
+user: Print Hello in Java.
+assistant: System.out.println("Hello");
+
+user: How do I make a Python list?
+assistant: a = [1, 2]
+user: How do I add 3?
+assistant: a.append(3)
+
+user: Can a const JavaScript array have items added?
+assistant: Yes. The binding is fixed, not necessarily the array contents.
+
+user: Check if key a exists in Go map m.
+assistant: _, ok := m["a"]
+
+user: Write a C# for loop from 0 to 2.
+assistant: for (int i = 0; i < 3; i++) { Console.WriteLine(i); }
+
+user: In Go, what is x after x := 2; x += 3?
+assistant: 5.
+
+user: Increment count in C#.
+assistant: count++;
+
+user: Sort Python list a in place.
+assistant: a.sort()
+
+user: Select the first element matching .box in JavaScript.
+assistant: document.querySelector(".box")
+
+user: Why use equals for Java strings instead of ==?
+assistant: It compares contents rather than reference identity.
+
+user: Remove all items from Java ArrayList a.
+assistant: a.clear();
+
+user: What is binary search?
+assistant: Searching sorted data by repeatedly halving the search range.
+
+user: Add 4 to the end of JavaScript array a.
+assistant: a.push(4);
+
+user: Get a JavaScript string's length.
+assistant: s.length
+
+user: What does public mean in Java?
+assistant: The declaration is accessible wherever its enclosing type is accessible.
+
+user: Create a string called name in Python.
+assistant: name = "Ada"
+
+user: What is a Boolean?
+assistant: A value that is true or false.
+
+user: What is 7 / 2 in Python?
+assistant: 3.5.
+
+user: Access the first element in a Java array a.
+assistant: a[0]
+
+user: What is a data type?
+assistant: A classification of values and their allowed operations.
+
+user: Show string interpolation using name in C#.
+assistant: $"Hello, {name}"
+
+user: Write a while loop in JavaScript decrementing n.
+assistant: while (n > 0) { n--; }
+
+user: Check if 5 is in Python list a.
+assistant: 5 in a
+
+user: Write a Python if statement for x > 0.
+assistant: if x > 0: print("positive")
+
+user: Remove whitespace around string s in Python.
+assistant: s.strip()
+
+user: How do you write logical AND in JavaScript?
+assistant: &&
+
+user: What is the usual JavaScript file extension?
+assistant: .js
+
+user: How do you create an empty set in Python?
+assistant: set()
+
+user: Get the last element of a Python list a.
+assistant: a[-1]
+
+user: What is the zero value of a Go pointer?
+assistant: nil.
+
+user: Clear all elements from C# list a.
+assistant: a.Clear();
+
+user: Convert string s to uppercase in Python.
+assistant: s.upper()
+
+user: What is 2 ** 3 in Python?
+assistant: 8.
+
+user: Define a Python function that returns 1.
+assistant: def one(): return 1
+
+user: Write a Java if statement that prints yes when ok is true.
+assistant: if (ok) { System.out.println("yes"); }
+
+user: What does the Go expression 7 / 2 return with ints?
+assistant: 3.
+
+user: Print Hello in JavaScript.
+assistant: console.log("Hello");
+
+user: Create an empty List of strings in C#.
+assistant: List<string> a = new List<string>();
+
+user: Write a C# if statement testing x > 0.
+assistant: if (x > 0) { Console.WriteLine(x); }
+
+user: Append 4 to a Python list a.
+assistant: a.append(4)
+
+user: What keyword skips to the next Go loop iteration?
+assistant: continue
+
+user: Write a JavaScript if-else using ok.
+assistant: if (ok) { console.log("yes"); } else { console.log("no"); }
+
+user: What is a runtime error?
+assistant: An error that occurs while a program runs.
+
+user: What does __init__ do in a Python class?
+assistant: Initializes a new instance.
+
+user: Call a Go function named greet with no arguments.
+assistant: greet()
+
+user: Return two integers from a Go function.
+assistant: return 1, 2
+
+user: Declare a float64 named price as 2.5 in Go.
+assistant: var price float64 = 2.5
+
+user: Join a Python list of strings with commas.
+assistant: ",".join(items)
+
+user: Write a JavaScript loop from 0 to 2.
+assistant: for (let i = 0; i < 3; i++) { console.log(i); }
+
+user: Convert C# string s to uppercase.
+assistant: s.ToUpper()
+
+user: Allocate a pointer to a zero int in Go.
+assistant: p := new(int)
+
+user: Check if key x exists in Java map m.
+assistant: m.containsKey("x")
+
+user: What is a parameter?
+assistant: A named input in a function definition.
+
+user: Can Go functions return multiple values?
+assistant: Yes.
+
+user: What does zero-based indexing mean?
+assistant: The first element has index 0.
+
+user: What is type(3) in Python?
+assistant: int.
+
+user: How is a slice different from an array in Go?
+assistant: A slice is a view of an underlying array and can change length.
+
+user: What is a database?
+assistant: An organized collection of data.
+
+user: What is a goroutine?
+assistant: A lightweight concurrent execution of a function in Go.
+
+user: How do you print Hello in Python?
+assistant: print("Hello")
+
+user: What Java keyword starts exception handling?
+assistant: try
+
+user: Which Go command runs a Go source file?
+assistant: go run main.go
+
+user: Open a Python file for reading.
+assistant: open("data.txt", "r")
+
+user: What command builds a .NET project?
+assistant: dotnet build
+
+user: How do you convert "42" to an integer in Python?
+assistant: int("42")
+
+user: What does continue do in a C# loop?
+assistant: Skips to the next iteration.
+
+user: How do I log a message in JavaScript?
+assistant: console.log("hi");
+user: Can I log an integer?
+assistant: Yes: console.log(5);
+
+user: Does Go promise a fixed map iteration order?
+assistant: No.
+
+user: Make an empty Python dictionary.
+assistant: d = {}
+
+user: What keywords handle exceptions in C#?
+assistant: try and catch.
+
+user: Can you change an existing item of a Python tuple?
+assistant: No. Tuples are immutable.
+
+user: Write a static C# method adding two ints.
+assistant: static int Add(int a, int b) { return a + b; }
+
+user: Define a Python function that squares x.
+assistant: def square(x): return x * x
+
+user: What does "hi" * 3 produce in Python?
+assistant: hihihi
+
+user: What does [1, 2, 3].length return in JavaScript?
+assistant: 3.
+
+user: Get key x with a default of 0 from Python dict d.
+assistant: d.get("x", 0)
+
+user: Set an element's text in JavaScript.
+assistant: el.textContent = "Hello";
+
+user: How do I print in Python?
+assistant: print("hi")
+user: And print a number?
+assistant: print(42)
+
+user: Create a Python set containing 1 and 2.
+assistant: s = {1, 2}
+
+user: What is a stack?
+assistant: A collection that removes the most recently added item first.
+
+user: Close a Go channel ch.
+assistant: close(ch)
+
+user: What is a Python lambda?
+assistant: An anonymous function defined with a single expression.
+
+user: What is "cat"[0] in Python?
+assistant: c.
+
+user: What is a comment in code?
+assistant: Text for readers that is not executed as code.
+
+user: How do you check a Go error named err?
+assistant: if err != nil {}
+
+user: What is an infinite loop?
+assistant: A loop that does not terminate on its own.
+
+user: What does break usually do?
+assistant: Exits the nearest applicable loop or switch.
+
+user: Compare two int variables for equality in Java.
+assistant: x == y
+
+user: Test if x equals 5 in Go.
+assistant: x == 5
+
+user: Check if JavaScript array a includes 3.
+assistant: a.includes(3)
+
+user: Convert int n to a string in C#.
+assistant: n.ToString()
+
+user: Loop over every int in Java array a.
+assistant: for (int x : a) { System.out.println(x); }
+
+user: How do you call function greet in Python?
+assistant: greet()
+
+user: Convert n to a string in JavaScript.
+assistant: String(n)
+
+user: Does Python use ! as logical NOT?
+assistant: No. It uses not.
+
+user: What does await do in JavaScript?
+assistant: Waits for a promise result within an allowed async context.
+
+user: What does s[1] return if s is []int{5, 9}?
+assistant: 9.
+
+user: Which symbol means logical AND in Java?
+assistant: &&
+
+user: Which Go command runs tests?
+assistant: go test
+
+user: What is recursion?
+assistant: A function or process calling itself.
+
+user: Remove the first element of JavaScript array a.
+assistant: a.shift()
+
+user: What is 7 % 2 in JavaScript?
+assistant: 1.
+
+user: What is a dependency?
+assistant: Code or software that another program needs.
+
+user: How do you create a Python tuple with 1 and 2?
+assistant: t = (1, 2)
+
+user: Does Go have a while keyword?
+assistant: No. Use for with a condition.
+
+user: What is "hi".length() in Java?
+assistant: 2.
+
+user: What does return do in a function?
+assistant: It ends the call and may give a value back to the caller.
+
+user: What does a Python function return without a return value?
+assistant: None.
+
+user: Use var to infer an integer type in C#.
+assistant: var n = 5;
+
+user: Create an empty slice of ints in Go.
+assistant: s := []int{}
+
+user: Set key x to 3 in a C# dictionary d.
+assistant: d["x"] = 3;
+
+user: What is the logical AND operator in Go?
+assistant: &&
+
+user: Add a string to Java ArrayList a.
+assistant: a.add("hello");
+
+user: Create a C# int array containing 1 and 2.
+assistant: int[] a = {1, 2};
+
+user: Read key name from Go map m.
+assistant: m["name"]
+
+user: Add an element 3 to a Python set s.
+assistant: s.add(3)
+
+user: How do I make a constant in JavaScript?
+assistant: const x = 3;
+user: Can I reassign x?
+assistant: No.
+
+user: Declare a Boolean primitive in Java.
+assistant: boolean ready = true;
+
+user: How do you get the length of a Go slice?
+assistant: len(s)
+
+user: What does range(3) produce in Python?
+assistant: The numbers 0, 1, and 2 when iterated.
+
+user: Find the length of a Java array a.
+assistant: a.length
+
+user: What is bool(0) in Python?
+assistant: False.
+
+user: Define a Go function with no arguments or result.
+assistant: func greet() {}
+
+user: Can you add an entry to a nil Go map?
+assistant: No. Initialize it before assigning entries.
+
+user: Delete key x from Python dict d.
+assistant: del d["x"]
+
+user: What is linear search?
+assistant: Checking elements one by one until a match is found or the list ends.
+
+user: Convert a string s to uppercase in JavaScript.
+assistant: s.toUpperCase()
+
+user: Write an equality comparison in Python.
+assistant: x == y
+
+user: Declare a local constant size in Java.
+assistant: final int size = 10;
+
+user: Which Go tool formats Go source code?
+assistant: gofmt
+
+user: What is input validation?
+assistant: Checking that received data meets expected rules.
+
+user: What does 7 % 2 return in Go?
+assistant: 1.
+
+user: Write a Go loop while x is positive.
+assistant: for x > 0 { x-- }
+
+user: What is len("cat") in Python?
+assistant: 3.
+
+user: Get the length of a C# array.
+assistant: a.Length
+
+user: Which operator means strict inequality in JavaScript?
+assistant: !==
+
+user: What value represents no object reference in Java?
+assistant: null.
+
+user: What is 2 ** 3 in JavaScript?
+assistant: 8.
+
+user: Write a Java while loop that decreases n until zero.
+assistant: while (n > 0) { n--; }
+
+user: What does not True return in Python?
+assistant: False.
+
+user: What is an HTTP request?
+assistant: A message from a client asking a server for an operation or resource.
+
+user: Write a JavaScript function returning 7.
+assistant: function seven() { return 7; }
+
+user: What does sorting do?
+assistant: Arranges items according to an order.
+
+user: Convert an int x to float64 in Go.
+assistant: float64(x)
+
+user: Get the first two elements of a Go slice s.
+assistant: s[:2]
+
+user: What is a class?
+assistant: A definition used to create objects in many languages.
+
+user: What does Python indentation indicate?
+assistant: Which statements belong to a block.
+
+user: What does Go's error type represent?
+assistant: An error value describing a failure.
+
+user: Remove the item at index 0 from C# list a.
+assistant: a.RemoveAt(0);
+
+user: Print the number 5 in Go.
+assistant: fmt.Println(5)
+
+user: Create an empty JavaScript array.
+assistant: const a = [];
+
+user: Declare a changeable variable x equal to 5 in JavaScript.
+assistant: let x = 5;
+
+user: Import the System namespace in C#.
+assistant: using System;
+
+user: Remove the first matching value 3 from Python list a.
+assistant: a.remove(3)
+
+user: Create an empty Python list.
+assistant: items = []
+
+user: How do you make a template literal in JavaScript?
+assistant: Enclose the string in backticks.
+
+user: Access field Name of a Go struct variable p.
+assistant: p.Name
+
+user: Print Hello in C#.
+assistant: Console.WriteLine("Hello");
+
+user: What does == mean in Go?
+assistant: Equality comparison.
+
+user: Negate bool ok in C#.
+assistant: !ok
+
+user: Get the first element of slice s in Go.
+assistant: s[0]
+
+user: Write a Go condition checking if n is positive.
+assistant: if n > 0 {}
+
+user: Print two variables a and b in Python.
+assistant: print(a, b)
+
+user: What is a Promise in JavaScript?
+assistant: An object representing the eventual result or failure of an asynchronous operation.
+
+user: What does "a" + "b" return in JavaScript?
+assistant: ab
+
+user: Convert the string "42" to int in C#.
+assistant: int.Parse("42")
+
+user: Show a ternary expression in JavaScript using ok.
+assistant: ok ? "yes" : "no"
+
+user: Convert "2.5" to a float in Python.
+assistant: float("2.5")
+
+user: How do you raise an exception in Python?
+assistant: raise ValueError("bad value")
+
+user: What is the zero value of string in Go?
+assistant: An empty string.
+
+user: How do you declare a Go package named main?
+assistant: package main
+
+user: What keyword defines a Python function?
+assistant: def
+
+user: Does a Go type need an implements keyword?
+assistant: No. Interface implementation is implicit.
+
+user: What is the logical NOT operator in Go?
+assistant: !
+
+user: In Go, what is the result of true && false?
+assistant: false.
+
+user: Define a JavaScript function that adds a and b.
+assistant: function add(a, b) { return a + b; }
+
+user: What is an f-string in Python?
+assistant: A string that inserts expression values using braces.
+
+user: What is a list?
+assistant: An ordered collection of items.
+
+user: Get the smallest element in Python list a.
+assistant: min(a)
+
+user: Show an if statement that prints yes when ok is true in Go.
+assistant: if ok { fmt.Println("yes") }
+
+user: What is this used for in C#?
+assistant: Referring to the current instance.
+
+user: Can you modify a Go string in place?
+assistant: No. Strings are immutable.
+
+user: Define a Go struct called Point with X and Y integers.
+assistant: type Point struct { X, Y int }
+
+user: What does void mean for a Java method?
+assistant: The method returns no value.
+
+user: What is a constructor in Java?
+assistant: A special declaration that initializes a new object.
+
+user: What is an array?
+assistant: An indexed collection of elements.
+
+user: Add key age with value 20 to a Python dict d.
+assistant: d["age"] = 20
+
+user: Create a JavaScript string named name.
+assistant: let name = "Ada";
+
+user: What value represents no value in Python?
+assistant: None.
+
+user: What is 7 // 2 in Python?
+assistant: 3.
+
+user: What is a file path?
+assistant: A string describing where a file or directory is located.
+
+user: Find the length of JavaScript array a.
+assistant: a.length
+
+user: How do you remove surrounding whitespace in JavaScript?
+assistant: s.trim()
+
+user: Set the age property of JavaScript object obj.
+assistant: obj.age = 20;
+
+user: What keyword adds an extra condition after if in Python?
+assistant: elif
+
+user: Print a variable x in Python.
+assistant: print(x)
+
+user: Write a Go function that doubles an int.
+assistant: func double(n int) int { return n * 2 }
+
+user: What keyword refers to the current object in Java?
+assistant: this
+
+user: Create a C# string variable name.
+assistant: string name = "Ada";
+
+user: Check if key x exists in C# dictionary d.
+assistant: d.ContainsKey("x")
+
+user: What is JavaScript's Number type?
+assistant: A numeric type that uses double-precision floating-point values.
+
+user: Double every number in JavaScript array a.
+assistant: a.map(x => x * 2)
+
+user: Which Go file declares a module path?
+assistant: go.mod
+
+user: What does Math.ceil(2.1) return in JavaScript?
+assistant: 3.
+
+user: What is null in JavaScript?
+assistant: A value representing an intentional absence of an object or value.
+
+user: Create an empty JavaScript object.
+assistant: const obj = {};
+
+user: What is a Python dict?
+assistant: A collection of key-value pairs.
+user: How do I make one empty?
+assistant: d = {}
+
+user: Declare an empty C# class Dog.
+assistant: class Dog {}
+
+user: Can a C# string be changed in place?
+assistant: No. Strings are immutable.
+
+user: Create a Java HashMap from strings to integers.
+assistant: HashMap<String, Integer> m = new HashMap<>();
+
+user: What is a Go interface?
+assistant: A type specifying a set of methods or type constraints.
+
+user: What does continue usually do in a loop?
+assistant: Skips to the next iteration.
+
+user: What keyword marks a JavaScript async function?
+assistant: async
+
+user: Write an arrow function doubling x in JavaScript.
+assistant: x => x * 2
+
+user: What does != mean in Go?
+assistant: Not equal.
+
+user: Declare an integer x with value 5 in C#.
+assistant: int x = 5;
+
+user: Print numbers 0 through 2 with a Python loop.
+assistant: for i in range(3): print(i)
+
+user: What is Math.max(3, 5) in Java?
+assistant: 5.
+
+user: What is a set in programming?
+assistant: A collection of distinct elements.
+
+user: Which operator means logical AND in C#?
+assistant: &&
+
+user: Which Go command builds a package?
+assistant: go build
+
+user: Use short declaration to create x with value 3 in Go.
+assistant: x := 3
+
+user: What does _ mean in a Go assignment?
+assistant: It discards the assigned value.
+
+user: What is a Git commit?
+assistant: A recorded snapshot of changes in a repository.
+
+user: Sort C# list a in place.
+assistant: a.Sort();
+
+user: Write a C# if-else using ok.
+assistant: if (ok) { Console.WriteLine("yes"); } else { Console.WriteLine("no"); }
+
+user: Why use meaningful variable names?
+assistant: They make code easier to understand.
+
+user: Increment an integer x in Go.
+assistant: x++
+
+user: Write a Go loop that prints 0, 1, 2.
+assistant: for i := 0; i < 3; i++ { fmt.Println(i) }
+
+user: Create a Go map with key a and value 1.
+assistant: m := map[string]int{"a": 1}
+
+user: Declare two integers x and y in Go.
+assistant: var x, y int
+
+user: Write a Go function that returns 5.
+assistant: func five() int { return 5 }
+
+user: Which namespace contains List<T> in C#?
+assistant: System.Collections.Generic.
+
+user: Create an array of five integers in C#.
+assistant: int[] a = new int[5];
+
+user: Declare a Go string variable called name.
+assistant: var name string

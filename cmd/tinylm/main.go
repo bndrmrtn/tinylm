@@ -1,66 +1,56 @@
 package main
 
 import (
+	"errors"
+	"flag"
 	"fmt"
 	"log"
 	"os"
-
-	"github.com/bndrmrtn/tinylm/internal/dataset"
-	"github.com/bndrmrtn/tinylm/internal/model"
-	"github.com/bndrmrtn/tinylm/internal/storage"
-	"github.com/bndrmrtn/tinylm/internal/tokenizer"
 )
 
-const (
-	contextSize   = 32
-	hiddenSize    = 64
-	embeddingSize = 16
-	epochs        = 100
-	modelPath     = "bin/model.gob"
-)
+const defaultModel = "tiny:v1"
 
 func main() {
-	if len(os.Args) != 2 {
-		log.Fatal("Usage: tinylm [train|prompt]")
+	log.SetFlags(0)
+
+	if err := run(os.Args[1:]); err != nil {
+		if !errors.Is(err, flag.ErrHelp) {
+			log.Fatal(err)
+		}
+	}
+}
+
+func run(args []string) error {
+	if len(args) == 0 {
+		printUsage()
+		return nil
 	}
 
-	switch os.Args[1] {
+	switch args[0] {
 	case "train":
-		dataset, err := dataset.LoadDataset("training.txt")
-		if err != nil {
-			log.Fatal(err)
-		}
-
-		tokenizer := tokenizer.NewTokenizer()
-		dataset.Learn(tokenizer)
-
-		model := model.NewLanguageModel(
-			tokenizer.Size(),
-			hiddenSize,
-			contextSize,
-			embeddingSize,
-		)
-
-		train(dataset, tokenizer, model)
-
-		err = storage.SaveModel(modelPath, &storage.ModelCache{
-			Model:     model,
-			Tokenizer: tokenizer,
-		})
-		if err != nil {
-			log.Fatal(err)
-		}
-
+		return runTrain(args[1:])
 	case "prompt":
-		cache, err := storage.LoadModel(modelPath)
-		if err != nil {
-			log.Fatal(err)
-		}
-		fmt.Println("Model loaded from storage")
-
-		prompt(cache.Tokenizer, cache.Model)
-
+		return runPrompt(args[1:])
+	case "inspect":
+		return runInspect(args[1:])
+	case "models":
+		return runModels()
+	case "help", "-h", "--help":
+		printUsage()
+		return nil
 	default:
-		log.Fatal("Unknown mode")
+		return fmt.Errorf("unknown command: %s", args[0])
 	}
+}
+
+func printUsage() {
+	fmt.Print(`TinyLM - Language model from scratch
+
+Usage:
+  tinylm train <name:version>
+  tinylm prompt [--model=name:version] [--temperature=0.4]
+  tinylm inspect [--model=name:version]
+  tinylm models
+  tinylm help
+`)
 }

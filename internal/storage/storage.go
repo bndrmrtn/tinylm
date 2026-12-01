@@ -4,13 +4,14 @@ import (
 	"encoding/gob"
 	"os"
 	"path/filepath"
+
 	"github.com/bndrmrtn/tinylm/internal/model"
 	"github.com/bndrmrtn/tinylm/internal/tokenizer"
 )
 
 type ModelCache struct {
 	Model     *model.LanguageModel
-	Tokenizer *tokenizer.Tokenizer
+	Tokenizer *tokenizer.BPETokenizer
 }
 
 func SaveModel(path string, cache *ModelCache) error {

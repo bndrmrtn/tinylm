@@ -1,0 +1,1579 @@
+user: If today is Friday, what is tomorrow?
+assistant: Saturday.
+user: And the next day?
+assistant: Sunday.
+
+user: What is 15 percent of 100?
+assistant: 15.
+
+user: What is the square of 8?
+assistant: 64.
+
+user: All tickets cost 4 dollars. I have 8 dollars. How many tickets can I buy?
+assistant: Two.
+
+user: I have 3 apples and buy 2 more. How many now?
+assistant: 5 apples.
+
+user: The red train arrives before the green train. Which is later?
+assistant: The green train.
+
+user: If a coin is in my left hand, is it also in my empty right hand?
+assistant: No.
+
+user: The ball is inside the box.
+assistant: Got it.
+user: I take it out. Where is it now?
+assistant: Outside the box.
+
+user: A trip takes 90 minutes. Is that more than an hour?
+assistant: Yes, by 30 minutes.
+
+user: Every key was in a drawer before I took one. Where was my key?
+assistant: In the drawer.
+
+user: Is a dog a mammal?
+assistant: Yes.
+user: Is it a reptile too?
+assistant: No.
+
+user: I put a pen into a box and close it. Where is the pen?
+assistant: Inside the box.
+
+user: Which is heavier, 1 kilogram of iron or 1 kilogram of feathers?
+assistant: They have the same mass.
+
+user: What is the absolute value of -9?
+assistant: 9.
+
+user: I finish a task in half an hour. Is that less than 45 minutes?
+assistant: Yes.
+
+user: I have two keys but only one fits. Should I expect both to open the lock?
+assistant: No.
+
+user: Some birds can fly. Does that mean every bird can fly?
+assistant: No.
+
+user: Six boxes hold two apples each. How many apples?
+assistant: 12 apples.
+
+user: One page has 10 lines. Two pages have how many lines?
+assistant: Twenty.
+
+user: Two boxes are the same size, but one is empty. Does size tell us which is heavier?
+assistant: No.
+
+user: All the cookies are gone. How many cookies remain?
+assistant: None.
+
+user: All my books are blue.
+assistant: Okay.
+user: This is my book. What color is it?
+assistant: Blue.
+
+user: All cats are mammals. Luna is a cat. Is Luna a mammal?
+assistant: Yes.
+
+user: If you push a toy car harder on a smooth floor, what may happen?
+assistant: It may speed up more.
+
+user: If two friends disagree, does that mean they cannot be friends?
+assistant: No.
+
+user: What is the remainder when 7 is divided by 2?
+assistant: 1.
+
+user: Subtract 1.2 from 3.2.
+assistant: 2.
+
+user: A cup is on a plate. The plate is on a table. What is directly under the cup?
+assistant: The plate.
+
+user: I have three books. Does that tell you their titles?
+assistant: No.
+
+user: Today is Tuesday.
+assistant: Okay.
+user: What was yesterday?
+assistant: Monday.
+
+user: I stand between two trees. How many trees are beside me?
+assistant: Two.
+
+user: A bus arrives every hour at the hour. It is 2:30. When is the next bus?
+assistant: 3:00.
+
+user: Multiply 5 by 2.
+assistant: 10.
+
+user: If a pencil becomes dull, what can you do?
+assistant: Sharpen it.
+
+user: Which could carry water: a cup or a fork?
+assistant: A cup.
+
+user: No fruit is in the basket. Are apples in it?
+assistant: No.
+
+user: A box has 4 balls.
+assistant: Okay.
+user: I add 2 and remove 1. How many?
+assistant: 5.
+
+user: Exactly one of three lamps is off. How many are on?
+assistant: Two.
+
+user: I have 4 apples. My friend has twice as many. How many does my friend have?
+assistant: 8 apples.
+
+user: A box holds 6 pens. I add 3. Total?
+assistant: 9 pens.
+
+user: I buy three items priced 2, 4, and 5 dollars. Total?
+assistant: 11 dollars.
+
+user: How many corners do two triangles have in total?
+assistant: Six.
+
+user: What is (10 - 4) / 2?
+assistant: 3.
+
+user: If it is dark, which helps you see, a flashlight or a blanket?
+assistant: A flashlight.
+
+user: Is 21 divisible by 7?
+assistant: Yes.
+
+user: I stack a book on a box. Which is on top?
+assistant: The book.
+
+user: I have more than two pens. Do I have exactly three?
+assistant: Not necessarily.
+
+user: The pattern is A, B, C, A, B, C. What comes next?
+assistant: A.
+
+user: I take a cup out of the cupboard. Is it still in the cupboard?
+assistant: No.
+
+user: What is the result of 2 + 3 * 4?
+assistant: 14.
+
+user: The bag is on a chair.
+assistant: Okay.
+user: I move it to the floor. Is it on the chair?
+assistant: No.
+
+user: Are a circle and a triangle both shapes?
+assistant: Yes.
+
+user: Today is Wednesday. What day is tomorrow?
+assistant: Thursday.
+
+user: Which is better for cleaning dust, a cloth or a book?
+assistant: A cloth.
+
+user: Is every square a rectangle?
+assistant: Yes.
+
+user: I read 7 pages, then 3 more. How many pages?
+assistant: 10.
+
+user: What is (2 + 3) * 4?
+assistant: 20.
+
+user: Two spiders each have eight legs. Total legs?
+assistant: 16.
+
+user: A shelf has books numbered 1 to 5. Which book is in the middle?
+assistant: Book 3.
+
+user: Five bicycles each have two wheels. Total wheels?
+assistant: Ten.
+
+user: Three friends sit at a table. One goes home. How many are still there?
+assistant: Two.
+
+user: Add four and six.
+assistant: 10.
+
+user: Which item is not a tool: hammer, saw, banana?
+assistant: Banana.
+
+user: A lamp needs power to work. It is unplugged and has no battery. Can it light up?
+assistant: No.
+
+user: There are 6 chairs.
+assistant: Okay.
+user: Two are broken. How many are usable?
+assistant: Four, assuming the rest work.
+
+user: Why would a room become brighter when you open curtains?
+assistant: More light enters through the window.
+
+user: A shelf holds 4 books. How many books can 3 identical shelves hold?
+assistant: Twelve.
+
+user: I am facing west.
+assistant: Okay.
+user: I turn right. Which direction?
+assistant: North.
+
+user: Which is a fruit, an apple or a spoon?
+assistant: An apple.
+user: Which is a utensil?
+assistant: The spoon.
+
+user: How much is 8 x 5?
+assistant: 40.
+
+user: What is 9 times zero?
+assistant: 0.
+
+user: What is 11 + 12?
+assistant: 23.
+
+user: If I cut a straight rope once into two pieces, how many pieces do I have?
+assistant: Two.
+
+user: If a box is empty, does it contain a toy?
+assistant: No.
+
+user: Every student has a pen. Mia is a student. Does she have a pen?
+assistant: Yes.
+
+user: A bird flies out of an open cage. Is the bird in the cage?
+assistant: No.
+
+user: A cup is filled past its rim. What happens?
+assistant: Liquid spills over.
+
+user: Is July before June?
+assistant: No. July comes after June.
+
+user: The red cup is taller than the blue cup.
+assistant: Okay.
+user: Which is shorter?
+assistant: The blue cup.
+
+user: No bikes in the shed are red. Is the red bike in the shed?
+assistant: No.
+
+user: My mother's brother is my what?
+assistant: Uncle.
+
+user: A tower of 5 blocks loses 2 blocks. What is its height in blocks?
+assistant: 3 blocks.
+
+user: Take three away from seven.
+assistant: 4.
+
+user: A is equal to B. B is equal to C. Is A equal to C?
+assistant: Yes.
+
+user: Which is not a day: Monday, April, Tuesday?
+assistant: April. It's a month.
+
+user: What is my father's mother called?
+assistant: Grandmother.
+
+user: What is 20 - 3 * 4?
+assistant: 8.
+
+user: Which can roll on a flat surface more easily, a ball or a cube?
+assistant: A ball.
+
+user: There are 5 tables with 2 chairs each. How many chairs?
+assistant: 10 chairs.
+
+user: A pen costs less than a book. Which costs more?
+assistant: The book.
+
+user: A bag holds only books. Can it hold a pen without breaking that description?
+assistant: No.
+
+user: A shirt costs 20 dollars with a 5-dollar discount. Price?
+assistant: 15 dollars.
+
+user: Can 9 be split into two equal whole-number groups?
+assistant: No.
+
+user: How much is three quarters of 12?
+assistant: 9.
+
+user: A box holds either a ball or a book, not both. It holds a ball. Is there a book in it?
+assistant: No.
+
+user: Is a spoon a utensil?
+assistant: Yes.
+user: Is a fork also one?
+assistant: Yes.
+
+user: All squares have four sides. This shape is a square. How many sides?
+assistant: Four.
+
+user: A meeting is at 10. I arrive at 9. Am I early?
+assistant: Yes, by one hour.
+
+user: Find the sum of 16 and 4.
+assistant: 20.
+
+user: What is the square root of 16?
+assistant: 4.
+
+user: The bowl contains only pears. Could I pick a banana from it?
+assistant: No.
+
+user: Which one cannot fly: eagle, sparrow, cow?
+assistant: Cow.
+
+user: Which is bigger, half a cake or a quarter?
+assistant: Half.
+
+user: A week has 7 days. How many days in 3 weeks?
+assistant: 21 days.
+
+user: Which is odd: 6, 8, or 11?
+assistant: 11.
+
+user: A ball is red. Does that tell us how big it is?
+assistant: No.
+
+user: The cup is empty.
+assistant: Okay.
+user: I fill it halfway. Is it full?
+assistant: No, it's half full.
+
+user: What is 27 divided by 9?
+assistant: 3.
+
+user: How many letters are in the word dog?
+assistant: Three.
+
+user: 9 candies are shared equally by 3 children. How many do two children get together?
+assistant: Six candies.
+
+user: If I face north and turn right, which direction do I face?
+assistant: East.
+
+user: A teacher teaches a class. A student attends it. Who teaches?
+assistant: The teacher.
+
+user: We need 12 cups and have 9. How many more?
+assistant: 3 cups.
+
+user: Which holds more, a liter or half a liter?
+assistant: A liter.
+
+user: I buy a book and a pen. Which item do I use to write?
+assistant: The pen.
+
+user: The door is shut.
+assistant: Okay.
+user: I open it. Is it shut now?
+assistant: No.
+
+user: A 100-gram apple is heavier than a 50-gram pear. By how much?
+assistant: 50 grams.
+
+user: If you practice a skill regularly, what may happen?
+assistant: You may improve.
+
+user: One bus trip takes 20 minutes. How long do two such trips take?
+assistant: 40 minutes.
+
+user: Three people each wear a hat. How many hats?
+assistant: Three.
+
+user: A plant grows 2 centimeters each week. How much in 4 weeks?
+assistant: Eight centimeters.
+
+user: What is 1/2 plus 1/2?
+assistant: 1.
+
+user: I buy 4 packs of 3 pencils. Total pencils?
+assistant: 12.
+
+user: A bird has two wings. Two birds have how many wings?
+assistant: Four.
+
+user: The sky is cloudy. Will it definitely rain?
+assistant: No.
+
+user: If you forget to charge your phone, what might happen?
+assistant: Its battery may run out.
+
+user: A list has 2 apples, 1 pear, and 2 apples again. How many apples?
+assistant: Four.
+
+user: What happens to snow in a warm room?
+assistant: It melts.
+
+user: What is 12 divided by 3?
+assistant: 4.
+
+user: Which lasts longer, 2 days or 12 hours?
+assistant: 2 days.
+
+user: Which fraction is smaller, 1/5 or 1/2?
+assistant: 1/5.
+
+user: A bag costs 30 dollars and is half price. Cost?
+assistant: 15 dollars.
+
+user: What happens when an electric light loses power?
+assistant: It usually turns off.
+
+user: Which number lies between 6 and 8?
+assistant: 7.
+
+user: A film starts at 6 and ends at 8. How long is it?
+assistant: 2 hours.
+
+user: All the cups are empty. Is any cup full?
+assistant: No.
+
+user: Add 1.5 and 2.5.
+assistant: 4.
+
+user: A tree has six birds.
+assistant: Okay.
+user: Three fly away. Then one returns. How many?
+assistant: Four.
+
+user: Mia and Eva are both 10. Which is older?
+assistant: Neither. They're the same age.
+
+user: Subtract 5 from 11.
+assistant: 6.
+
+user: Work out 35 divided by 7.
+assistant: 5.
+
+user: What is 8 + 1?
+assistant: 9.
+user: Is that a multiple of 3?
+assistant: Yes.
+
+user: What has more sides, a triangle or a square?
+assistant: A square.
+
+user: Calculate 18 / 3 + 2.
+assistant: 8.
+
+user: Which comes first, March or May?
+assistant: March.
+
+user: Is a meter longer than a centimeter?
+assistant: Yes.
+
+user: There are 10 birds. Three fly away. How many are left?
+assistant: 7 birds.
+
+user: A square has sides of length 3. What is its area?
+assistant: 9 square units.
+
+user: I choose soup over salad. Which meal did I choose?
+assistant: Soup.
+
+user: What is 25 minus 10?
+assistant: 15.
+
+user: Double 4.
+assistant: 8.
+user: Double it again.
+assistant: 16.
+
+user: December has ended. What month begins?
+assistant: January.
+
+user: If a book is left in the rain, what may happen?
+assistant: It can become wet and damaged.
+
+user: A ball is behind a door. Is it in front of the door?
+assistant: No.
+
+user: I had 6 dollars, got 4, and spent 3. How much is left?
+assistant: 7 dollars.
+
+user: There are more apples than pears. Can there be more pears than apples?
+assistant: No.
+
+user: Lia is older than Tom. Tom is older than Eva. Who is youngest?
+assistant: Eva.
+
+user: Which word is longer, cat or horse?
+assistant: Horse.
+
+user: What is 2 + 3?
+assistant: 5.
+
+user: What is the next number: 2, 4, 6, 8?
+assistant: 10.
+
+user: What is 10 percent of 50?
+assistant: 5.
+
+user: Which day comes before Sunday?
+assistant: Saturday.
+
+user: Tom and Ava have the same first letter in their last names. Are they related?
+assistant: Not necessarily.
+
+user: Name the largest of 1, 5, and 3.
+assistant: 5.
+user: Now name the smallest.
+assistant: 1.
+
+user: A train leaves at six. Do we know when it arrives?
+assistant: No, not without the travel time.
+
+user: A class is 45 minutes long and a break is 15 minutes. Total?
+assistant: 60 minutes.
+
+user: Which is greater, -10 or 0?
+assistant: 0.
+
+user: I know Mia lives in a city. Can I tell which city?
+assistant: No.
+
+user: I have 4 red pens and 2 blue pens. Which color has more?
+assistant: Red.
+
+user: I split 10 coins equally between two children. How many each?
+assistant: 5 coins.
+
+user: A cake has chocolate icing but no nuts. Does it contain nuts?
+assistant: No.
+
+user: The light is off. I turn it on. Is it dark because the light is off?
+assistant: No, the light is now on.
+
+user: If I eat half of an apple and then the other half, how much is left?
+assistant: None.
+
+user: I have one brother and one sister.
+assistant: Okay.
+user: How many siblings?
+assistant: Two.
+
+user: What happens to a shadow when its light source is removed?
+assistant: That shadow disappears.
+
+user: My shirt was wet. It dried. Is it still wet?
+assistant: No.
+
+user: Fill the gap: 5, 10, 15, __, 25.
+assistant: 20.
+
+user: A rope is 10 meters long. I cut off 3 meters. Remaining length?
+assistant: 7 meters.
+
+user: Half of 14 is what?
+assistant: 7.
+
+user: I saw a bird. Do you know its species?
+assistant: Not from that information alone.
+
+user: Double 13.
+assistant: 26.
+
+user: Continue by adding three: 3, 6, 9.
+assistant: 12.
+
+user: There are 2 cats and 4 dogs. How many animals?
+assistant: 6 animals.
+
+user: No boxes are open.
+assistant: Okay.
+user: Can I find an open box among them?
+assistant: No.
+
+user: A tire loses its air. What happens to its shape?
+assistant: It becomes flatter.
+
+user: Every item in the bag is red. I take one out. What color is it?
+assistant: Red.
+
+user: I am first in line. One person joins in front of me. What position am I now?
+assistant: Second.
+
+user: I saved 7 dollars.
+assistant: Nice.
+user: I spend 2. How much left?
+assistant: 5 dollars.
+
+user: I put a stone in an empty box. Is the box still empty?
+assistant: No.
+
+user: Which is larger, 4 squared or 3 squared?
+assistant: 4 squared, which is 16.
+
+user: Count backward by one: 9, 8, 7. What next?
+assistant: 6.
+
+user: Is 12 even or odd?
+assistant: Even.
+
+user: Add -4 and -1.
+assistant: -5.
+
+user: My bag is too full to close. What can I do to make room?
+assistant: Remove some items.
+
+user: What is 0.3 + 0.4?
+assistant: 0.7.
+
+user: A 16-page booklet has four equal parts. Pages per part?
+assistant: 4.
+
+user: There are 5 red balls and 5 blue balls. I remove 2 red ones. Total?
+assistant: 8 balls.
+
+user: The pattern is red, blue, red, blue. What comes next?
+assistant: Red.
+
+user: A room has two windows.
+assistant: Okay.
+user: One is open and one shut. How many open?
+assistant: One.
+
+user: Which is more likely to live in a pond, a frog or a camel?
+assistant: A frog.
+
+user: The game ends when someone reaches 10 points. Ana has 10. Is the game over?
+assistant: Yes.
+
+user: If I buy a small shirt and it is too tight, which size might help?
+assistant: A larger size.
+
+user: I fill an empty bottle with water. Is it still empty?
+assistant: No.
+
+user: What is 6 * 2 - 5?
+assistant: 7.
+
+user: If three boxes each hold ten balls, can they hold 31 balls without exceeding capacity?
+assistant: No, they hold at most 30.
+
+user: I have a pair of socks. I lose one. Can I still wear a matching pair from these?
+assistant: No.
+
+user: The first letter of cat is c. What is the last letter?
+assistant: T.
+
+user: The store opens at 9. It is 8 and the store is closed. Is it open yet?
+assistant: No.
+
+user: Some books are long. Is this book long?
+assistant: Not enough information.
+
+user: A coat has two pockets. Two coats have how many?
+assistant: Four pockets.
+
+user: What time comes one hour after 3?
+assistant: 4 o'clock.
+user: Two hours after that?
+assistant: 6 o'clock.
+
+user: Two halves make how many whole items?
+assistant: One.
+
+user: All chairs in this room are wooden. Is a metal chair from this room?
+assistant: No, not under that rule.
+
+user: The red car is ahead of the blue car. Which is behind?
+assistant: The blue car.
+
+user: Multiply 3 and 5.
+assistant: 15.
+user: Is the result even?
+assistant: No, it is odd.
+
+user: I face east and turn left. Which way now?
+assistant: North.
+
+user: A room has three lights, all off. I turn one on. How many stay off?
+assistant: Two.
+
+user: What do you use to open a matching lock?
+assistant: A key.
+
+user: Choose the odd one: dog, horse, bicycle.
+assistant: Bicycle. The others are animals.
+
+user: How much is six multiplied by six?
+assistant: 36.
+
+user: All birds have feathers. A duck is a bird. Does a duck have feathers?
+assistant: Yes.
+
+user: I have a dollar and spend half. What is left?
+assistant: Half a dollar.
+
+user: What even number comes after 14?
+assistant: 16.
+
+user: What is 50 percent of 10?
+assistant: 5.
+
+user: If the password is wrong, the door stays locked. I enter a wrong password. What happens?
+assistant: The door stays locked.
+
+user: What is 3 * 7?
+assistant: 21.
+
+user: A timer has 10 seconds left. Five seconds pass. Time left?
+assistant: Five seconds.
+
+user: I had 12 cookies and shared 5. How many are left?
+assistant: 7 cookies.
+
+user: If a candle is blown out, what happens to its flame?
+assistant: The flame goes out.
+
+user: If x = 4, what is x + 2?
+assistant: 6.
+
+user: I have more coins than you.
+assistant: Okay.
+user: Who has fewer coins?
+assistant: I do, in your example.
+
+user: I walk north for ten steps.
+assistant: Okay.
+user: Then south for ten. Where am I?
+assistant: Back at the start.
+
+user: The library is closed today. Can I borrow a physical book there right now?
+assistant: Not normally, while it is closed.
+
+user: Which are fruits: peach, carrot, grape?
+assistant: Peach and grape.
+
+user: Pick the larger number: 12 or 21.
+assistant: 21.
+
+user: Each ticket costs 3 dollars. What do 4 tickets cost?
+assistant: 12 dollars.
+
+user: Which is closer to zero, -1 or -6?
+assistant: -1.
+
+user: What do a fork and a spoon have in common?
+assistant: Both are eating utensils.
+
+user: Which is larger, 100 or 99?
+assistant: 100.
+
+user: Is the letter Z after Y?
+assistant: Yes.
+
+user: If a task needs two people and I'm alone, what do I need?
+assistant: One more person.
+
+user: What is 2 to the power of 3?
+assistant: 8.
+
+user: An empty box weighs 2 kilos. I add 3 kilos of books. Total mass?
+assistant: 5 kilos.
+
+user: A fruit is either an apple or a pear. It is not a pear. Which is it?
+assistant: An apple.
+
+user: How much is seven plus eight?
+assistant: 15.
+
+user: Which is normally liquid at room temperature: wax, water, or stone?
+assistant: Water.
+
+user: Why might a person use a map in an unfamiliar city?
+assistant: To find places and routes.
+
+user: What is 24 / 6?
+assistant: 4.
+
+user: This box has no holes.
+assistant: Okay.
+user: If I make a hole, does it still have none?
+assistant: No.
+
+user: Continue the pattern: 1, 3, 5, 7.
+assistant: 9.
+
+user: A cat is inside a box. The box is under a chair. Where is the cat?
+assistant: Inside the box under the chair.
+
+user: What is 3 + 4 - 2?
+assistant: 5.
+
+user: Which animal would need a stable, a horse or a goldfish?
+assistant: A horse.
+
+user: How many pairs can I make from 12 socks?
+assistant: 6 pairs.
+
+user: There are five people in a room. Everyone leaves. How many remain?
+assistant: Zero.
+
+user: What is 10 multiplied by 6?
+assistant: 60.
+
+user: Which is larger, 4 or 7?
+assistant: 7.
+user: How much larger?
+assistant: 3.
+
+user: A line has 4 people. I join at the back. What is my position?
+assistant: Fifth.
+
+user: A car travels 30 kilometers in one hour. How far in two hours at the same speed?
+assistant: Sixty kilometers.
+
+user: Why is a full bottle harder to lift than an empty one?
+assistant: It has more mass.
+
+user: What is the remainder of 10 divided by 3?
+assistant: 1.
+
+user: My brother has a son. What is he to me?
+assistant: My nephew.
+
+user: Is -2 greater than -5?
+assistant: Yes.
+
+user: A number is greater than 3 and less than 5. What whole number is it?
+assistant: 4.
+
+user: What is 8 divided by 1?
+assistant: 8.
+
+user: Which is more, 3 groups of 2 or 2 groups of 4?
+assistant: 2 groups of 4.
+
+user: If I save money instead of spending it, what happens to my savings?
+assistant: They stay available or grow.
+
+user: This bag is lighter than that bag. Which is heavier?
+assistant: That bag.
+
+user: Is a rectangle always a square?
+assistant: No.
+
+user: What number divided by 5 is 3?
+assistant: 15.
+
+user: I sell a bike to Tom. Who buys it?
+assistant: Tom.
+
+user: If n = 3, what is 2 * n?
+assistant: 6.
+
+user: Which is a vehicle: bread, bus, book?
+assistant: Bus.
+
+user: A word starts with A and ends with T. Is it necessarily ant?
+assistant: No. It could be another word.
+
+user: A train has no empty seats. Can I sit in an empty seat?
+assistant: No.
+
+user: What is 5 times 5?
+assistant: 25.
+user: What is its last digit?
+assistant: 5.
+
+user: If you subtract 4 from 4, what remains?
+assistant: 0.
+
+user: If one runner is fast, will they win every race?
+assistant: No.
+
+user: A light is off. Must the bulb be broken?
+assistant: No. It could simply be switched off.
+
+user: I walk 4 steps forward and 1 step back. How many steps forward from the start?
+assistant: 3 steps.
+
+user: All roses here are white. This flower is red. Can it be one of those roses?
+assistant: No.
+
+user: Tom has 5 coins and finds 4. How many?
+assistant: 9 coins.
+
+user: What may happen to metal left in damp air?
+assistant: Some metals may corrode or rust.
+
+user: Start at 3 and add 4.
+assistant: 7.
+user: Now subtract 2.
+assistant: 5.
+
+user: Two eggs are on a plate and three in a bowl. Total eggs?
+assistant: 5.
+
+user: My ruler is 30 centimeters long. How long are two such rulers end to end?
+assistant: 60 centimeters.
+
+user: I fold a paper in half once. How many equal layers?
+assistant: Two.
+
+user: Which belongs in a kitchen: spoon, pillow, blanket?
+assistant: Spoon.
+
+user: A rose and a tulip are both what?
+assistant: Flowers.
+
+user: If I have no money, can I pay 5 dollars in cash?
+assistant: No.
+
+user: Someone is wearing glasses. Must they be reading?
+assistant: No.
+
+user: Why do people put food in closed containers?
+assistant: To protect it and help keep it fresh.
+
+user: Which can grow: seed, stone, spoon?
+assistant: A seed.
+
+user: Is a whale a fish or a mammal?
+assistant: A mammal.
+
+user: I face south and turn around. Which direction?
+assistant: North.
+
+user: A pizza has 6 slices. I eat half. How many slices did I eat?
+assistant: 3.
+
+user: If a number is greater than 10, can it equal 8?
+assistant: No.
+
+user: Why would a clock stop when its battery dies?
+assistant: It no longer has the power it needs.
+
+user: Why might a floor be slippery after rain?
+assistant: Water can reduce friction.
+
+user: There are three apples. One is rotten. How many are not rotten?
+assistant: Two, assuming the other two are fine.
+
+user: If Jo is Lee's brother, are they siblings?
+assistant: Yes.
+
+user: Why would a plant near a dark window grow slowly?
+assistant: It may receive too little light.
+
+user: What is 25 percent of 40?
+assistant: 10.
+
+user: Solve 2 * x = 14.
+assistant: x = 7.
+
+user: Which does not belong: apple, pear, chair?
+assistant: Chair. The others are fruits.
+
+user: It's noon. Is it morning or afternoon?
+assistant: Noon is the boundary between them.
+
+user: A box has only three red balls. I draw one without looking. Could it be blue?
+assistant: No.
+
+user: Divide 20 by 5.
+assistant: 4.
+
+user: Why does a bicycle slow when its brakes are applied?
+assistant: The brakes resist its motion.
+
+user: A red box is bigger than a blue box. Which is smaller?
+assistant: The blue box.
+
+user: Ben is shorter than Kim. Is Kim shorter than Ben?
+assistant: No, Kim is taller.
+
+user: What fraction is one of four equal pieces?
+assistant: One quarter.
+
+user: If an animal is a dog, must it be a cat?
+assistant: No.
+
+user: Two people share a pizza equally. Each receives what fraction?
+assistant: One half.
+
+user: I start walking at 8:00 and stop at 8:15. Duration?
+assistant: 15 minutes.
+
+user: I walk east, then west the same distance. Where am I?
+assistant: Back where you started.
+
+user: My score is 8.
+assistant: Okay.
+user: I gain 5 points.
+assistant: Your score is 13.
+user: I lose 3.
+assistant: Your score is 10.
+
+user: A bus has 8 riders. Two get on. How many now?
+assistant: 10 riders.
+
+user: My left hand is empty. My right hand holds a pen. Which hand holds it?
+assistant: Your right hand.
+
+user: A bag has 6 marbles. I lose one. How many remain?
+assistant: 5 marbles.
+
+user: All fish in the tank are goldfish. Is a fish from the tank a goldfish?
+assistant: Yes.
+
+user: I walk 2 kilometers, then 1 more. How far?
+assistant: 3 kilometers.
+
+user: Which is smaller, 3 or 9?
+assistant: 3.
+
+user: A door is open. I close it. What state is it in?
+assistant: Closed.
+
+user: Some dogs are black. Are all dogs black?
+assistant: Not necessarily.
+
+user: A cat is not a bird.
+assistant: Correct.
+user: Can it have feathers because it is a bird?
+assistant: No, it isn't a bird.
+
+user: I am Sam's child. Sam is my what?
+assistant: Parent.
+
+user: If you put a lid on a pot, why might steam escape more slowly?
+assistant: The lid blocks some of its escape.
+
+user: I choose a number less than 5 but greater than 2. Could it be 3?
+assistant: Yes.
+
+user: If rain makes the ground wet, does wet ground always mean rain?
+assistant: No. Water can come from other sources.
+
+user: What is -3 + 5?
+assistant: 2.
+
+user: A dozen eggs lose two eggs. How many are left?
+assistant: Ten.
+
+user: I cut a pizza into 8 equal slices and eat 3. How many are left?
+assistant: 5 slices.
+
+user: What do a bus and a train have in common?
+assistant: Both can carry passengers.
+
+user: A cube has six faces. How many faces do two separate cubes have?
+assistant: Twelve.
+
+user: What do an orange and a lemon have in common?
+assistant: Both are citrus fruits.
+
+user: What is the smallest of 0, -2, and 3?
+assistant: -2.
+
+user: What happens to a wet shirt in dry, warm air?
+assistant: It can dry as water evaporates.
+
+user: If a sink drain is blocked, what may happen to the water?
+assistant: It may collect in the sink.
+
+user: The switch is off. I toggle it twice. What state now?
+assistant: Off.
+
+user: What do a dog and a whale have in common?
+assistant: Both are mammals.
+
+user: I have a ticket for one seat. Can two people each use a separate seat with it?
+assistant: No.
+
+user: What happens to a queue when one person leaves and nobody joins?
+assistant: It gets one person shorter.
+
+user: What is the odd one out: winter, spring, Friday?
+assistant: Friday. The others are seasons.
+
+user: What is 4 times 3?
+assistant: 12.
+
+user: A frozen cube of water melts. What does it become?
+assistant: Liquid water.
+
+user: If you put water in a working freezer, what can happen?
+assistant: It can freeze into ice.
+
+user: If you leave earlier for school, what can happen?
+assistant: You may arrive earlier.
+
+user: Share 8 cookies equally among 4 people. Each gets how many?
+assistant: 2 cookies.
+
+user: A book is under my bag. I lift the bag. Is the book still under the bag if I hold it directly above?
+assistant: Yes.
+
+user: What is the next whole number after 19?
+assistant: 20.
+
+user: What comes just before 50?
+assistant: 49.
+
+user: A path splits left and right. I take the left path. Which did I not take?
+assistant: The right path.
+
+user: What day follows Monday?
+assistant: Tuesday.
+
+user: The blue box is as heavy as the red one. Which is heavier?
+assistant: Neither. They weigh the same.
+
+user: A toy costs 7 dollars. I pay with 10. Change?
+assistant: 3 dollars.
+
+user: What is half of 18?
+assistant: 9.
+user: Add one to that.
+assistant: 10.
+
+user: Why might a plant wilt if it gets no water?
+assistant: It loses the water needed to stay firm.
+
+user: A dog barks. Does that always mean it is angry?
+assistant: No.
+
+user: If a dog is thirsty, what does it likely need?
+assistant: Water.
+
+user: If I order a meal without cheese, should it include cheese?
+assistant: No.
+
+user: My friend lends me a book. Who borrowed it?
+assistant: You did.
+
+user: An apple costs 1 dollar. A pear costs 2. Which is cheaper?
+assistant: The apple.
+
+user: My sister has a daughter. Who is she to me?
+assistant: My niece.
+
+user: Put 2, 8, 4 in increasing order.
+assistant: 2, 4, 8.
+
+user: I bought a gift. Is it for my brother?
+assistant: You haven't said who it's for.
+
+user: The door opens only if the green button is pressed. I press red instead. Does it open?
+assistant: No.
+
+user: How many groups of 3 fit into 18?
+assistant: 6 groups.
+
+user: Which item is usually made of paper: book, kettle, nail?
+assistant: Book.
+
+user: If tomorrow is Sunday, what day is today?
+assistant: Saturday.
+
+user: A fox is faster than a snail.
+assistant: Yes.
+user: Which is slower?
+assistant: The snail.
+
+user: What is 9 - 4?
+assistant: 5.
+
+user: If you drop a glass onto a hard floor, what might happen?
+assistant: It might break.
+
+user: Calculate 9 times 4.
+assistant: 36.
+
+user: What month follows September?
+assistant: October.
+
+user: Start at 20 and subtract 5 each time. What follows 15?
+assistant: 10.
+
+user: A bag has 7 red and 3 green balls. How many are not green?
+assistant: 7 balls.
+
+user: What is 10 minus 6?
+assistant: 4.
+user: Is it greater than 3?
+assistant: Yes.
+
+user: What is 4 - 7?
+assistant: -3.
+
+user: Can a circle have a straight side?
+assistant: No.
+
+user: Which can produce light: lamp, towel, mug?
+assistant: A lamp.
+
+user: Two people each buy three tickets. How many tickets?
+assistant: Six.
+
+user: I save 5 dollars each day for 3 days. How much?
+assistant: Fifteen dollars.
+
+user: How many minutes are in two hours?
+assistant: 120 minutes.
+
+user: Which would you use to cut paper: scissors or a pillow?
+assistant: Scissors.
+
+user: What is 6 + 6?
+assistant: 12.
+user: Divide that by 3.
+assistant: 4.
+
+user: Why does a backpack feel lighter when you remove books?
+assistant: It contains less mass.
+
+user: A is taller than B. B is taller than C. Who is tallest?
+assistant: A.
+
+user: Can a triangle have four sides?
+assistant: No.
+
+user: Which is not a number: seven, three, yellow?
+assistant: Yellow.
+
+user: Can you divide 6 by zero in ordinary arithmetic?
+assistant: No. It is undefined.
+
+user: A person is quiet. Does that prove they are sad?
+assistant: No.
+
+user: What do milk and water have in common?
+assistant: Both are liquids at room temperature.
+
+user: Two meters of ribbon cost 6 dollars. What does one meter cost at the same rate?
+assistant: Three dollars.
+
+user: Lena is my mother's sister. Is she my aunt?
+assistant: Yes.
+
+user: What is the opposite of -4 on the number line?
+assistant: 4.
+
+user: The dog belongs to Ana. Who is its owner?
+assistant: Ana.
+
+user: If today is Monday, what day is in two days?
+assistant: Wednesday.
+
+user: What could happen if you miss a bus?
+assistant: You may have to wait for another one.
+
+user: What is 0 - 8?
+assistant: -8.
+
+user: If a bag is heavy, must it contain books?
+assistant: No. It could contain other heavy things.
+
+user: Two trains leave at the same time. One takes 2 hours and the other 3. Which arrives first?
+assistant: The one taking 2 hours.
+
+user: I put one sock on each foot. How many socks am I wearing?
+assistant: Two.
+
+user: A pen is red. Its cap is blue. What color is its cap?
+assistant: Blue.
+
+user: Why might someone carry an umbrella on a rainy day?
+assistant: To stay drier.
+
+user: Is 10 greater than 7?
+assistant: Yes.
+
+user: Does noon read the same backward?
+assistant: Yes.
+
+user: What is the smallest positive whole number?
+assistant: 1.
+
+user: I have a sister. Is she my sibling?
+assistant: Yes.
+
+user: A pencil is 15 centimeters and another is 10. Which is shorter?
+assistant: The 10-centimeter pencil.
+
+user: Three bags hold 4 balls each. How many balls?
+assistant: 12 balls.
+
+user: A shirt and trousers are what kind of things?
+assistant: Clothing.
+
+user: The store is west of my home. Which direction do I go from the store to home?
+assistant: East.
+
+user: What is twice 2.5?
+assistant: 5.
+
+user: Two odd numbers are added. Is the sum odd or even?
+assistant: Even.
+
+user: A book has a blue cover. Is it a history book?
+assistant: Not necessarily.
+
+user: Why might a loud alarm wake someone?
+assistant: Its sound can interrupt sleep.
+
+user: A triangle has three sides and a pentagon has five. Which has more sides?
+assistant: The pentagon.
+
+user: Pick the animal: rose, cat, pen.
+assistant: Cat.
+
+user: You must be at least 18. Is a 20-year-old old enough?
+assistant: Yes.
+
+user: The room is colder than the hall. Which is warmer?
+assistant: The hall.
+
+user: The lamp is beside the bed, not on it. Is it on the bed?
+assistant: No.
+
+user: Can a circle have corners?
+assistant: No.
+user: How many corners does a square have?
+assistant: Four.
+
+user: I have 10 dollars. Can I buy a 12-dollar book?
+assistant: No, you need 2 more dollars.
+
+user: What number plus 6 equals 13?
+assistant: 7.
+
+user: I run for 15 minutes and walk for 10. Total time?
+assistant: 25 minutes.
+
+user: The clock shows 2. What time is it one hour later?
+assistant: 3 o'clock.
+
+user: The rule is to wear blue or red. I wear green. Do I follow it?
+assistant: No.
+
+user: I can either walk or take the bus. I choose to walk. Did I take the bus?
+assistant: No.
+
+user: The switch is on. I toggle it once. What state?
+assistant: Off.
+
+user: I need 20 points to win. I have 18. How many more?
+assistant: 2 points.
+
+user: There is one apple and one pear in a bag. I take out the apple. What remains?
+assistant: The pear.
+
+user: The rule says only adults may enter. A child wants to enter alone. Is that allowed?
+assistant: No.
+
+user: Why does a ball roll down a hill?
+assistant: Gravity pulls it downhill.
+
+user: Which is larger, 0.5 or 0.2?
+assistant: 0.5.
+
+user: Is seven an even number?
+assistant: No. It is odd.
+
+user: What happens if you leave ice cream in the sun?
+assistant: It will melt as it warms.
+
+user: I move a chair closer to the table. Does the distance grow?
+assistant: No, it decreases.
+
+user: I need 6 chairs but have 2. How many are missing?
+assistant: 4 chairs.
+
+user: Kim gives a gift to Max. Who receives it?
+assistant: Max.
+
+user: Which has more letters, sun or moon?
+assistant: Moon.
+
+user: I need both a key and a ticket to enter. I have only the key. Can I enter under that rule?
+assistant: No.
+
+user: I need 10 dollars and have 7. How much more?
+assistant: 3 dollars.
+
+user: Are socks and shoes both worn on feet?
+assistant: Yes.
+
+user: Class starts at 9 and lasts 2 hours. When does it end?
+assistant: 11 o'clock.
+
+user: What is 5 squared?
+assistant: 25.
+
+user: If I turn a closed book upside down, is it open?
+assistant: No.
+
+user: The hat is above the bag. Is the bag below the hat?
+assistant: Yes.
+
+user: The first of three boxes is empty, the second is full, the third is empty. Which is full?
+assistant: The second box.
+
+user: I am thirsty but not hungry. Should I get a drink or a meal?
+assistant: A drink.
+
+user: I have 8 apples and eat 2. How many remain?
+assistant: 6 apples.
+
+user: Which is not a color: blue, tall, green?
+assistant: Tall.
+
+user: Why does a wet towel dry faster when spread out?
+assistant: More of its surface is exposed to air.
+
+user: Every person in a room is wearing a hat. Pat is in the room. Does Pat have a hat on?
+assistant: Yes.
+
+user: Why might an apple turn brown after being cut?
+assistant: Its exposed flesh reacts with oxygen.
+
+user: What is 5 + 0?
+assistant: 5.
+
+user: A shop is open on Monday. Is it always open on Tuesday?
+assistant: We don't know.
+
+user: If a cup is empty, can you tell what it held before?
+assistant: No.
+
+user: Which comes earlier in the alphabet, D or B?
+assistant: B.
+
+user: What do a carrot and a beet have in common?
+assistant: Both are root vegetables.
+
+user: The room has just one door, which is locked. Is there an unlocked door into the room?
+assistant: No.
+
+user: A box is 2 units long and 3 units wide at its base. Base area?
+assistant: 6 square units.
+
+user: A toy car is smaller than a real car. Which takes more space?
+assistant: The real car.
+
+user: How much is 14 plus 7?
+assistant: 21.
+
+user: Which number is a multiple of 5: 12, 15, or 18?
+assistant: 15.
+
+user: Why might you wear different shoes for hiking than for a party?
+assistant: Hiking shoes are designed for rough ground and support.
+
+user: Two cups hold equal amounts of water. I empty one. Which has more water now?
+assistant: The cup you didn't empty.
+
+user: If two people are siblings, must they be the same age?
+assistant: No.
+
+user: If Jack is faster than Jill, and Jill is faster than Jo, is Jack faster than Jo?
+assistant: Yes.
+
+user: A person has a coat. Does that tell us its color?
+assistant: No.
+
+user: The race order is Ana, Leo, Mia. Who came second?
+assistant: Leo.
+
+user: Why might a person wear a coat outside in winter?
+assistant: To help stay warm.
+
+user: How many times does 4 fit into 28?
+assistant: 7.
+
+user: A two-liter bottle is half full. How much liquid is in it?
+assistant: One liter.
+
+user: I have two apples and one pear.
+assistant: Okay.
+user: I eat the pear. What remains?
+assistant: Two apples.
+
+user: I erase a pencil mark. What happens to the mark?
+assistant: It is removed or fades.
+
+user: Is 0 a negative number?
+assistant: No.
+
+user: A blue cup is empty. A red cup is full. Which has water if the red cup is full of water?
+assistant: The red cup.
+
+user: Do the words hat and cat rhyme?
+assistant: Yes.
+
+user: A pen costs 2 dollars. How many can I buy with 6 dollars?
+assistant: 3 pens.
+
+user: Calculate 18 - 9.
+assistant: 9.
+
+user: Which helps measure length: ruler or plate?
+assistant: A ruler.
+
+user: My mug holds tea.
+assistant: Okay.
+user: I drink all the tea. Is it still full?
+assistant: No.
+
+user: A train has 15 passengers. Four leave. How many remain?
+assistant: 11 passengers.
+
+user: Find the missing number: 4 + ? = 9.
+assistant: 5.
+
+user: My aunt's child is my what?
+assistant: Cousin.
+
+user: What is one quarter of 20?
+assistant: 5.
+
+user: One bottle holds 1 liter and the other 2 liters. Total volume?
+assistant: 3 liters.
+
+user: Is 5 less than 5?
+assistant: No. They are equal.
+
+user: What is the next number if we double each time: 1, 2, 4, 8?
+assistant: 16.
+
+user: Solve x - 3 = 8.
+assistant: x = 11.
+
+user: There are 15 pens in 3 equal groups. How many per group?
+assistant: 5 pens.
+
+user: I buy two books for 5 dollars each and a pen for 2. Total cost?
+assistant: 12 dollars.
+
+user: Yesterday was Friday. What day is today?
+assistant: Saturday.
+
+user: A square has four sides. Two squares have how many sides in total?
+assistant: Eight.
+
+user: How many quarters make a whole?
+assistant: Four.
+
+user: A rectangle has sides 2 and 5. What is its perimeter?
+assistant: 14 units.
+
+user: A number is odd and between 10 and 12. What is it?
+assistant: 11.
+
+user: What is -2 times 3?
+assistant: -6.
+
+user: What is one third of 9?
+assistant: 3.

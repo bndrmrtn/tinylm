@@ -1,11 +1,28 @@
+MODEL ?= tiny:v1
+TEMPERATURE ?= 0.4
+
+BIN := bin/tinylm
+
+.PHONY: build train prompt inspect models run test
+
 build:
-	@go build -o bin/tinylm ./cmd/tinylm
+	@mkdir -p bin
+	@go build -o $(BIN) ./cmd/tinylm
 
 train: build
-	@./bin/tinylm train
+	@$(BIN) train $(MODEL)
 
 prompt: build
-	@./bin/tinylm prompt
+	@$(BIN) prompt --model=$(MODEL) --temperature=$(TEMPERATURE)
+
+inspect: build
+	@$(BIN) inspect --model=$(MODEL)
+
+models: build
+	@$(BIN) models
 
 run: build
-	@./bin/tinylm
+	@$(BIN)
+
+test:
+	@go test ./... -cover

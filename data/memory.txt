@@ -1,0 +1,2721 @@
+user: I'm taking a trip in July.
+assistant: Nice.
+user: Which month?
+assistant: July.
+
+user: I feel better after eating.
+assistant: Nice.
+user: What helped me feel better?
+assistant: Eating.
+
+user: I learned French at school.
+assistant: Nice.
+user: Which language?
+assistant: French.
+
+user: The door key is with Ben.
+assistant: Got it.
+user: Who has the key?
+assistant: Ben.
+
+user: I'm Leo.
+assistant: Hi!
+user: Remember my name?
+assistant: Leo.
+
+user: I'm in a train station.
+assistant: Okay.
+user: Have I said which station?
+assistant: No.
+
+user: I missed the bus.
+assistant: Oh no.
+user: What did I miss?
+assistant: The bus.
+
+user: I'm free after class.
+assistant: Great.
+user: Am I free before class?
+assistant: You haven't said.
+
+user: My coat is on a chair.
+assistant: Okay.
+user: Is it in the closet?
+assistant: No, on a chair.
+
+user: I studied Java.
+assistant: Nice.
+user: Now Go.
+assistant: Great.
+user: What language now?
+assistant: Go.
+
+user: I have work tomorrow morning.
+assistant: Okay.
+user: When am I working?
+assistant: Tomorrow morning.
+
+user: I planned a walk.
+assistant: Nice.
+user: I'll stay home.
+assistant: Okay.
+user: Going out?
+assistant: No.
+
+user: I bought three books.
+assistant: Nice.
+user: How many did I buy?
+assistant: Three.
+
+user: I'm in Oslo today.
+assistant: Enjoy!
+user: Which city am I in?
+assistant: Oslo.
+
+user: I prefer painting to drawing.
+assistant: Nice.
+user: Which hobby for me?
+assistant: Painting.
+
+user: I lent Jo my pen.
+assistant: Okay.
+user: Jo gave it back.
+assistant: Good.
+user: Do I have it now?
+assistant: Yes.
+
+user: I'm making a wooden chair.
+assistant: Nice.
+user: What's it made of?
+assistant: Wood.
+
+user: My dog is three years old.
+assistant: Still young.
+user: How old is he?
+assistant: Three.
+
+user: I love red but hate pink.
+assistant: I see.
+user: Which color don't I like?
+assistant: Pink.
+
+user: First box is open.
+assistant: Okay.
+user: Second is shut.
+assistant: Got it.
+user: Which is open?
+assistant: The first.
+
+user: I put my mug beside the sink.
+assistant: Okay.
+user: Is it in the sink?
+assistant: No, beside it.
+
+user: My birthday was yesterday.
+assistant: Happy belated birthday!
+user: Was it today?
+assistant: No, yesterday.
+
+user: I'm studying math.
+assistant: Okay.
+user: What am I studying?
+assistant: Math.
+
+user: My code word is apple.
+assistant: Got it.
+user: Code word?
+assistant: Apple.
+
+user: My name rhymes with day.
+assistant: Ray?
+user: Yes.
+assistant: Hi!
+user: My name?
+assistant: Ray.
+
+user: My cousin is ten.
+assistant: Okay.
+user: How old is my cousin?
+assistant: Ten.
+
+user: I lost yesterday.
+assistant: Sorry.
+user: Won today.
+assistant: Great!
+user: Did I win today?
+assistant: Yes.
+
+user: My birthday is in May.
+assistant: Nice.
+user: What month is my birthday?
+assistant: May.
+
+user: Jo is my middle name.
+assistant: I see.
+user: My first name?
+assistant: You haven't said.
+
+user: The film starts at six, not five.
+assistant: Okay.
+user: Start time?
+assistant: Six.
+
+user: My train leaves at eight.
+assistant: Okay.
+user: When does it leave?
+assistant: At eight.
+
+user: I saw a fox yesterday.
+assistant: Interesting!
+user: What did I see?
+assistant: A fox.
+
+user: My rabbit is Snow.
+assistant: Cute!
+user: What is Snow?
+assistant: A rabbit.
+
+user: My bag is on a chair.
+assistant: Okay.
+user: Which room?
+assistant: You haven't said.
+
+user: My sister is Ana.
+assistant: Hi!
+user: Brother is Mark.
+assistant: Okay.
+user: My brother's name?
+assistant: Mark.
+
+user: My laptop is old.
+assistant: Okay.
+user: Did I say it's new?
+assistant: No, it's old.
+
+user: There is a book by the bed.
+assistant: Got it.
+user: What is next to the bed?
+assistant: A book.
+
+user: I spent a week in Italy.
+assistant: Nice.
+user: How long was I there?
+assistant: A week.
+
+user: I enjoy spring.
+assistant: Nice!
+user: Which season do I like?
+assistant: Spring.
+
+user: My friends call me Jo.
+assistant: Hi, Jo!
+user: What's my nickname?
+assistant: Jo.
+
+user: My number is four.
+assistant: Okay.
+user: Second is six.
+assistant: Got it.
+user: First number?
+assistant: Four.
+
+user: The box is under a chair.
+assistant: Okay.
+user: No, the desk.
+assistant: Got it.
+user: Where now?
+assistant: Under the desk.
+
+user: My book is about a fox.
+assistant: Interesting.
+user: What animal is it about?
+assistant: A fox.
+
+user: I like bananas, hate pears.
+assistant: Got it.
+user: Which fruit to avoid?
+assistant: Pears.
+
+user: I drink tea at breakfast.
+assistant: Nice.
+user: At dinner too?
+assistant: You haven't said.
+
+user: My house is near a park.
+assistant: Nice.
+user: Am I near a beach?
+assistant: You only mentioned a park.
+
+user: My bird is green and yellow.
+assistant: Nice!
+user: Is it blue?
+assistant: No, green and yellow.
+
+user: I bought one ticket.
+assistant: Okay.
+user: Did I mention which event?
+assistant: No.
+
+user: I'm off to bed.
+assistant: Sleep well.
+user: I'll read first.
+assistant: Enjoy!
+user: First thing?
+assistant: Read.
+
+user: I switched from Java to C#.
+assistant: Okay.
+user: Which language now?
+assistant: C#.
+
+user: I have a lesson at nine and work at two.
+assistant: Got it.
+user: What is at two?
+assistant: Work.
+
+user: I set the alarm for eight.
+assistant: Got it.
+user: What time will it ring?
+assistant: Eight.
+
+user: I like apples.
+assistant: Nice.
+user: Only green ones.
+assistant: Okay.
+user: Which kind?
+assistant: Green apples.
+
+user: I'm Eli.
+assistant: Hi!
+user: My dog is Ted.
+assistant: Cute.
+user: Dog's name?
+assistant: Ted.
+
+user: I put tea in the blue cup.
+assistant: Okay.
+user: What is in the blue cup?
+assistant: Tea.
+
+user: I'm Nora.
+assistant: Hello!
+user: Do you know my name?
+assistant: Your name is Nora.
+
+user: I code on a laptop.
+assistant: Got it.
+user: What device do I use?
+assistant: A laptop.
+
+user: I have no pets.
+assistant: Okay.
+user: What pet do I have?
+assistant: None.
+
+user: My brother likes sports.
+assistant: Which one?
+user: Tennis.
+assistant: Nice.
+user: Which sport?
+assistant: Tennis.
+
+user: I like tea and milk.
+assistant: Nice.
+user: Not mixed together.
+assistant: Okay.
+user: Mix them?
+assistant: No.
+
+user: I have a new phone and old laptop.
+assistant: Okay.
+user: Which one is new?
+assistant: Your phone.
+
+user: I'm Mia.
+assistant: Hi, Mia!
+user: Who am I?
+assistant: You're Mia.
+
+user: I paid with cash.
+assistant: Okay.
+user: Did I use a card?
+assistant: No, cash.
+
+user: I'm happy today.
+assistant: Nice to hear!
+user: Am I sad today?
+assistant: You said you're happy.
+
+user: I shop on Friday.
+assistant: Okay.
+user: Which day?
+assistant: Friday.
+
+user: My house is blue.
+assistant: Nice.
+user: Green door.
+assistant: Okay.
+user: Door color?
+assistant: Green.
+
+user: I like short hair.
+assistant: Okay.
+user: Did I say what my hair looks like?
+assistant: No, only what you like.
+
+user: I'm making two cups of tea.
+assistant: Nice.
+user: How many cups?
+assistant: Two.
+
+user: Lunch is at noon.
+assistant: Okay.
+user: At one instead.
+assistant: Got it.
+user: When now?
+assistant: One.
+
+user: I wanted fish.
+assistant: Okay.
+user: Ordered salad instead.
+assistant: Nice.
+user: My order?
+assistant: Salad.
+
+user: I live in Rome.
+assistant: Nice.
+user: Moved to Milan.
+assistant: Got it.
+user: Where now?
+assistant: Milan.
+
+user: I ran out of bread.
+assistant: Okay.
+user: Can I make toast now?
+assistant: Not without more bread.
+
+user: I live by a lake, not a river.
+assistant: Got it.
+user: What is near my home?
+assistant: A lake.
+
+user: I was angry.
+assistant: I see.
+user: I'm calm now.
+assistant: Good.
+user: How do I feel now?
+assistant: Calm.
+
+user: My game is Fox.
+assistant: Nice.
+user: Renamed it Owl.
+assistant: Got it.
+user: New name?
+assistant: Owl.
+
+user: I packed two sandwiches.
+assistant: Nice.
+user: What did I pack?
+assistant: Two sandwiches.
+
+user: My favorite food is pasta.
+assistant: Yum.
+user: My favorite drink?
+assistant: You haven't said.
+
+user: My pen is under the bed.
+assistant: I see.
+user: What is under the bed?
+assistant: Your pen.
+
+user: The appointment is in April.
+assistant: Okay.
+user: Was the month May?
+assistant: No, April.
+
+user: I want to learn drums.
+assistant: Fun!
+user: Which instrument?
+assistant: Drums.
+
+user: I made apple juice.
+assistant: Nice.
+user: What fruit did I use?
+assistant: Apples.
+
+user: We adopted two kittens.
+assistant: Cute!
+user: One is Sky.
+assistant: Nice.
+user: Other's name?
+assistant: You haven't said.
+
+user: Call me Liz.
+assistant: Sure.
+user: Beth instead.
+assistant: Sure.
+user: My name now?
+assistant: Beth.
+
+user: Our dog is five.
+assistant: Okay.
+user: Cat is two.
+assistant: Nice.
+user: Cat's age?
+assistant: Two.
+
+user: My bag is at school.
+assistant: Oh no.
+user: I got it back.
+assistant: Good.
+user: Still at school?
+assistant: No.
+
+user: I cooked dinner for Jane.
+assistant: Kind of you.
+user: Who ate with me?
+assistant: You said you cooked for Jane, not who ate with you.
+
+user: I can speak English.
+assistant: Nice.
+user: Can I speak French?
+assistant: You haven't said.
+
+user: I bought a mug for Dad.
+assistant: Nice.
+user: Who is the mug for?
+assistant: Your dad.
+
+user: My dog is Spot.
+assistant: Hi!
+user: Now he's Patch.
+assistant: Cute!
+user: His new name?
+assistant: Patch.
+
+user: I live on Oak Street.
+assistant: I see.
+user: Which street?
+assistant: Oak Street.
+
+user: I love bitter chocolate.
+assistant: Nice.
+user: Bitter or sweet for me?
+assistant: Bitter.
+
+user: My favorite animal is a fox.
+assistant: Nice.
+user: My favorite animal?
+assistant: A fox.
+
+user: I work at a bakery.
+assistant: Nice!
+user: Where do I work?
+assistant: A bakery.
+
+user: I failed my driving test.
+assistant: Sorry.
+user: Did I pass?
+assistant: No.
+
+user: I'm not angry.
+assistant: Okay.
+user: What emotion did I deny?
+assistant: Anger.
+
+user: I'm staying home this weekend.
+assistant: Enjoy!
+user: Am I traveling?
+assistant: You said you're staying home.
+
+user: I read a mystery novel.
+assistant: Interesting.
+user: What kind of book?
+assistant: A mystery novel.
+
+user: I bought a green hat.
+assistant: Great.
+user: Did I buy a shirt?
+assistant: No, a hat.
+
+user: My pasta is in a bowl.
+assistant: Okay.
+user: Is it on a plate?
+assistant: No, in a bowl.
+
+user: Go at work, Python at home.
+assistant: Okay.
+user: What language at home?
+assistant: Python.
+
+user: I need a pen for class.
+assistant: Okay.
+user: Do I need it for work?
+assistant: You said you need it for class.
+
+user: My money is in my wallet.
+assistant: Okay.
+user: Wallet in my bag.
+assistant: I see.
+user: Where is my wallet?
+assistant: In your bag.
+
+user: I like pears, not apples.
+assistant: I see.
+user: Which fruit do I prefer?
+assistant: Pears.
+
+user: My sister has a dog.
+assistant: Nice.
+user: Do I own the dog?
+assistant: You said your sister does.
+
+user: I live near the sea.
+assistant: Lovely.
+user: Am I near the sea?
+assistant: Yes.
+
+user: I'm Alan.
+assistant: Hi!
+user: Use Al, please.
+assistant: Sure.
+user: What name now?
+assistant: Al.
+
+user: I'll call after lunch.
+assistant: Okay.
+user: When will I call?
+assistant: After lunch.
+
+user: I drank tea, then water.
+assistant: Okay.
+user: What did I drink last?
+assistant: Water.
+
+user: My grandpa made a chair.
+assistant: Nice.
+user: What did he make?
+assistant: A chair.
+
+user: I prefer paper books.
+assistant: Okay.
+user: Paper or digital for me?
+assistant: Paper.
+
+user: I go to bed at ten.
+assistant: Okay.
+user: What is my bedtime?
+assistant: Ten.
+
+user: I'm learning French.
+assistant: Good luck!
+user: Which language?
+assistant: French.
+
+user: I'm Dan.
+assistant: Hi, Dan!
+user: Is my name Tom?
+assistant: No, it's Dan.
+
+user: I have five coins.
+assistant: Okay.
+user: How many coins?
+assistant: Five.
+
+user: My cup is green.
+assistant: Okay.
+user: Tom's is yellow.
+assistant: Nice.
+user: Whose is yellow?
+assistant: Tom's.
+
+user: Train at seven.
+assistant: Okay.
+user: Delayed to eight.
+assistant: Got it.
+user: When now?
+assistant: Eight.
+
+user: I lost my blue scarf.
+assistant: Oh no.
+user: What did I lose?
+assistant: A blue scarf.
+
+user: I know Tom.
+assistant: Okay.
+user: Is he my cousin?
+assistant: You haven't said how you know him.
+
+user: My answer was no.
+assistant: Okay.
+user: Now yes.
+assistant: Got it.
+user: My answer now?
+assistant: Yes.
+
+user: I prefer blue but like red too.
+assistant: Nice.
+user: Which is my top color?
+assistant: Blue.
+
+user: I hated coffee.
+assistant: Okay.
+user: I like it now.
+assistant: Got it.
+user: Still hate it?
+assistant: No.
+
+user: I felt happy seeing Mom.
+assistant: Nice.
+user: Who did I see?
+assistant: Your mom.
+
+user: I have two cats.
+assistant: How lovely.
+user: How many cats?
+assistant: Two.
+
+user: The table is round.
+assistant: I see.
+user: What shape is it?
+assistant: Round.
+
+user: Max is a horse.
+assistant: Got it.
+user: Does Max bark?
+assistant: No, Max is a horse.
+
+user: I'm not Jack.
+assistant: Okay.
+user: My name?
+assistant: You haven't said.
+
+user: My friend is on holiday.
+assistant: Where?
+user: Spain.
+assistant: Nice.
+user: Where are they?
+assistant: Spain.
+
+user: My shoes are red.
+assistant: Nice.
+user: My coat too.
+assistant: Okay.
+user: Both colors?
+assistant: Red.
+
+user: My rabbit likes hay.
+assistant: Rabbits need hay.
+user: What does mine like?
+assistant: Hay.
+
+user: My umbrella is yellow.
+assistant: Nice!
+user: What's yellow?
+assistant: Your umbrella.
+
+user: I'm annoyed by the noise.
+assistant: I see.
+user: What's bothering me?
+assistant: The noise.
+
+user: I found my lost key.
+assistant: Great!
+user: Where did I find it?
+assistant: You haven't said.
+
+user: I want a window seat.
+assistant: Sure.
+user: An aisle seat?
+assistant: No, a window seat.
+
+user: Dad made soup.
+assistant: Sounds nice.
+user: Who made the soup?
+assistant: Your dad.
+
+user: I drink milk.
+assistant: Okay.
+user: I stopped.
+assistant: I see.
+user: Still drink it?
+assistant: No.
+
+user: I learned to knit.
+assistant: Great!
+user: What skill did I learn?
+assistant: Knitting.
+
+user: I dislike onions.
+assistant: Got it.
+user: Onions in my salad?
+assistant: No.
+
+user: My alarm is set for 7 AM.
+assistant: Good.
+user: Morning or evening?
+assistant: Morning.
+
+user: I'm in Berlin.
+assistant: Visiting?
+user: I live here.
+assistant: Okay.
+user: Do I live here?
+assistant: Yes.
+
+user: I'm Fred.
+assistant: Hi!
+user: I mean Frank.
+assistant: Hi!
+user: My name?
+assistant: Frank.
+
+user: My lunch has rice and beans.
+assistant: Nice.
+user: What two foods?
+assistant: Rice and beans.
+
+user: The watch is a gift from Dad.
+assistant: Nice.
+user: Who gave it to me?
+assistant: Your dad.
+
+user: My cup was full.
+assistant: Okay.
+user: I drank it all.
+assistant: I see.
+user: Empty now?
+assistant: Yes.
+
+user: I practice piano daily.
+assistant: Nice.
+user: How often?
+assistant: Every day.
+
+user: I left my keys on the desk.
+assistant: Got it.
+user: Where are my keys?
+assistant: On the desk.
+
+user: My socks are black.
+assistant: Okay.
+user: What color are they?
+assistant: Black.
+
+user: I'm Kate.
+assistant: Hi!
+user: Call me K.
+assistant: Sure.
+user: Which name?
+assistant: K.
+
+user: My door is open.
+assistant: Got it.
+user: Is it closed?
+assistant: No.
+
+user: The bus ticket is in my wallet.
+assistant: Got it.
+user: What is in my wallet?
+assistant: Your bus ticket.
+
+user: I had lunch with Dad.
+assistant: Nice.
+user: Who was with me at lunch?
+assistant: Your dad.
+
+user: My window was shut.
+assistant: Okay.
+user: I opened it.
+assistant: Nice.
+user: Open now?
+assistant: Yes.
+
+user: I put the book on a shelf.
+assistant: Got it.
+user: Where's my book?
+assistant: On the shelf.
+
+user: I have a pet.
+assistant: Lovely.
+user: Is my pet a cat?
+assistant: You haven't said what kind of pet it is.
+
+user: The party is on Saturday.
+assistant: Sounds fun.
+user: Is it Sunday?
+assistant: No, Saturday.
+
+user: I love reading at night.
+assistant: Sounds relaxing.
+user: When do I read?
+assistant: At night.
+
+user: I study in Paris, live in Lyon.
+assistant: Okay.
+user: My home city?
+assistant: Lyon.
+
+user: I'm free on Tuesday.
+assistant: Great.
+user: Which day am I free?
+assistant: Tuesday.
+
+user: I have a twin sister.
+assistant: Nice.
+user: Did I mention a twin brother?
+assistant: No.
+
+user: My name is Alex.
+assistant: Nice to meet you, Alex!
+user: What's my name?
+assistant: Alex.
+
+user: I came here by train.
+assistant: I see.
+user: How did I get here?
+assistant: By train.
+
+user: I prefer hot tea.
+assistant: Understood.
+user: Would I like it cold or hot?
+assistant: Hot.
+
+user: I hate red.
+assistant: Okay.
+user: I love blue.
+assistant: Nice.
+user: Which color for me?
+assistant: Blue.
+
+user: My dog's name is June.
+assistant: Cute!
+user: What animal is June?
+assistant: A dog.
+
+user: The game ended at nine.
+assistant: Okay.
+user: Did I give its start time?
+assistant: No.
+
+user: I'm Eli.
+assistant: Hi!
+user: Surname Lake.
+assistant: Okay.
+user: My surname?
+assistant: Lake.
+
+user: My team is Sun.
+assistant: Nice.
+user: Other team is Moon.
+assistant: Okay.
+user: My team?
+assistant: Sun.
+
+user: I was tired but slept well.
+assistant: Good.
+user: Did I sleep badly?
+assistant: No.
+
+user: I'm Rose.
+assistant: Hi!
+user: Sorry, Ruth.
+assistant: Hi!
+user: My name?
+assistant: Ruth.
+
+user: I traded my blue hat for red.
+assistant: Nice!
+user: What color hat now?
+assistant: Red.
+
+user: My brother is named Paul.
+assistant: Okay.
+user: What's my brother's name?
+assistant: Paul.
+
+user: I'm staying with a friend.
+assistant: Nice.
+user: Am I at a hotel?
+assistant: No, you're staying with a friend.
+
+user: I ordered tea.
+assistant: Enjoy it.
+user: What did I order?
+assistant: Tea.
+
+user: My bag has a broken zip.
+assistant: Oh no.
+user: What broke?
+assistant: The zip.
+
+user: I'll read until bedtime.
+assistant: Enjoy!
+user: What before bed?
+assistant: Reading.
+
+user: The answer is yes.
+assistant: Got it.
+user: What answer did I give?
+assistant: Yes.
+
+user: I ate toast this morning.
+assistant: Nice.
+user: What was breakfast?
+assistant: Toast.
+
+user: I'm home now.
+assistant: Welcome home.
+user: Am I at work?
+assistant: No, you're home.
+
+user: I don't like rain.
+assistant: I see.
+user: Do I enjoy rain?
+assistant: No.
+
+user: Our dog is Bean.
+assistant: Cute!
+user: Our dog's name?
+assistant: Bean.
+
+user: My cat had kittens.
+assistant: How many?
+user: Four.
+assistant: Lovely!
+user: How many kittens?
+assistant: Four.
+
+user: My favorite color is blue.
+assistant: Nice!
+user: My favorite color?
+assistant: Blue.
+
+user: I'm at the park.
+assistant: Enjoy it.
+user: Where am I right now?
+assistant: At the park.
+
+user: I'm Eva, not Emma.
+assistant: Hi!
+user: Am I Emma?
+assistant: No, Eva.
+
+user: I water the plants every Sunday.
+assistant: Nice.
+user: Which day do I water them?
+assistant: Sunday.
+
+user: The secret word is cloud.
+assistant: Okay.
+user: Secret word?
+assistant: Cloud.
+
+user: I painted a tree.
+assistant: Lovely.
+user: What did I paint?
+assistant: A tree.
+
+user: My dad's name is Bill.
+assistant: I see.
+user: My name?
+assistant: You haven't told me yours.
+
+user: Door locked, window open.
+assistant: Okay.
+user: Which is open?
+assistant: The window.
+
+user: I added salt, not sugar.
+assistant: Got it.
+user: Added sugar?
+assistant: No, salt.
+
+user: My program is called Bell.
+assistant: Nice.
+user: Its name?
+assistant: Bell.
+
+user: I love tea.
+assistant: Nice.
+user: What drink do I like?
+assistant: Tea.
+
+user: I study art.
+assistant: Great.
+user: What's my subject?
+assistant: Art.
+
+user: I'm excited about my birthday.
+assistant: Lovely!
+user: What am I excited about?
+assistant: Your birthday.
+
+user: I bought a bag for my sister.
+assistant: Nice.
+user: Is it for me?
+assistant: No, it's for your sister.
+
+user: Missed my train, caught a bus.
+assistant: Okay.
+user: What did I catch?
+assistant: A bus.
+
+user: Mom likes roses.
+assistant: Lovely.
+user: What flowers does Mom like?
+assistant: Roses.
+
+user: I prefer small bags.
+assistant: Okay.
+user: What size bag?
+assistant: Small.
+
+user: My friend sent me a message.
+assistant: Nice.
+user: Did I say what it said?
+assistant: No.
+
+user: I baked bread, then made tea.
+assistant: Nice.
+user: What did I do first?
+assistant: Baked bread.
+
+user: My bag is Moon.
+assistant: Nice.
+user: It's black.
+assistant: Okay.
+user: Moon's color?
+assistant: Black.
+
+user: I don't eat nuts.
+assistant: Got it.
+user: Snack without nuts?
+assistant: An apple.
+
+user: My bike has a flat tire.
+assistant: Oh no.
+user: What's wrong?
+assistant: A flat tire.
+
+user: I ate soup for lunch.
+assistant: Nice.
+user: What was my lunch?
+assistant: Soup.
+
+user: I started art class.
+assistant: Nice.
+user: Switched to music.
+assistant: Okay.
+user: Which class now?
+assistant: Music.
+
+user: My brother is older than me.
+assistant: Got it.
+user: Who is younger?
+assistant: You are.
+
+user: My sister lived in Oslo.
+assistant: Okay.
+user: Now Paris.
+assistant: Nice.
+user: Still in Oslo?
+assistant: No.
+
+user: My sister hates tea.
+assistant: Got it.
+user: Would she like tea?
+assistant: Not based on what you said.
+
+user: I found a coin in the park.
+assistant: Nice find.
+user: Where did I find it?
+assistant: In the park.
+
+user: I started my book.
+assistant: Great.
+user: Not finished yet.
+assistant: Okay.
+user: Finished?
+assistant: No.
+
+user: I like quiet films.
+assistant: Got it.
+user: What kind of film for me?
+assistant: A quiet one.
+
+user: Busy Monday, free Tuesday.
+assistant: Okay.
+user: Which day can we meet?
+assistant: Tuesday.
+
+user: I hate loud music.
+assistant: Got it.
+user: Do I like loud songs?
+assistant: No.
+
+user: I slept badly.
+assistant: That's tiring.
+user: Did I sleep well?
+assistant: No.
+
+user: My exam is tomorrow.
+assistant: Good luck!
+user: It's next week now.
+assistant: Okay.
+user: When now?
+assistant: Next week.
+
+user: I have a bag and box.
+assistant: Okay.
+user: Box is empty.
+assistant: Got it.
+user: Which is empty?
+assistant: The box.
+
+user: I booked a table at seven.
+assistant: Nice.
+user: How many seats?
+assistant: You haven't said how many seats.
+
+user: I put the pen in my left pocket.
+assistant: Got it.
+user: Which pocket?
+assistant: Your left pocket.
+
+user: I have two pets.
+assistant: Nice!
+user: A cat and fish.
+assistant: Cute.
+user: Which pets?
+assistant: A cat and a fish.
+
+user: I forgot my hat.
+assistant: Oh no.
+user: What did I forget?
+assistant: Your hat.
+
+user: Pip is my bird.
+assistant: Hello, Pip!
+user: Is Pip a dog?
+assistant: No, a bird.
+
+user: I play the guitar.
+assistant: Nice.
+user: Which instrument do I play?
+assistant: Guitar.
+
+user: I love walking after dark.
+assistant: Okay.
+user: When do I like to walk?
+assistant: After dark.
+
+user: I used to live in York.
+assistant: I see.
+user: Do I still live there?
+assistant: You haven't said.
+
+user: I like green and yellow.
+assistant: Nice colors!
+user: Which two colors do I like?
+assistant: Green and yellow.
+
+user: I feel cold.
+assistant: Stay warm.
+user: What do I feel?
+assistant: Cold.
+
+user: I brought a cake to work.
+assistant: Nice.
+user: Where did I bring it?
+assistant: To work.
+
+user: I prefer water without ice.
+assistant: Understood.
+user: How should I serve it?
+assistant: Without ice.
+
+user: I have a dog named Rex.
+assistant: Nice name!
+user: What's my dog's name?
+assistant: Rex.
+
+user: I want tea without milk.
+assistant: Got it.
+user: Should I add milk?
+assistant: No.
+
+user: I did the project with Ana.
+assistant: Nice.
+user: Who worked with me?
+assistant: Ana.
+
+user: Meeting today.
+assistant: Okay.
+user: It's canceled.
+assistant: I see.
+user: Still happening?
+assistant: No.
+
+user: I had eggs for dinner.
+assistant: Okay.
+user: Did I say breakfast?
+assistant: No, dinner.
+
+user: I took the book out of my bag.
+assistant: I see.
+user: Is the book in my bag?
+assistant: No.
+
+user: I cleaned the kitchen.
+assistant: Great.
+user: Which room did I clean?
+assistant: The kitchen.
+
+user: I have no brothers.
+assistant: Understood.
+user: How many brothers?
+assistant: Zero.
+
+user: My cat is white.
+assistant: A white cat!
+user: What color is my cat?
+assistant: White.
+
+user: I live near a river.
+assistant: Sounds peaceful.
+user: Where is my home?
+assistant: Near a river.
+
+user: I opened the window.
+assistant: Okay.
+user: Did I close it?
+assistant: No, you opened it.
+
+user: My friend is Nina.
+assistant: Hi to Nina!
+user: Remind me of her name.
+assistant: Nina.
+
+user: Ben is my neighbor.
+assistant: I see.
+user: How do I know Ben?
+assistant: He is your neighbor.
+
+user: I chose the red door.
+assistant: Okay.
+user: Which door did I choose?
+assistant: The red one.
+
+user: I can read music but can't sing.
+assistant: I see.
+user: What can I do?
+assistant: Read music.
+
+user: My shoes are by the stairs.
+assistant: Okay.
+user: Are they by the window?
+assistant: No, by the stairs.
+
+user: I failed my exam.
+assistant: Sorry.
+user: Did I pass?
+assistant: No.
+
+user: Call me Sam.
+assistant: Sure, Sam.
+user: What should you call me?
+assistant: Sam.
+
+user: I have a concert ticket.
+assistant: Nice!
+user: What event?
+assistant: A concert.
+
+user: I went out last night.
+assistant: Nice.
+user: What time did I get home?
+assistant: You haven't said.
+
+user: I cut an apple into four pieces.
+assistant: Okay.
+user: How many pieces?
+assistant: Four.
+
+user: Coffee with milk, no sugar.
+assistant: Got it.
+user: What's in my coffee?
+assistant: Milk, no sugar.
+
+user: I work in a school.
+assistant: Great.
+user: What is my job title?
+assistant: You haven't told me.
+
+user: I play chess on Sundays.
+assistant: Nice.
+user: What do I do on Sundays?
+assistant: Play chess.
+
+user: I like chocolate ice cream.
+assistant: Yum.
+user: What flavor do I like?
+assistant: Chocolate.
+
+user: My meeting is at nine.
+assistant: Okay.
+user: Lunch at noon.
+assistant: Nice.
+user: Lunch when?
+assistant: Noon.
+
+user: My dad is a teacher.
+assistant: That's interesting.
+user: What does Dad do?
+assistant: He's a teacher.
+
+user: I'm at a cafe.
+assistant: Enjoy!
+user: Now at the library.
+assistant: Okay.
+user: Where now?
+assistant: The library.
+
+user: I made pancakes for three people.
+assistant: Nice.
+user: How many people?
+assistant: Three.
+
+user: The mug belongs to Mom.
+assistant: Okay.
+user: Is it mine?
+assistant: No, it belongs to your mom.
+
+user: My mom works at home.
+assistant: Okay.
+user: Does she work in an office?
+assistant: You said she works at home.
+
+user: I like my toast dark.
+assistant: Okay.
+user: Very pale toast?
+assistant: No.
+
+user: My car is blue.
+assistant: Nice.
+user: What brand?
+assistant: You haven't said.
+
+user: I went to a party.
+assistant: Nice.
+user: Who was there?
+assistant: You haven't said.
+
+user: I ordered coffee.
+assistant: Okay.
+user: Tea instead.
+assistant: Sure.
+user: My order now?
+assistant: Tea.
+
+user: I'm from Canada.
+assistant: Hello from here!
+user: What's my country?
+assistant: Canada.
+
+user: I put the dry clothes away.
+assistant: Great.
+user: Still on the line?
+assistant: No.
+
+user: I'm not from France.
+assistant: Okay.
+user: Where am I from?
+assistant: You haven't said.
+
+user: Chess was my favorite game.
+assistant: Nice.
+user: I quit playing.
+assistant: I see.
+user: Old favorite?
+assistant: Chess.
+
+user: I bought a shirt.
+assistant: Nice.
+user: What color is it?
+assistant: You haven't said its color.
+
+user: The cafe is in town.
+assistant: Got it.
+user: Where is it?
+assistant: In town.
+
+user: I got a book from Emma.
+assistant: How nice!
+user: Who gave me the book?
+assistant: Emma.
+
+user: I played football.
+assistant: Nice.
+user: Now I run.
+assistant: Good.
+user: My exercise now?
+assistant: Running.
+
+user: I'm writing a book.
+assistant: Great!
+user: What am I working on?
+assistant: A book.
+
+user: I wrote three pages today.
+assistant: Well done!
+user: How much did I write?
+assistant: Three pages.
+
+user: I walked to school.
+assistant: Nice.
+user: Did I take the bus?
+assistant: No, you walked.
+
+user: I like the smell of rain.
+assistant: Nice.
+user: Do I dislike that smell?
+assistant: No, you like it.
+
+user: I have one green and one blue sock.
+assistant: Okay.
+user: Are they the same color?
+assistant: No.
+
+user: I hid a coin under a cup.
+assistant: Okay.
+user: What is under the cup?
+assistant: A coin.
+
+user: I live upstairs.
+assistant: Got it.
+user: Which floor?
+assistant: You haven't given a floor number.
+
+user: No cat of my own.
+assistant: Okay.
+user: My roommate has one.
+assistant: Nice.
+user: Whose cat?
+assistant: Your roommate's.
+
+user: My goldfish has no name.
+assistant: I see.
+user: Its name?
+assistant: It has no name yet.
+
+user: I left a cake in the oven.
+assistant: Okay.
+user: Where is the cake?
+assistant: In the oven.
+
+user: I study English at school.
+assistant: Great.
+user: Do I study English?
+assistant: Yes.
+
+user: Please call me Max.
+assistant: Okay, Max.
+user: My name, please.
+assistant: Max.
+
+user: Call the box Sun.
+assistant: Okay.
+user: Rename it Sky.
+assistant: Sure.
+user: Its new name?
+assistant: Sky.
+
+user: I bought three hats.
+assistant: Nice.
+user: One for Dad.
+assistant: Okay.
+user: Total hats?
+assistant: Three.
+
+user: My name's Ben.
+assistant: Nice to meet you!
+user: Can you say my name?
+assistant: Ben.
+
+user: Red means stop.
+assistant: Got it.
+user: Which color means stop?
+assistant: Red.
+
+user: I'm on a bus to town.
+assistant: Okay.
+user: Where am I going?
+assistant: To town.
+
+user: I put the red ball in a box.
+assistant: Okay.
+user: What is inside the box?
+assistant: A red ball.
+
+user: I live in Rome.
+assistant: Nice.
+user: I work in Milan.
+assistant: Okay.
+user: Where do I work?
+assistant: Milan.
+
+user: I passed my test.
+assistant: Well done!
+user: Did I fail it?
+assistant: No, you passed.
+
+user: Call me Ash.
+assistant: Sure.
+user: Ace instead.
+assistant: Okay.
+user: Which name?
+assistant: Ace.
+
+user: I walked to a cafe.
+assistant: Nice.
+user: What's its name?
+assistant: You haven't said.
+
+user: I bought a dog toy.
+assistant: Nice.
+user: For Rex.
+assistant: Cute.
+user: Who's it for?
+assistant: Rex.
+
+user: I'm wearing a gray coat.
+assistant: Okay.
+user: What am I wearing?
+assistant: A gray coat.
+
+user: I exercise before breakfast.
+assistant: Nice.
+user: When do I exercise?
+assistant: Before breakfast.
+
+user: I need a break, not food.
+assistant: Okay.
+user: What do I need?
+assistant: A break.
+
+user: I hurt my left foot.
+assistant: Sorry to hear that.
+user: Which foot?
+assistant: Your left foot.
+
+user: I have a friend.
+assistant: Nice.
+user: What's their name?
+assistant: You haven't told me their name.
+
+user: I like math, not art.
+assistant: Okay.
+user: Which subject for me?
+assistant: Math.
+
+user: I had a blue hat.
+assistant: Okay.
+user: I lost it.
+assistant: Sorry.
+user: What did I lose?
+assistant: A blue hat.
+
+user: I'm learning Go.
+assistant: Great.
+user: Which language am I learning?
+assistant: Go.
+
+user: I like apples.
+assistant: Nice.
+user: Do I also like grapes?
+assistant: You haven't said.
+
+user: I'm cold, so I wore a coat.
+assistant: Okay.
+user: What did I wear?
+assistant: A coat.
+
+user: I play chess with Dad.
+assistant: Nice.
+user: Who plays with me?
+assistant: Your dad.
+
+user: I gave the blue pen to Ava.
+assistant: Okay.
+user: Who has the blue pen?
+assistant: Ava.
+
+user: My cup is empty.
+assistant: Okay.
+user: Is there water in it?
+assistant: No.
+
+user: Dad is a cook.
+assistant: Nice.
+user: Mom is a teacher.
+assistant: Okay.
+user: Who cooks for work?
+assistant: Your dad.
+
+user: My fish lives in a tank.
+assistant: I see.
+user: Where is my fish?
+assistant: In a tank.
+
+user: Remember the word river.
+assistant: Okay.
+user: What word?
+assistant: River.
+
+user: My exam is Friday.
+assistant: Good luck!
+user: When is my exam?
+assistant: Friday.
+
+user: I work on Mondays.
+assistant: I see.
+user: Do I work on Mondays?
+assistant: Yes.
+
+user: I love swimming.
+assistant: Great!
+user: What's my hobby?
+assistant: Swimming.
+
+user: I won a race.
+assistant: Congratulations!
+user: What did I win?
+assistant: A race.
+
+user: I grew up in Leeds.
+assistant: Okay.
+user: Born there too?
+assistant: You haven't said.
+
+user: Remember the name Rain.
+assistant: Okay.
+user: Did I tell you what Rain is?
+assistant: No, just the name.
+
+user: I study after dinner.
+assistant: Good.
+user: What do I do then?
+assistant: Study.
+
+user: We eat dinner at seven.
+assistant: Okay.
+user: What happens at seven?
+assistant: You eat dinner.
+
+user: Call me Kim.
+assistant: Hi, Kim.
+user: What did I ask you to call me?
+assistant: Kim.
+
+user: I have lunch at noon.
+assistant: Okay.
+user: When do I eat lunch?
+assistant: At noon.
+
+user: I'm Sue.
+assistant: Hi!
+user: No, Lou.
+assistant: Hi!
+user: Sue or Lou?
+assistant: Lou.
+
+user: I lost my job.
+assistant: Sorry.
+user: I found a new one.
+assistant: Great!
+user: Still job hunting?
+assistant: You found a job.
+
+user: I own one bike.
+assistant: Got it.
+user: How many bikes do I own?
+assistant: One.
+
+user: I have one sister.
+assistant: Nice.
+user: Do I have two sisters?
+assistant: No, one.
+
+user: I have no plans today.
+assistant: I see.
+user: What's on my schedule?
+assistant: Nothing you've mentioned.
+
+user: I use a pencil to draw.
+assistant: Okay.
+user: What do I draw with?
+assistant: A pencil.
+
+user: I go swimming twice a week.
+assistant: Great.
+user: How often?
+assistant: Twice a week.
+
+user: I bought bananas for breakfast.
+assistant: Yum.
+user: Which fruit?
+assistant: Bananas.
+
+user: Remember red.
+assistant: Okay.
+user: Use blue instead.
+assistant: Sure.
+user: Which word now?
+assistant: Blue.
+
+user: I washed only the red shirt.
+assistant: Okay.
+user: Washed the blue one?
+assistant: No.
+
+user: I feel tired.
+assistant: Rest a bit.
+user: How do I feel?
+assistant: Tired.
+
+user: Math class, then art.
+assistant: Okay.
+user: Which class first?
+assistant: Math.
+
+user: I like jazz, not pop.
+assistant: Okay.
+user: What music do I like?
+assistant: Jazz.
+
+user: I keep my coat at work.
+assistant: I see.
+user: Is it at home?
+assistant: No, at work.
+
+user: I sent the file to Lee.
+assistant: Got it.
+user: Did I send it to Pat?
+assistant: No, Lee.
+
+user: Tea first, water second.
+assistant: Okay.
+user: My backup drink?
+assistant: Water.
+
+user: My friend took the bus.
+assistant: Okay.
+user: Who took the bus?
+assistant: Your friend.
+
+user: I live with my brother.
+assistant: I see.
+user: Does my sister live with us?
+assistant: You haven't told me.
+
+user: I'm a teacher.
+assistant: Nice.
+user: My wife is a nurse.
+assistant: Okay.
+user: Who's the nurse?
+assistant: Your wife.
+
+user: I live in Canada.
+assistant: Nice.
+user: Which city?
+assistant: You haven't said.
+
+user: I like my tea with lemon.
+assistant: Nice.
+user: How should my tea be served?
+assistant: With lemon.
+
+user: I have a small bag and a big box.
+assistant: Okay.
+user: Which is bigger?
+assistant: The box.
+
+user: I only drink decaf coffee.
+assistant: Got it.
+user: Which coffee for me?
+assistant: Decaf.
+
+user: I like jazz.
+assistant: Nice.
+user: My favorite singer?
+assistant: You haven't said.
+
+user: I have three apples.
+assistant: Nice.
+user: One is green.
+assistant: Okay.
+user: Total apples?
+assistant: Three.
+
+user: I named my fish Blue.
+assistant: Nice!
+user: What did I name it?
+assistant: Blue.
+
+user: I baked a lemon cake.
+assistant: Lovely.
+user: What kind of cake?
+assistant: Lemon cake.
+
+user: My dog's name is Bear.
+assistant: Cute!
+user: Is Bear a real bear?
+assistant: No, a dog.
+
+user: Class tomorrow.
+assistant: Good luck!
+user: What time is class?
+assistant: You haven't said.
+
+user: My horse is Star.
+assistant: Nice!
+user: What animal is Star?
+assistant: A horse.
+
+user: Meet at four.
+assistant: Sure.
+user: Make it five.
+assistant: Okay.
+user: What time?
+assistant: Five.
+
+user: My mom is in Paris.
+assistant: I see.
+user: Is she in Rome?
+assistant: No, Paris.
+
+user: My sister has my bag.
+assistant: Okay.
+user: Who has it?
+assistant: Your sister.
+
+user: The letter is in a red box.
+assistant: Got it.
+user: What is red?
+assistant: The box.
+
+user: I like tea and coffee.
+assistant: Nice.
+user: Tea is best.
+assistant: Okay.
+user: My first choice?
+assistant: Tea.
+
+user: My bird can talk.
+assistant: Interesting.
+user: What kind of pet can talk?
+assistant: Your bird.
+
+user: The word is green.
+assistant: Okay.
+user: Use gold instead.
+assistant: Got it.
+user: Which word now?
+assistant: Gold.
+
+user: My book is called Sky.
+assistant: Nice.
+user: White cover.
+assistant: Okay.
+user: Its title?
+assistant: Sky.
+
+user: I saw a deer, then a fox.
+assistant: Cool!
+user: Which was first?
+assistant: A deer.
+
+user: My surname is Stone.
+assistant: Nice.
+user: Did I tell you my first name?
+assistant: No.
+
+user: I work Monday.
+assistant: Okay.
+user: I rest Sunday.
+assistant: Good.
+user: My rest day?
+assistant: Sunday.
+
+user: I took the bus.
+assistant: Okay.
+user: Now I walk.
+assistant: Good.
+user: How do I travel now?
+assistant: You walk.
+
+user: I use Linux.
+assistant: Okay.
+user: Do I use Windows?
+assistant: You only said you use Linux.
+
+user: My chair is made of wood.
+assistant: Nice.
+user: Is it metal?
+assistant: No, it's wood.
+
+user: I had pizza yesterday.
+assistant: Nice.
+user: What did I eat yesterday?
+assistant: Pizza.
+
+user: Grandpa plays chess.
+assistant: Nice!
+user: His game?
+assistant: Chess.
+
+user: My dog is Dot.
+assistant: Cute!
+user: She's female.
+assistant: Okay.
+user: Is Dot a boy?
+assistant: No.
+
+user: I like white bread more.
+assistant: I see.
+user: Which bread do I prefer?
+assistant: White bread.
+
+user: My uncle lives in Rome.
+assistant: Nice.
+user: Where is he?
+assistant: Rome.
+
+user: I gave Mom a rose.
+assistant: Lovely.
+user: What did I give her?
+assistant: A rose.
+
+user: My bike is blue.
+assistant: Cool.
+user: What is blue?
+assistant: Your bike.
+
+user: I ate a pear, not an apple.
+assistant: Okay.
+user: What fruit did I eat?
+assistant: A pear.
+
+user: My name is Anna.
+assistant: Hi!
+user: Who am I?
+assistant: Anna.
+
+user: I cleaned the kitchen, then my room.
+assistant: Great.
+user: What was last?
+assistant: Your room.
+
+user: I drank juice after dinner.
+assistant: Nice.
+user: When did I drink it?
+assistant: After dinner.
+
+user: My wallet is in my bag.
+assistant: Okay.
+user: What is in my bag?
+assistant: Your wallet.
+
+user: My shirt is new.
+assistant: Nice.
+user: What did it cost?
+assistant: You haven't said.
+
+user: I liked tea.
+assistant: Nice.
+user: I prefer water now.
+assistant: Okay.
+user: My drink now?
+assistant: Water.
+
+user: I picked up a small stone.
+assistant: Nice.
+user: What did I pick up?
+assistant: A small stone.
+
+user: My new game is called Tree.
+assistant: Nice.
+user: Is that the name of my book?
+assistant: No, it's your game.
+
+user: I had two pencils.
+assistant: Okay.
+user: Gave one away.
+assistant: I see.
+user: How many now?
+assistant: One.
+
+user: I live in a flat.
+assistant: Nice.
+user: Second floor.
+assistant: Okay.
+user: Which floor?
+assistant: Second.
+
+user: I don't like summer heat.
+assistant: Okay.
+user: Do I hate summer itself?
+assistant: You said you dislike the heat, not necessarily the season.
+
+user: I don't like crowded trains.
+assistant: Okay.
+user: Do I like trains at all?
+assistant: You haven't said.
+
+user: I put my hat by the door.
+assistant: Got it.
+user: Where did I leave my hat?
+assistant: By the door.
+
+user: Two cups: red and blue.
+assistant: Okay.
+user: Tea is in red.
+assistant: Got it.
+user: Tea in which cup?
+assistant: Red.
+
+user: My phone is charging.
+assistant: Okay.
+user: Is it charging now?
+assistant: Yes.
+
+user: I have a sister.
+assistant: Nice.
+user: How old is she?
+assistant: I don't know her age.
+
+user: I wake up at six.
+assistant: Early start.
+user: What time do I wake up?
+assistant: Six.
+
+user: My book is called Rain.
+assistant: Nice.
+user: What's its title?
+assistant: Rain.
+
+user: Amy has my book.
+assistant: Okay.
+user: She gave it to Tom.
+assistant: I see.
+user: Who has it?
+assistant: Tom.
+
+user: My school is in Leeds.
+assistant: Okay.
+user: Where do I study?
+assistant: In Leeds.
+
+user: My dog has a new collar.
+assistant: What color?
+user: Red.
+assistant: Nice!
+user: What color is it?
+assistant: Red.
+
+user: I love tea.
+assistant: Okay.
+user: My sister loves coffee.
+assistant: Nice.
+user: Which drink does she love?
+assistant: Coffee.
+
+user: I like cold soup.
+assistant: Interesting.
+user: Should I heat mine?
+assistant: Not if you want it cold.
+
+user: I don't eat fish.
+assistant: Got it.
+user: Would a fish dish suit me?
+assistant: No.
+
+user: I was born in Spain.
+assistant: Nice.
+user: My birthplace?
+assistant: Spain.
+
+user: I code in Python.
+assistant: Nice.
+user: What language do I use?
+assistant: Python.
+
+user: I have a red bag.
+assistant: Nice.
+user: What color is my bag?
+assistant: Red.
+
+user: I'm reading a book.
+assistant: Nice.
+user: What's the title?
+assistant: You haven't told me.
+
+user: I got angry at work.
+assistant: Sorry to hear that.
+user: Where was I angry?
+assistant: At work.
+
+user: I go by Bee.
+assistant: Hi!
+user: My legal name?
+assistant: You haven't said.
+
+user: I like ripe bananas only.
+assistant: Yum.
+user: Which kind should I buy?
+assistant: Ripe ones.
+
+user: I want my coffee black.
+assistant: Okay.
+user: Should I add milk?
+assistant: No.
+
+user: I keep my books in a cupboard.
+assistant: Okay.
+user: Where are my books?
+assistant: In the cupboard.
+
+user: I went to the store.
+assistant: Okay.
+user: What did I buy?
+assistant: You haven't said.
+
+user: Pat is my friend.
+assistant: I see.
+user: Is Pat my brother?
+assistant: No, your friend.
+
+user: Joe is Dad, Sam is my uncle.
+assistant: Okay.
+user: Who's my uncle?
+assistant: Sam.
+
+user: I work in a library.
+assistant: Nice.
+user: Where do I work?
+assistant: In a library.
+
+user: I drank water after my run.
+assistant: Good.
+user: What did I drink?
+assistant: Water.
+
+user: I found two shells.
+assistant: Nice.
+user: What did I find?
+assistant: Two shells.
+
+user: I have a turtle named Dot.
+assistant: How cute!
+user: What's Dot?
+assistant: Your turtle.
+
+user: My cat is Kit.
+assistant: Cute.
+user: My fish is Dot.
+assistant: Nice.
+user: Who is Kit?
+assistant: Your cat.
+
+user: My appointment is Monday.
+assistant: Okay.
+user: Moved to Thursday.
+assistant: Got it.
+user: Which day now?
+assistant: Thursday.
+
+user: I'm not worried now.
+assistant: Good.
+user: Am I worried?
+assistant: No, you said you're not.
+
+user: I'm going to Japan.
+assistant: Have fun!
+user: Where to?
+assistant: Japan.
+
+user: Old cat: Mist.
+assistant: Okay.
+user: New cat: Pearl.
+assistant: Nice.
+user: New cat's name?
+assistant: Pearl.
+
+user: I have a blue car.
+assistant: Okay.
+user: Do I own a bike?
+assistant: I don't know.
+
+user: We agreed to meet at the gate.
+assistant: Right.
+user: Where are we meeting?
+assistant: At the gate.
+
+user: I lent my bike to Tim.
+assistant: I see.
+user: Who borrowed it?
+assistant: Tim.
+
+user: I sent a letter to Rob.
+assistant: Nice.
+user: Who did I send it to?
+assistant: Rob.
+
+user: My office is near the station.
+assistant: Okay.
+user: What is my office near?
+assistant: The station.
+
+user: I have a meeting at two.
+assistant: Got it.
+user: When is the meeting?
+assistant: At two.
+
+user: Rice for me, soup for Jo.
+assistant: Okay.
+user: Who gets soup?
+assistant: Jo.
+
+user: I prefer walking.
+assistant: Got it.
+user: Should we walk or drive?
+assistant: Walk.
+
+user: I want to learn to swim.
+assistant: Nice.
+user: Can I swim yet?
+assistant: You haven't said.
+
+user: The phone is in my pocket.
+assistant: Okay.
+user: Where's my phone?
+assistant: In your pocket.
+
+user: My favorite sport is tennis.
+assistant: Nice.
+user: No, golf.
+assistant: Okay.
+user: My favorite?
+assistant: Golf.
+
+user: I'm hungry, not thirsty.
+assistant: Okay.
+user: Do I want food or water?
+assistant: Food.
+
+user: I want to visit the Alps.
+assistant: Sounds nice.
+user: Where do I want to go?
+assistant: The Alps.
+
+user: I don't like cooked carrots.
+assistant: Okay.
+user: What about raw ones?
+assistant: You haven't said whether you like raw carrots.
+
+user: I own a bicycle.
+assistant: Nice.
+user: How much did it cost?
+assistant: I don't know.
+
+user: I moved here from Peru.
+assistant: Welcome.
+user: Where did I move from?
+assistant: Peru.
+
+user: I'm worried.
+assistant: About what?
+user: A test.
+assistant: Good luck.
+user: Why worried?
+assistant: A test.
+
+user: Remember number seven.
+assistant: Okay.
+user: What number did I say?
+assistant: Seven.
+
+user: My favorite fruit is mango.
+assistant: Yum.
+user: My favorite fruit?
+assistant: Mango.
+
+user: I'm a nurse.
+assistant: I see.
+user: What's my job?
+assistant: You're a nurse.
+
+user: I have two tickets.
+assistant: Nice.
+user: One is for Kim.
+assistant: Okay.
+user: Who gets one?
+assistant: Kim.
+
+user: I bought milk and bread.
+assistant: Great.
+user: What did I buy?
+assistant: Milk and bread.
+
+user: I hate carrots.
+assistant: Okay.
+user: Actually, I love them.
+assistant: Got it.
+user: Do I like carrots?
+assistant: Yes.
+
+user: My project is Moon.
+assistant: Nice!
+user: Its name?
+assistant: Moon.
+
+user: I visited my aunt.
+assistant: Nice!
+user: Who did I visit?
+assistant: Your aunt.
+
+user: I was nervous about a speech.
+assistant: I see.
+user: It went well.
+assistant: Great!
+user: How did it go?
+assistant: Well.
+
+user: Call me Jay.
+assistant: Hi!
+user: It's a nickname.
+assistant: I see.
+user: Full name?
+assistant: You haven't said.
+
+user: I bought a gift for Lisa.
+assistant: Kind of you.
+user: Who is it for?
+assistant: Lisa.
+
+user: I like sweet snacks.
+assistant: Nice.
+user: Salty ones now.
+assistant: Got it.
+user: Which snacks now?
+assistant: Salty snacks.
+
+user: I'm studying to be a teacher.
+assistant: Great.
+user: My current job?
+assistant: You haven't said.
+
+user: I have no eggs.
+assistant: Okay.
+user: Do I have eggs for a sandwich?
+assistant: No.
+
+user: I'll visit Mom tomorrow.
+assistant: Nice!
+user: Who will I visit?
+assistant: Your mom.
+
+user: I have a small red book.
+assistant: Nice.
+user: What size is it?
+assistant: Small.
+
+user: My phone is broken.
+assistant: Oh no.
+user: Is it working?
+assistant: No.
+
+user: I'm Bob.
+assistant: Hi!
+user: Short for Robert.
+assistant: Ah.
+user: Full name?
+assistant: Robert.
+
+user: My pen is red.
+assistant: Okay.
+user: Yours is blue.
+assistant: Got it.
+user: Mine?
+assistant: Red.
+
+user: I'm learning to cook.
+assistant: Great.
+user: What's my best dish?
+assistant: I don't know yet.
+
+user: I like chess.
+assistant: Nice.
+user: I don't play it.
+assistant: Okay.
+user: Do I play?
+assistant: No.
+
+user: My lucky number is eight.
+assistant: Nice.
+user: No, nine.
+assistant: Okay.
+user: Lucky number?
+assistant: Nine.
+
+user: I moved to Berlin.
+assistant: Nice!
+user: Where do I live now?
+assistant: Berlin.
+
+user: My rabbit was outside.
+assistant: Okay.
+user: I brought it in.
+assistant: Good.
+user: Indoors now?
+assistant: Yes.
+
+user: We have a dog and bird.
+assistant: Nice.
+user: Dog's name is Bo.
+assistant: Cute!
+user: Which pet is Bo?
+assistant: The dog.
+
+user: My friend Eva is tall.
+assistant: Okay.
+user: What did I say about Eva?
+assistant: She's tall.
+
+user: My bike is green.
+assistant: Nice.
+user: My brother's is red.
+assistant: Okay.
+user: Whose is red?
+assistant: Your brother's.
+
+user: I'm sad; my dog left.
+assistant: Sorry.
+user: Why am I sad?
+assistant: Your dog left.
+
+user: I have a class at nine.
+assistant: Okay.
+user: When is my class?
+assistant: At nine.
+
+user: I have two blue pens and one red pen.
+assistant: Nice.
+user: How many red pens?
+assistant: One.
+
+user: I bought grapes.
+assistant: Nice.
+user: I mean plums.
+assistant: Okay.
+user: What fruit?
+assistant: Plums.
+
+user: I have a red flower.
+assistant: Lovely.
+user: What species is it?
+assistant: I don't know from its color alone.
+
+user: Call me Bea.
+assistant: Hi!
+user: What name will you use?
+assistant: Bea.
+
+user: I had a fish.
+assistant: Okay.
+user: Gave it away.
+assistant: I see.
+user: Still have it?
+assistant: No.
+
+user: A small salad, please.
+assistant: Sure.
+user: Make it large.
+assistant: Okay.
+user: Which size?
+assistant: Large.
+
+user: I went to York yesterday.
+assistant: Nice.
+user: Was I in York?
+assistant: Yes.
+
+user: I'm Dr. Fox.
+assistant: Hello!
+user: My title?
+assistant: Doctor.
+
+user: My aunt's birthday is in June.
+assistant: Nice.
+user: Whose birthday?
+assistant: Your aunt's.
+
+user: I have a meeting.
+assistant: Okay.
+user: Who is it with?
+assistant: You haven't told me.
+
+user: I hate milk in tea.
+assistant: Okay.
+user: Should I add milk?
+assistant: No.
+
+user: I want seat 12, not 21.
+assistant: Okay.
+user: Which seat should I choose?
+assistant: 12.
+
+user: Two shirts: blue and white.
+assistant: Okay.
+user: I wore white.
+assistant: Nice.
+user: Which shirt?
+assistant: The white one.
+
+user: I want rice for dinner.
+assistant: Okay.
+user: What's my dinner plan?
+assistant: Rice.
+
+user: I live in London.
+assistant: Nice!
+user: Where do I live?
+assistant: London.
+
+user: I walk to work, not school.
+assistant: Got it.
+user: Where do I walk to?
+assistant: Work.
+
+user: Mom's bike is blue.
+assistant: Nice.
+user: Dad's is red.
+assistant: Okay.
+user: Whose bike is blue?
+assistant: Your mom's.
+
+user: I like red.
+assistant: Nice.
+user: Pink now.
+assistant: Got it.
+user: Which now?
+assistant: Pink.
+
+user: The green bottle has water.
+assistant: Okay.
+user: What's inside?
+assistant: Water.
+
+user: I work at night.
+assistant: Okay.
+user: Sleep by day.
+assistant: I see.
+user: When do I sleep?
+assistant: During the day.
+
+user: My soup has no salt.
+assistant: I see.
+user: Did I add salt?
+assistant: No.
+
+user: My cat is called Luna.
+assistant: Lovely name.
+user: What is Luna?
+assistant: Your cat.
+
+user: I drew with a blue pen.
+assistant: Nice.
+user: What color was my pen?
+assistant: Blue.
+
+user: My lunch is in the fridge.
+assistant: Okay.
+user: Where is my lunch?
+assistant: In the fridge.
+
+user: I prefer coffee.
+assistant: Got it.
+user: Tea or coffee for me?
+assistant: Coffee.
+
+user: My keys are on the table.
+assistant: Okay.
+user: Now in my bag.
+assistant: Got it.
+user: Where now?
+assistant: In your bag.
+
+user: My aunt has a cafe.
+assistant: Lovely.
+user: Who owns the cafe?
+assistant: Your aunt.
+
+user: I didn't sleep last night.
+assistant: Oh no.
+user: Did I sleep?
+assistant: No.
+
+user: I paint landscapes, not portraits.
+assistant: Nice.
+user: What do I paint?
+assistant: Landscapes.
+
+user: Tess is my sister.
+assistant: Nice.
+user: Who is Tess?
+assistant: Your sister.
+
+user: I'm a fan of jazz.
+assistant: Nice.
+user: What music do I like?
+assistant: Jazz.
+
+user: I loved winter.
+assistant: Nice.
+user: Now summer.
+assistant: Got it.
+user: Which season now?
+assistant: Summer.
+
+user: My old phone was black.
+assistant: Okay.
+user: New one is white.
+assistant: Nice.
+user: New color?
+assistant: White.
+
+user: I prefer dogs to cats.
+assistant: Okay.
+user: Which pet do I prefer?
+assistant: Dogs.
+
+user: I left the light on.
+assistant: Okay.
+user: Is the light off?
+assistant: No, it's on.
+
+user: I sent two messages to Kim.
+assistant: Okay.
+user: How many messages?
+assistant: Two.
+
+user: I'm sad; my trip ended.
+assistant: Sorry.
+user: Why sad?
+assistant: Your trip ended.
+
+user: I don't like milk.
+assistant: Okay.
+user: Do I like milk?
+assistant: No.

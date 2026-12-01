@@ -1,6 +1,9 @@
 package model
 
 import (
+	"iter"
+	"math"
+	"math/rand/v2"
 	"slices"
 
 	"github.com/bndrmrtn/tinylm/internal/nn"
@@ -57,42 +60,110 @@ func (m *LanguageModel) Train(
 	return loss / float64(count)
 }
 
-func (m *LanguageModel) Predict(context []tokenizer.TokenID) []float64 {
+func (m *LanguageModel) logits(context []tokenizer.TokenID) []float64 {
 	context = PadContext(context, m.ContextSize)
-
 	input := m.Embedding.ForwardSequence(context)
-	logits := m.Network.Forward(input)
 
-	return nn.Softmax(logits)
+	return m.Network.Forward(input)
 }
 
-func (m *LanguageModel) Generate(context []tokenizer.TokenID) tokenizer.TokenID {
-	result := m.Predict(context)
-	maxIndex := 0
+func (m *LanguageModel) Predict(context []tokenizer.TokenID) []float64 {
+	return nn.Softmax(m.logits(context))
+}
 
-	for i := range result {
-		if result[i] > result[maxIndex] {
-			maxIndex = i
+func (m *LanguageModel) Generate(
+	context []tokenizer.TokenID,
+	temperature float64,
+) tokenizer.TokenID {
+	if temperature < 0 || math.IsNaN(temperature) || math.IsInf(temperature, 0) {
+		panic("Invalid temperature")
+	}
+
+	logits := m.logits(context)
+
+	best := 0
+	for i, value := range logits {
+		if value > logits[best] {
+			best = i
 		}
 	}
 
-	return tokenizer.TokenID(maxIndex)
-}
-
-func (m *LanguageModel) GenerateSequence(prompt []tokenizer.TokenID, limit int) []tokenizer.TokenID {
-	context := slices.Clone(prompt)
-	var result []tokenizer.TokenID
-
-	for range limit {
-		next := m.Generate(context)
-		result = append(result, next)
-
-		if next == tokenizer.TokenEOS || next == tokenizer.TokenEOT {
-			break
-		}
-
-		context = append(context, next)
+	// Greedy decoding
+	if temperature == 0 {
+		return tokenizer.TokenID(best)
 	}
 
-	return result
+	// Scale logits before softmax
+	maxLogit := logits[best]
+
+	for i := range logits {
+		logits[i] = (logits[i] - maxLogit) / temperature
+	}
+
+	probabilities := nn.Softmax(logits)
+
+	// Sample from the probability distribution
+	random := rand.Float64()
+	var cumulative float64
+
+	for i, probability := range probabilities {
+		cumulative += probability
+
+		if random < cumulative {
+			return tokenizer.TokenID(i)
+		}
+	}
+
+	return tokenizer.TokenID(best)
+}
+
+func (m *LanguageModel) GenerateSequence(
+	prompt []tokenizer.TokenID,
+	limit int,
+	temperature float64,
+) []tokenizer.TokenID {
+	return slices.Collect(
+		m.GenerateSequenceIter(prompt, limit, temperature),
+	)
+}
+
+func (m *LanguageModel) GenerateSequenceIter(
+	prompt []tokenizer.TokenID,
+	limit int,
+	temperature float64,
+) iter.Seq[tokenizer.TokenID] {
+	return func(yield func(tokenizer.TokenID) bool) {
+		context := slices.Clone(prompt)
+
+		for range limit {
+			next := m.Generate(context, temperature)
+
+			if !yield(next) {
+				return
+			}
+
+			if next == tokenizer.TokenEOS || next == tokenizer.TokenEOT {
+				return
+			}
+
+			context = append(context, next)
+		}
+	}
+}
+
+func (m *LanguageModel) ParameterCount() int {
+	count := 0
+
+	for _, weights := range m.Embedding.Weights {
+		count += len(weights)
+	}
+
+	for _, layer := range m.Network.Layers {
+		for _, neuron := range layer.Neurons {
+			count += len(neuron.Weights)
+			count++ // Bias
+		}
+	}
+
+	return count
 }
