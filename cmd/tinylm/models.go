@@ -34,57 +34,26 @@ func loadModel(ref string) (*storage.ModelCache, error) {
 		return nil, err
 	}
 
-	return storage.LoadModel(path)
-}
-
-func ensureModelAvailable(ref string) error {
-	path, err := modelPath(ref)
-	if err != nil {
-		return err
-	}
-
-	_, err = os.Lstat(filepath.Dir(path))
-
-	if err == nil {
-		return fmt.Errorf("model %q already exists", ref)
-	}
+	cache, err := storage.LoadModel(path)
 
 	if !os.IsNotExist(err) {
-		return err
+		return cache, err
 	}
 
-	return nil
-}
+	cache, err = storage.LoadModel(
+		filepath.Join(filepath.Dir(path), "model.part.gob"),
+	)
 
-func saveModel(ref string, cache *storage.ModelCache) error {
-	path, err := modelPath(ref)
-	if err != nil {
-		return err
+	if err == nil {
+		fmt.Println("Using partial model:", ref)
 	}
 
-	dir := filepath.Dir(path)
-
-	if err := os.MkdirAll(filepath.Dir(dir), 0755); err != nil {
-		return err
-	}
-
-	// Prevent overwriting existing versions.
-	if err := os.Mkdir(dir, 0755); err != nil {
-		return err
-	}
-
-	if err := storage.SaveModel(path, cache); err != nil {
-		_ = os.Remove(path)
-		_ = os.Remove(dir)
-		return err
-	}
-
-	return nil
+	return cache, err
 }
 
 func runModels() error {
 	paths, err := filepath.Glob(
-		filepath.Join(modelsDir, "*", "*", "model.gob"),
+		filepath.Join(modelsDir, "*", "*", "model*.gob"),
 	)
 	if err != nil {
 		return err
@@ -95,12 +64,28 @@ func runModels() error {
 		return nil
 	}
 
-	fmt.Printf("%-30s %s\n", "MODEL", "SIZE")
+	fmt.Printf("%-30s %-12s %s\n", "MODEL", "STATUS", "SIZE")
 
 	for _, path := range paths {
 		dir := filepath.Dir(path)
 		version := filepath.Base(dir)
 		name := filepath.Base(filepath.Dir(dir))
+
+		status := "completed"
+
+		switch filepath.Base(path) {
+		case "model.gob":
+		case "model.part.gob":
+			status = "partial"
+
+			if _, err := os.Stat(filepath.Join(dir, "model.gob")); err == nil {
+				continue
+			} else if !os.IsNotExist(err) {
+				return err
+			}
+		default:
+			continue
+		}
 
 		info, err := os.Stat(path)
 		if err != nil {
@@ -108,8 +93,9 @@ func runModels() error {
 		}
 
 		fmt.Printf(
-			"%-30s %.2f MiB\n",
+			"%-30s %-12s %.2f MiB\n",
 			name+":"+version,
+			status,
 			float64(info.Size())/(1024*1024),
 		)
 	}

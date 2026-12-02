@@ -1,5 +1,6 @@
 MODEL ?= tiny:v1
 TEMPERATURE ?= 0.4
+RESUME ?= 0
 
 BIN := bin/tinylm
 
@@ -10,7 +11,7 @@ build:
 	@go build -o $(BIN) ./cmd/tinylm
 
 train: build
-	@$(BIN) train $(MODEL)
+	@$(BIN) train $(MODEL) $(if $(filter 1,$(RESUME)),--resume)
 
 prompt: build
 	@$(BIN) prompt --model=$(MODEL) --temperature=$(TEMPERATURE)
